@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">DarkzymeScope</title>
+  <desc id="desc">A telescope resolves three connected catalytic residues inside its field of view.</desc>
+
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#17212b"/>
+
+  <circle cx="44" cy="20" r="11" fill="none" stroke="#f5f3f0" stroke-width="2.2" opacity=".42"/>
+  <path d="M39 17 46.5 14.5 49.5 22.5 42 26" fill="none" stroke="#e85d26" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="39" cy="17" r="2.4" fill="#f5f3f0"/>
+  <circle cx="46.5" cy="14.5" r="2.4" fill="#e85d26"/>
+  <circle cx="49.5" cy="22.5" r="2.4" fill="#f5f3f0"/>
+
+  <path d="M13.5 38.5 32.5 25 39 34 20 47.5Z" fill="#f5f3f0"/>
+  <path d="M32 24.5 36.2 21.5 44 32.3 39.8 35.3Z" fill="#e85d26"/>
+  <path d="M10 40.8 15.2 37 21.5 45.8 16.3 49.5Z" fill="#f5f3f0" opacity=".72"/>
+
+  <circle cx="27.5" cy="41" r="3.8" fill="#17212b" stroke="#e85d26" stroke-width="2.2"/>
+  <path d="M27.5 44.8 19 54M27.5 44.8 38.5 54" fill="none" stroke="#f5f3f0" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

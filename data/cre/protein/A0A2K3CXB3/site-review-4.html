@@ -1,0 +1,237 @@
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <script src="../../../../assets/3Dmol-min.js"></script>
+        <style>
+            html, body {
+                margin: 0;
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+                background: #111318;
+            }
+            #viewer { width: 100%; height: 100%; position: relative; }
+            .site-label {
+                position: absolute; top: 10px; left: 12px; z-index: 100;
+                font-family: 'DM Sans', Arial, sans-serif;
+                font-size: 11px; font-weight: 700; color: #999;
+                text-transform: uppercase; letter-spacing: .08em;
+                pointer-events: none;
+            }
+            .distance-toggle {
+                position: absolute; top: 10px; right: 12px; z-index: 100;
+                font-family: 'DM Sans', Arial, sans-serif;
+                font-size: 10px; font-weight: 700; color: #f5f5f5;
+                background: rgba(26,26,26,.78); border: 1px solid rgba(245,245,245,.16);
+                border-radius: 999px; padding: 6px 10px; cursor: pointer;
+                text-transform: uppercase; letter-spacing: .08em;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="viewer"></div>
+        <div class="site-label">Bontoxilysin</div>
+        <button id="distance-toggle" class="distance-toggle">Show Distance Labels</button>
+        <script>(async () => {
+            var viewer = $3Dmol.createViewer("viewer", {
+                backgroundColor: "0x1a1a1a"
+            });
+            var data = await (await fetch("../../models/AF-A0A2K3CXB3-F1-model_v6.cif")).text();
+            viewer.addModel(data, "cif");
+
+            // Ghost cartoon for full protein context
+            viewer.setStyle({}, {cartoon: {
+                color: "0x333333",
+                opacity: 0.12,
+                thickness: 0.2,
+            }});
+
+            var activeResidues = [{chain: "A", resi: 189},{chain: "A", resi: 193},{chain: "A", resi: 190}];
+            var backboneSegments = [{chain: "A", resi: [182,183,184,185,186,187,188,189,190,191,192,193,194,195,196]},{chain: "A", resi: [186,187,188,189,190,191,192,193,194,195,196,197,198,199,200]},{chain: "A", resi: [183,184,185,186,187,188,189,190,191,192,193,194,195,196,197]}];
+
+            for (var s = 0; s < backboneSegments.length; s++) {
+                viewer.addStyle(backboneSegments[s], {cartoon: {
+                    color: "0xf5f5f5",
+                    opacity: 0.95,
+                    thickness: 0.42
+                }});
+            }
+
+            // Catalytic residues as red sticks on top of the local backbone segment
+
+            viewer.addStyle({chain: "A", resi: 189}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 189}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.addStyle({chain: "A", resi: 193}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 193}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.addStyle({chain: "A", resi: 190}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 190}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+
+            // Peripheral residues (orange sticks, backbone segments)
+            var peripheralResidues = [{chain: "A", resi: 186}];
+            var peripheralSegments = [{chain: "A", resi: [179,180,181,182,183,184,185,186,187,188,189,190,191,192,193]}];
+
+            for (var ps = 0; ps < peripheralSegments.length; ps++) {
+                viewer.addStyle(peripheralSegments[ps], {cartoon: {
+                    color: "0xf5f5f5",
+                    opacity: 0.95,
+                    thickness: 0.42
+                }});
+            }
+
+
+            viewer.addStyle({chain: "A", resi: 186}, {
+                stick: {radius: 0.18, color: "0xff8c00"},
+            });
+            viewer.addStyle({chain: "A", resi: 186}, {
+                cartoon: {color: "0xff8c00", opacity: 0.85, thickness: 0.35},
+            });
+
+
+            // Pairwise distance lines and labels
+            var pairs = [[{chain:"A",resi:189},{chain:"A",resi:193}],[{chain:"A",resi:189},{chain:"A",resi:190}],[{chain:"A",resi:193},{chain:"A",resi:190}],];
+            var atoms = viewer.getModel(0).selectedAtoms({});
+            var distanceSpecs = [];
+            var distanceLabels = [];
+            var distanceLabelsVisible = false;
+
+            function findCA(ch, resi) {
+                for (var k = 0; k < atoms.length; k++) {
+                    if (atoms[k].chain === ch && atoms[k].resi === resi && atoms[k].atom === "CA")
+                        return atoms[k];
+                }
+                for (var k = 0; k < atoms.length; k++) {
+                    if (atoms[k].chain === ch && atoms[k].resi === resi) return atoms[k];
+                }
+                return null;
+            }
+
+            for (var p = 0; p < pairs.length; p++) {
+                var a1 = findCA(pairs[p][0].chain, pairs[p][0].resi);
+                var a2 = findCA(pairs[p][1].chain, pairs[p][1].resi);
+                if (a1 && a2) {
+                    var dx = a1.x - a2.x, dy = a1.y - a2.y, dz = a1.z - a2.z;
+                    var dist = Math.sqrt(dx*dx + dy*dy + dz*dz);
+
+                    // Dashed line between C-alpha atoms
+                    viewer.addLine({
+                        start: {x: a1.x, y: a1.y, z: a1.z},
+                        end: {x: a2.x, y: a2.y, z: a2.z},
+                        color: "0x888888",
+                        dashed: true,
+                        linewidth: 2,
+                    });
+
+                    // Distance label at midpoint
+                    var mx = (a1.x + a2.x) / 2;
+                    var my = (a1.y + a2.y) / 2;
+                    var mz = (a1.z + a2.z) / 2;
+                    distanceSpecs.push({
+                        text: dist.toFixed(1) + " \u00c5",
+                        position: {x: mx, y: my, z: mz}
+                    });
+                }
+            }
+
+            function syncDistanceLabels() {
+                while (distanceLabels.length > 0) {
+                    viewer.removeLabel(distanceLabels.pop());
+                }
+                if (distanceLabelsVisible) {
+                    for (var d = 0; d < distanceSpecs.length; d++) {
+                        distanceLabels.push(viewer.addLabel(distanceSpecs[d].text, {
+                            position: distanceSpecs[d].position,
+                            fontSize: 11,
+                            fontColor: "white",
+                            backgroundColor: "0x333333",
+                            backgroundOpacity: 0.7,
+                            borderThickness: 0,
+                            alignment: "center",
+                        }));
+                    }
+                }
+                viewer.render();
+            }
+
+            // Catalytic residue name labels
+            for (var i = 0; i < activeResidues.length; i++) {
+                var sel = activeResidues[i];
+                var ca = findCA(sel.chain, sel.resi);
+                if (ca) {
+                    viewer.addLabel(ca.resn + sel.resi, {
+                        position: {x: ca.x, y: ca.y + 1.5, z: ca.z},
+                        fontSize: 10,
+                        fontColor: "white",
+                        backgroundColor: "0x1a1a1a",
+                        backgroundOpacity: 0.6,
+                        borderThickness: 0,
+                    });
+                }
+            }
+
+            // Peripheral residue name labels
+            for (var pi = 0; pi < peripheralResidues.length; pi++) {
+                var psel = peripheralResidues[pi];
+                var pca = findCA(psel.chain, psel.resi);
+                if (pca) {
+                    viewer.addLabel(pca.resn + psel.resi, {
+                        position: {x: pca.x, y: pca.y + 1.5, z: pca.z},
+                        fontSize: 9,
+                        fontColor: "white",
+                        backgroundColor: "0x2a1a00",
+                        backgroundOpacity: 0.6,
+                        borderThickness: 0,
+                    });
+                }
+            }
+
+            // Zoom to the local active-site neighborhood and keep that exact
+            // close-up as the reset view for click-to-reset.
+            var allResidues = activeResidues.concat(peripheralResidues);
+            var extentSel = {};
+            if (allResidues.length > 0) {
+                extentSel = {or: allResidues};
+            }
+            viewer.zoomTo(extentSel);
+            viewer.zoom(1.35, 0);
+            viewer.render();
+            var initialView = viewer.getView();
+            var distanceToggle = document.getElementById("distance-toggle");
+            distanceToggle.addEventListener("click", function() {
+                distanceLabelsVisible = !distanceLabelsVisible;
+                distanceToggle.textContent = distanceLabelsVisible
+                    ? "Hide Distance Labels"
+                    : "Show Distance Labels";
+                syncDistanceLabels();
+            });
+            var downPoint = null;
+            var viewerEl = document.getElementById("viewer");
+            viewerEl.addEventListener("pointerdown", function(evt) {
+                downPoint = {x: evt.clientX, y: evt.clientY};
+            });
+            viewerEl.addEventListener("pointerup", function(evt) {
+                if (!downPoint) return;
+                var moved = Math.hypot(evt.clientX - downPoint.x, evt.clientY - downPoint.y);
+                downPoint = null;
+                if (moved < 4) {
+                    viewer.setView(initialView);
+                    viewer.render();
+                }
+            });
+        })().catch(error => {document.getElementById('viewer').textContent = 'Structure could not be loaded.'; console.error(error)});</script>
+    </body>
+    </html>

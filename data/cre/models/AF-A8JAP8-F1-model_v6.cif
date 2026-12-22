@@ -1,0 +1,2024 @@
+data_AF-A8JAP8-F1
+#
+_entry.id AF-A8JAP8-F1
+#
+loop_
+_atom_type.symbol
+C 
+N 
+O 
+S 
+#
+loop_
+_audit_author.name
+_audit_author.pdbx_ordinal
+"Jumper, John"               1  
+"Evans, Richard"             2  
+"Pritzel, Alexander"         3  
+"Green, Tim"                 4  
+"Figurnov, Michael"          5  
+"Ronneberger, Olaf"          6  
+"Tunyasuvunakool, Kathryn"   7  
+"Bates, Russ"                8  
+"Zidek, Augustin"            9  
+"Potapenko, Anna"            10 
+"Bridgland, Alex"            11 
+"Meyer, Clemens"             12 
+"Kohl, Simon A. A."          13 
+"Ballard, Andrew J."         14 
+"Cowie, Andrew"              15 
+"Romera-Paredes, Bernardino" 16 
+"Nikolov, Stanislav"         17 
+"Jain, Rishub"               18 
+"Adler, Jonas"               19 
+"Back, Trevor"               20 
+"Petersen, Stig"             21 
+"Reiman, David"              22 
+"Clancy, Ellen"              23 
+"Zielinski, Michal"          24 
+"Steinegger, Martin"         25 
+"Pacholska, Michalina"       26 
+"Berghammer, Tamas"          27 
+"Silver, David"              28 
+"Vinyals, Oriol"             29 
+"Senior, Andrew W."          30 
+"Kavukcuoglu, Koray"         31 
+"Kohli, Pushmeet"            32 
+"Hassabis, Demis"            33 
+#
+_audit_conform.dict_location https://raw.githubusercontent.com/ihmwg/ModelCIF/master/dist/mmcif_ma.dic
+_audit_conform.dict_name     mmcif_ma.dic
+_audit_conform.dict_version  1.3.9
+#
+loop_
+_chem_comp.formula
+_chem_comp.formula_weight
+_chem_comp.id
+_chem_comp.mon_nstd_flag
+_chem_comp.name
+_chem_comp.pdbx_synonyms
+_chem_comp.type
+"C3 H7 N O2"    89.093  ALA y ALANINE         ? "L-PEPTIDE LINKING" 
+"C6 H15 N4 O2"  175.209 ARG y ARGININE        ? "L-PEPTIDE LINKING" 
+"C4 H8 N2 O3"   132.118 ASN y ASPARAGINE      ? "L-PEPTIDE LINKING" 
+"C4 H7 N O4"    133.103 ASP y "ASPARTIC ACID" ? "L-PEPTIDE LINKING" 
+"C3 H7 N O2 S"  121.158 CYS y CYSTEINE        ? "L-PEPTIDE LINKING" 
+"C5 H10 N2 O3"  146.144 GLN y GLUTAMINE       ? "L-PEPTIDE LINKING" 
+"C5 H9 N O4"    147.129 GLU y "GLUTAMIC ACID" ? "L-PEPTIDE LINKING" 
+"C2 H5 N O2"    75.067  GLY y GLYCINE         ? "PEPTIDE LINKING"   
+"C6 H10 N3 O2"  156.162 HIS y HISTIDINE       ? "L-PEPTIDE LINKING" 
+"C6 H13 N O2"   131.173 ILE y ISOLEUCINE      ? "L-PEPTIDE LINKING" 
+"C6 H13 N O2"   131.173 LEU y LEUCINE         ? "L-PEPTIDE LINKING" 
+"C6 H15 N2 O2"  147.195 LYS y LYSINE          ? "L-PEPTIDE LINKING" 
+"C5 H11 N O2 S" 149.211 MET y METHIONINE      ? "L-PEPTIDE LINKING" 
+"C9 H11 N O2"   165.189 PHE y PHENYLALANINE   ? "L-PEPTIDE LINKING" 
+"C5 H9 N O2"    115.130 PRO y PROLINE         ? "L-PEPTIDE LINKING" 
+"C3 H7 N O3"    105.093 SER y SERINE          ? "L-PEPTIDE LINKING" 
+"C4 H9 N O3"    119.119 THR y THREONINE       ? "L-PEPTIDE LINKING" 
+"C11 H12 N2 O2" 204.225 TRP y TRYPTOPHAN      ? "L-PEPTIDE LINKING" 
+"C9 H11 N O3"   181.189 TYR y TYROSINE        ? "L-PEPTIDE LINKING" 
+"C5 H11 N O2"   117.146 VAL y VALINE          ? "L-PEPTIDE LINKING" 
+#
+_citation.book_publisher          ?
+_citation.country                 UK
+_citation.id                      primary
+_citation.journal_full            Nature
+_citation.journal_id_ASTM         NATUAS
+_citation.journal_id_CSD          0006
+_citation.journal_id_ISSN         0028-0836
+_citation.journal_volume          596
+_citation.page_first              583
+_citation.page_last               589
+_citation.pdbx_database_id_DOI    10.1038/s41586-021-03819-2
+_citation.pdbx_database_id_PubMed 34265844
+_citation.title                   "Highly accurate protein structure prediction with AlphaFold"
+_citation.year                    2021
+#
+loop_
+_citation_author.citation_id
+_citation_author.name
+_citation_author.ordinal
+primary "Jumper, John"               1  
+primary "Evans, Richard"             2  
+primary "Pritzel, Alexander"         3  
+primary "Green, Tim"                 4  
+primary "Figurnov, Michael"          5  
+primary "Ronneberger, Olaf"          6  
+primary "Tunyasuvunakool, Kathryn"   7  
+primary "Bates, Russ"                8  
+primary "Zidek, Augustin"            9  
+primary "Potapenko, Anna"            10 
+primary "Bridgland, Alex"            11 
+primary "Meyer, Clemens"             12 
+primary "Kohl, Simon A. A."          13 
+primary "Ballard, Andrew J."         14 
+primary "Cowie, Andrew"              15 
+primary "Romera-Paredes, Bernardino" 16 
+primary "Nikolov, Stanislav"         17 
+primary "Jain, Rishub"               18 
+primary "Adler, Jonas"               19 
+primary "Back, Trevor"               20 
+primary "Petersen, Stig"             21 
+primary "Reiman, David"              22 
+primary "Clancy, Ellen"              23 
+primary "Zielinski, Michal"          24 
+primary "Steinegger, Martin"         25 
+primary "Pacholska, Michalina"       26 
+primary "Berghammer, Tamas"          27 
+primary "Silver, David"              28 
+primary "Vinyals, Oriol"             29 
+primary "Senior, Andrew W."          30 
+primary "Kavukcuoglu, Koray"         31 
+primary "Kohli, Pushmeet"            32 
+primary "Hassabis, Demis"            33 
+#
+_database_2.database_code AF-A8JAP8-F1
+_database_2.database_id   AlphaFoldDB
+#
+_entity.details                  ?
+_entity.formula_weight           ?
+_entity.id                       1
+_entity.pdbx_description         "Uncharacterized protein"
+_entity.pdbx_ec                  ?
+_entity.pdbx_fragment            ?
+_entity.pdbx_mutation            ?
+_entity.pdbx_number_of_molecules 1
+_entity.src_method               man
+_entity.type                     polymer
+#
+_entity_poly.entity_id                    1
+_entity_poly.nstd_linkage                 no
+_entity_poly.nstd_monomer                 no
+_entity_poly.pdbx_seq_one_letter_code     
+;MQALTNTLWGGAKKDSCGGVEFWHSPERCGWLQKQGEIIKTWRRRWFVMKQGKIFWFKSDVVTPDSVPRGVIDVNKCLSI
+KGAEDTINKANAFEISTQTESMFFIADTDKEKEDWINAIGRAIVKHSRSLLEHDRADYTNN
+;
+_entity_poly.pdbx_seq_one_letter_code_can 
+;MQALTNTLWGGAKKDSCGGVEFWHSPERCGWLQKQGEIIKTWRRRWFVMKQGKIFWFKSDVVTPDSVPRGVIDVNKCLSI
+KGAEDTINKANAFEISTQTESMFFIADTDKEKEDWINAIGRAIVKHSRSLLEHDRADYTNN
+;
+_entity_poly.pdbx_strand_id               A
+_entity_poly.type                         polypeptide(L)
+#
+loop_
+_entity_poly_seq.entity_id
+_entity_poly_seq.hetero
+_entity_poly_seq.mon_id
+_entity_poly_seq.num
+1 n MET 1   
+1 n GLN 2   
+1 n ALA 3   
+1 n LEU 4   
+1 n THR 5   
+1 n ASN 6   
+1 n THR 7   
+1 n LEU 8   
+1 n TRP 9   
+1 n GLY 10  
+1 n GLY 11  
+1 n ALA 12  
+1 n LYS 13  
+1 n LYS 14  
+1 n ASP 15  
+1 n SER 16  
+1 n CYS 17  
+1 n GLY 18  
+1 n GLY 19  
+1 n VAL 20  
+1 n GLU 21  
+1 n PHE 22  
+1 n TRP 23  
+1 n HIS 24  
+1 n SER 25  
+1 n PRO 26  
+1 n GLU 27  
+1 n ARG 28  
+1 n CYS 29  
+1 n GLY 30  
+1 n TRP 31  
+1 n LEU 32  
+1 n GLN 33  
+1 n LYS 34  
+1 n GLN 35  
+1 n GLY 36  
+1 n GLU 37  
+1 n ILE 38  
+1 n ILE 39  
+1 n LYS 40  
+1 n THR 41  
+1 n TRP 42  
+1 n ARG 43  
+1 n ARG 44  
+1 n ARG 45  
+1 n TRP 46  
+1 n PHE 47  
+1 n VAL 48  
+1 n MET 49  
+1 n LYS 50  
+1 n GLN 51  
+1 n GLY 52  
+1 n LYS 53  
+1 n ILE 54  
+1 n PHE 55  
+1 n TRP 56  
+1 n PHE 57  
+1 n LYS 58  
+1 n SER 59  
+1 n ASP 60  
+1 n VAL 61  
+1 n VAL 62  
+1 n THR 63  
+1 n PRO 64  
+1 n ASP 65  
+1 n SER 66  
+1 n VAL 67  
+1 n PRO 68  
+1 n ARG 69  
+1 n GLY 70  
+1 n VAL 71  
+1 n ILE 72  
+1 n ASP 73  
+1 n VAL 74  
+1 n ASN 75  
+1 n LYS 76  
+1 n CYS 77  
+1 n LEU 78  
+1 n SER 79  
+1 n ILE 80  
+1 n LYS 81  
+1 n GLY 82  
+1 n ALA 83  
+1 n GLU 84  
+1 n ASP 85  
+1 n THR 86  
+1 n ILE 87  
+1 n ASN 88  
+1 n LYS 89  
+1 n ALA 90  
+1 n ASN 91  
+1 n ALA 92  
+1 n PHE 93  
+1 n GLU 94  
+1 n ILE 95  
+1 n SER 96  
+1 n THR 97  
+1 n GLN 98  
+1 n THR 99  
+1 n GLU 100 
+1 n SER 101 
+1 n MET 102 
+1 n PHE 103 
+1 n PHE 104 
+1 n ILE 105 
+1 n ALA 106 
+1 n ASP 107 
+1 n THR 108 
+1 n ASP 109 
+1 n LYS 110 
+1 n GLU 111 
+1 n LYS 112 
+1 n GLU 113 
+1 n ASP 114 
+1 n TRP 115 
+1 n ILE 116 
+1 n ASN 117 
+1 n ALA 118 
+1 n ILE 119 
+1 n GLY 120 
+1 n ARG 121 
+1 n ALA 122 
+1 n ILE 123 
+1 n VAL 124 
+1 n LYS 125 
+1 n HIS 126 
+1 n SER 127 
+1 n ARG 128 
+1 n SER 129 
+1 n LEU 130 
+1 n LEU 131 
+1 n GLU 132 
+1 n HIS 133 
+1 n ASP 134 
+1 n ARG 135 
+1 n ALA 136 
+1 n ASP 137 
+1 n TYR 138 
+1 n THR 139 
+1 n ASN 140 
+1 n ASN 141 
+#
+loop_
+_ma_data.content_type
+_ma_data.id
+_ma_data.name
+"model coordinates" 1 Model             
+"input structure"   2 "Input structure" 
+#
+_ma_model_list.data_id          1
+_ma_model_list.model_group_id   1
+_ma_model_list.model_group_name "AlphaFold Monomer v2.0 model"
+_ma_model_list.model_id         1
+_ma_model_list.model_name       "Top ranked model"
+_ma_model_list.model_type       "Ab initio model"
+_ma_model_list.ordinal_id       1
+#
+loop_
+_ma_protocol_step.method_type
+_ma_protocol_step.ordinal_id
+_ma_protocol_step.protocol_id
+_ma_protocol_step.step_id
+"coevolution MSA" 1 1 1 
+"template search" 2 1 2 
+modeling          3 1 3 
+#
+loop_
+_ma_qa_metric.id
+_ma_qa_metric.mode
+_ma_qa_metric.name
+_ma_qa_metric.software_group_id
+_ma_qa_metric.type
+1 global pLDDT 1 pLDDT 
+2 local  pLDDT 1 pLDDT 
+#
+_ma_qa_metric_global.metric_id    1
+_ma_qa_metric_global.metric_value 82.98
+_ma_qa_metric_global.model_id     1
+_ma_qa_metric_global.ordinal_id   1
+#
+loop_
+_ma_qa_metric_local.label_asym_id
+_ma_qa_metric_local.label_comp_id
+_ma_qa_metric_local.label_seq_id
+_ma_qa_metric_local.metric_id
+_ma_qa_metric_local.metric_value
+_ma_qa_metric_local.model_id
+_ma_qa_metric_local.ordinal_id
+A MET 1   2 39.25 1 1   
+A GLN 2   2 34.91 1 2   
+A ALA 3   2 33.62 1 3   
+A LEU 4   2 33.94 1 4   
+A THR 5   2 44.91 1 5   
+A ASN 6   2 30.11 1 6   
+A THR 7   2 40.41 1 7   
+A LEU 8   2 37.75 1 8   
+A TRP 9   2 38.91 1 9   
+A GLY 10  2 36.47 1 10  
+A GLY 11  2 32.78 1 11  
+A ALA 12  2 37.62 1 12  
+A LYS 13  2 44.50 1 13  
+A LYS 14  2 43.25 1 14  
+A ASP 15  2 50.50 1 15  
+A SER 16  2 50.28 1 16  
+A CYS 17  2 54.97 1 17  
+A GLY 18  2 47.19 1 18  
+A GLY 19  2 59.31 1 19  
+A VAL 20  2 64.94 1 20  
+A GLU 21  2 66.88 1 21  
+A PHE 22  2 72.69 1 22  
+A TRP 23  2 79.38 1 23  
+A HIS 24  2 77.56 1 24  
+A SER 25  2 87.06 1 25  
+A PRO 26  2 92.00 1 26  
+A GLU 27  2 93.75 1 27  
+A ARG 28  2 95.19 1 28  
+A CYS 29  2 97.06 1 29  
+A GLY 30  2 97.94 1 30  
+A TRP 31  2 98.44 1 31  
+A LEU 32  2 98.75 1 32  
+A GLN 33  2 98.62 1 33  
+A LYS 34  2 97.94 1 34  
+A GLN 35  2 98.00 1 35  
+A GLY 36  2 94.88 1 36  
+A GLU 37  2 89.56 1 37  
+A ILE 38  2 89.81 1 38  
+A ILE 39  2 93.25 1 39  
+A LYS 40  2 93.88 1 40  
+A THR 41  2 96.38 1 41  
+A TRP 42  2 97.75 1 42  
+A ARG 43  2 97.75 1 43  
+A ARG 44  2 98.00 1 44  
+A ARG 45  2 98.31 1 45  
+A TRP 46  2 97.81 1 46  
+A PHE 47  2 98.06 1 47  
+A VAL 48  2 96.50 1 48  
+A MET 49  2 95.25 1 49  
+A LYS 50  2 92.75 1 50  
+A GLN 51  2 90.69 1 51  
+A GLY 52  2 91.25 1 52  
+A LYS 53  2 93.62 1 53  
+A ILE 54  2 95.88 1 54  
+A PHE 55  2 95.81 1 55  
+A TRP 56  2 97.00 1 56  
+A PHE 57  2 96.50 1 57  
+A LYS 58  2 95.62 1 58  
+A SER 59  2 95.44 1 59  
+A ASP 60  2 94.81 1 60  
+A VAL 61  2 92.38 1 61  
+A VAL 62  2 90.06 1 62  
+A THR 63  2 88.31 1 63  
+A PRO 64  2 83.56 1 64  
+A ASP 65  2 86.12 1 65  
+A SER 66  2 89.81 1 66  
+A VAL 67  2 90.81 1 67  
+A PRO 68  2 94.31 1 68  
+A ARG 69  2 95.19 1 69  
+A GLY 70  2 94.44 1 70  
+A VAL 71  2 94.56 1 71  
+A ILE 72  2 94.88 1 72  
+A ASP 73  2 93.75 1 73  
+A VAL 74  2 92.94 1 74  
+A ASN 75  2 89.88 1 75  
+A LYS 76  2 91.94 1 76  
+A CYS 77  2 94.88 1 77  
+A LEU 78  2 93.69 1 78  
+A SER 79  2 95.06 1 79  
+A ILE 80  2 97.88 1 80  
+A LYS 81  2 97.88 1 81  
+A GLY 82  2 98.38 1 82  
+A ALA 83  2 98.31 1 83  
+A GLU 84  2 98.38 1 84  
+A ASP 85  2 97.12 1 85  
+A THR 86  2 96.69 1 86  
+A ILE 87  2 96.62 1 87  
+A ASN 88  2 97.31 1 88  
+A LYS 89  2 97.62 1 89  
+A ALA 90  2 98.25 1 90  
+A ASN 91  2 98.44 1 91  
+A ALA 92  2 98.69 1 92  
+A PHE 93  2 98.75 1 93  
+A GLU 94  2 98.38 1 94  
+A ILE 95  2 98.19 1 95  
+A SER 96  2 96.94 1 96  
+A THR 97  2 94.12 1 97  
+A GLN 98  2 89.31 1 98  
+A THR 99  2 90.06 1 99  
+A GLU 100 2 92.75 1 100 
+A SER 101 2 95.38 1 101 
+A MET 102 2 97.69 1 102 
+A PHE 103 2 98.31 1 103 
+A PHE 104 2 98.69 1 104 
+A ILE 105 2 98.75 1 105 
+A ALA 106 2 98.75 1 106 
+A ASP 107 2 98.25 1 107 
+A THR 108 2 98.56 1 108 
+A ASP 109 2 98.50 1 109 
+A LYS 110 2 98.44 1 110 
+A GLU 111 2 98.56 1 111 
+A LYS 112 2 98.62 1 112 
+A GLU 113 2 98.56 1 113 
+A ASP 114 2 98.44 1 114 
+A TRP 115 2 98.38 1 115 
+A ILE 116 2 98.38 1 116 
+A ASN 117 2 97.94 1 117 
+A ALA 118 2 97.12 1 118 
+A ILE 119 2 96.81 1 119 
+A GLY 120 2 96.31 1 120 
+A ARG 121 2 94.62 1 121 
+A ALA 122 2 93.69 1 122 
+A ILE 123 2 92.56 1 123 
+A VAL 124 2 91.19 1 124 
+A LYS 125 2 89.31 1 125 
+A HIS 126 2 82.81 1 126 
+A SER 127 2 79.31 1 127 
+A ARG 128 2 62.44 1 128 
+A SER 129 2 60.62 1 129 
+A LEU 130 2 56.84 1 130 
+A LEU 131 2 57.72 1 131 
+A GLU 132 2 52.53 1 132 
+A HIS 133 2 52.28 1 133 
+A ASP 134 2 52.81 1 134 
+A ARG 135 2 51.56 1 135 
+A ALA 136 2 54.31 1 136 
+A ASP 137 2 53.22 1 137 
+A TYR 138 2 56.81 1 138 
+A THR 139 2 56.50 1 139 
+A ASN 140 2 49.59 1 140 
+A ASN 141 2 38.31 1 141 
+#
+_ma_software_group.group_id    1
+_ma_software_group.ordinal_id  1
+_ma_software_group.software_id 1
+#
+_ma_target_entity.data_id   1
+_ma_target_entity.entity_id 1
+_ma_target_entity.origin    "reference database"
+#
+_ma_target_entity_instance.asym_id   A
+_ma_target_entity_instance.details   .
+_ma_target_entity_instance.entity_id 1
+#
+_ma_target_ref_db_details.db_accession                 A8JAP8
+_ma_target_ref_db_details.db_code                      A8JAP8_CHLRE
+_ma_target_ref_db_details.db_name                      UNP
+_ma_target_ref_db_details.gene_name                    CHLRE_14g614350v5
+_ma_target_ref_db_details.ncbi_taxonomy_id             3055
+_ma_target_ref_db_details.organism_scientific          "Chlamydomonas reinhardtii"
+_ma_target_ref_db_details.seq_db_align_begin           1
+_ma_target_ref_db_details.seq_db_align_end             141
+_ma_target_ref_db_details.seq_db_isoform               ?
+_ma_target_ref_db_details.seq_db_sequence_checksum     716A1C23DBD62AE2
+_ma_target_ref_db_details.seq_db_sequence_version_date 2007-12-04
+_ma_target_ref_db_details.target_entity_id             1
+#
+loop_
+_ma_template_details.ordinal_id
+_ma_template_details.target_asym_id
+_ma_template_details.template_auth_asym_id
+_ma_template_details.template_data_id
+_ma_template_details.template_entity_type
+_ma_template_details.template_id
+_ma_template_details.template_model_num
+_ma_template_details.template_origin
+_ma_template_details.template_trans_matrix_id
+1 A A 2 polymer 1 1 "reference database" 1 
+2 A A 2 polymer 2 1 "reference database" 1 
+3 A A 2 polymer 3 1 "reference database" 1 
+4 A A 2 polymer 4 1 "reference database" 1 
+#
+loop_
+_ma_template_ref_db_details.db_accession_code
+_ma_template_ref_db_details.db_name
+_ma_template_ref_db_details.template_id
+6S9W PDB 1 
+4EJN PDB 2 
+2D9Z PDB 3 
+3TFM PDB 4 
+#
+_ma_template_trans_matrix.id               1
+_ma_template_trans_matrix.rot_matrix[1][1] 1.0
+_ma_template_trans_matrix.rot_matrix[1][2] 0.0
+_ma_template_trans_matrix.rot_matrix[1][3] 0.0
+_ma_template_trans_matrix.rot_matrix[2][1] 0.0
+_ma_template_trans_matrix.rot_matrix[2][2] 1.0
+_ma_template_trans_matrix.rot_matrix[2][3] 0.0
+_ma_template_trans_matrix.rot_matrix[3][1] 0.0
+_ma_template_trans_matrix.rot_matrix[3][2] 0.0
+_ma_template_trans_matrix.rot_matrix[3][3] 1.0
+_ma_template_trans_matrix.tr_vector[1]     0.0
+_ma_template_trans_matrix.tr_vector[2]     0.0
+_ma_template_trans_matrix.tr_vector[3]     0.0
+#
+loop_
+_pdbx_audit_revision_details.data_content_type
+_pdbx_audit_revision_details.description
+_pdbx_audit_revision_details.ordinal
+_pdbx_audit_revision_details.provider
+_pdbx_audit_revision_details.revision_ordinal
+_pdbx_audit_revision_details.type
+"Structure model" "Format fixes, new metadata, initial UniProt release" 3 repository 3 Remediation 
+"Structure model" "Improved prediction accuracy, small format fixes"    4 repository 4 Remediation 
+"Structure model" "Update to UniProt 2024_06, small format fixes"       5 repository 5 Release     
+"Structure model" "Update to UniProt 2025_03"                           6 repository 6 Release     
+#
+loop_
+_pdbx_audit_revision_history.data_content_type
+_pdbx_audit_revision_history.major_revision
+_pdbx_audit_revision_history.minor_revision
+_pdbx_audit_revision_history.ordinal
+_pdbx_audit_revision_history.revision_date
+"Structure model" 3 0 3 2022-06-01 
+"Structure model" 4 0 4 2022-09-30 
+"Structure model" 5 0 5 2025-03-31 
+"Structure model" 6 0 6 2025-08-01 
+#
+loop_
+_pdbx_data_usage.details
+_pdbx_data_usage.id
+_pdbx_data_usage.name
+_pdbx_data_usage.type
+_pdbx_data_usage.url
+"Data in this file is available under a CC-BY-4.0 license." 1 CC-BY-4.0 license    https://creativecommons.org/licenses/by/4.0/ 
+;ALPHAFOLD DATA, COPYRIGHT (2021) DEEPMIND TECHNOLOGIES LIMITED. THE INFORMATION
+PROVIDED IS THEORETICAL MODELLING ONLY AND CAUTION SHOULD BE EXERCISED IN ITS
+USE. IT IS PROVIDED "AS-IS" WITHOUT ANY WARRANTY OF ANY KIND, WHETHER EXPRESSED
+OR IMPLIED. NO WARRANTY IS GIVEN THAT USE OF THE INFORMATION SHALL NOT INFRINGE
+THE RIGHTS OF ANY THIRD PARTY. DISCLAIMER: THE INFORMATION IS NOT INTENDED TO BE
+A SUBSTITUTE FOR PROFESSIONAL MEDICAL ADVICE, DIAGNOSIS, OR TREATMENT, AND DOES
+NOT CONSTITUTE MEDICAL OR OTHER PROFESSIONAL ADVICE. IT IS AVAILABLE FOR
+ACADEMIC AND COMMERCIAL PURPOSES, UNDER CC-BY 4.0 LICENCE.
+;
+2 ?         disclaimer ?                                            
+#
+_pdbx_database_status.entry_id                      AF-A8JAP8-F1
+_pdbx_database_status.recvd_initial_deposition_date 2022-06-01
+_pdbx_database_status.status_code                   REL
+#
+loop_
+_pdbx_poly_seq_scheme.asym_id
+_pdbx_poly_seq_scheme.auth_seq_num
+_pdbx_poly_seq_scheme.entity_id
+_pdbx_poly_seq_scheme.hetero
+_pdbx_poly_seq_scheme.mon_id
+_pdbx_poly_seq_scheme.pdb_ins_code
+_pdbx_poly_seq_scheme.pdb_mon_id
+_pdbx_poly_seq_scheme.pdb_seq_num
+_pdbx_poly_seq_scheme.pdb_strand_id
+_pdbx_poly_seq_scheme.seq_id
+A 1   1 n MET . MET 1   A 1   
+A 2   1 n GLN . GLN 2   A 2   
+A 3   1 n ALA . ALA 3   A 3   
+A 4   1 n LEU . LEU 4   A 4   
+A 5   1 n THR . THR 5   A 5   
+A 6   1 n ASN . ASN 6   A 6   
+A 7   1 n THR . THR 7   A 7   
+A 8   1 n LEU . LEU 8   A 8   
+A 9   1 n TRP . TRP 9   A 9   
+A 10  1 n GLY . GLY 10  A 10  
+A 11  1 n GLY . GLY 11  A 11  
+A 12  1 n ALA . ALA 12  A 12  
+A 13  1 n LYS . LYS 13  A 13  
+A 14  1 n LYS . LYS 14  A 14  
+A 15  1 n ASP . ASP 15  A 15  
+A 16  1 n SER . SER 16  A 16  
+A 17  1 n CYS . CYS 17  A 17  
+A 18  1 n GLY . GLY 18  A 18  
+A 19  1 n GLY . GLY 19  A 19  
+A 20  1 n VAL . VAL 20  A 20  
+A 21  1 n GLU . GLU 21  A 21  
+A 22  1 n PHE . PHE 22  A 22  
+A 23  1 n TRP . TRP 23  A 23  
+A 24  1 n HIS . HIS 24  A 24  
+A 25  1 n SER . SER 25  A 25  
+A 26  1 n PRO . PRO 26  A 26  
+A 27  1 n GLU . GLU 27  A 27  
+A 28  1 n ARG . ARG 28  A 28  
+A 29  1 n CYS . CYS 29  A 29  
+A 30  1 n GLY . GLY 30  A 30  
+A 31  1 n TRP . TRP 31  A 31  
+A 32  1 n LEU . LEU 32  A 32  
+A 33  1 n GLN . GLN 33  A 33  
+A 34  1 n LYS . LYS 34  A 34  
+A 35  1 n GLN . GLN 35  A 35  
+A 36  1 n GLY . GLY 36  A 36  
+A 37  1 n GLU . GLU 37  A 37  
+A 38  1 n ILE . ILE 38  A 38  
+A 39  1 n ILE . ILE 39  A 39  
+A 40  1 n LYS . LYS 40  A 40  
+A 41  1 n THR . THR 41  A 41  
+A 42  1 n TRP . TRP 42  A 42  
+A 43  1 n ARG . ARG 43  A 43  
+A 44  1 n ARG . ARG 44  A 44  
+A 45  1 n ARG . ARG 45  A 45  
+A 46  1 n TRP . TRP 46  A 46  
+A 47  1 n PHE . PHE 47  A 47  
+A 48  1 n VAL . VAL 48  A 48  
+A 49  1 n MET . MET 49  A 49  
+A 50  1 n LYS . LYS 50  A 50  
+A 51  1 n GLN . GLN 51  A 51  
+A 52  1 n GLY . GLY 52  A 52  
+A 53  1 n LYS . LYS 53  A 53  
+A 54  1 n ILE . ILE 54  A 54  
+A 55  1 n PHE . PHE 55  A 55  
+A 56  1 n TRP . TRP 56  A 56  
+A 57  1 n PHE . PHE 57  A 57  
+A 58  1 n LYS . LYS 58  A 58  
+A 59  1 n SER . SER 59  A 59  
+A 60  1 n ASP . ASP 60  A 60  
+A 61  1 n VAL . VAL 61  A 61  
+A 62  1 n VAL . VAL 62  A 62  
+A 63  1 n THR . THR 63  A 63  
+A 64  1 n PRO . PRO 64  A 64  
+A 65  1 n ASP . ASP 65  A 65  
+A 66  1 n SER . SER 66  A 66  
+A 67  1 n VAL . VAL 67  A 67  
+A 68  1 n PRO . PRO 68  A 68  
+A 69  1 n ARG . ARG 69  A 69  
+A 70  1 n GLY . GLY 70  A 70  
+A 71  1 n VAL . VAL 71  A 71  
+A 72  1 n ILE . ILE 72  A 72  
+A 73  1 n ASP . ASP 73  A 73  
+A 74  1 n VAL . VAL 74  A 74  
+A 75  1 n ASN . ASN 75  A 75  
+A 76  1 n LYS . LYS 76  A 76  
+A 77  1 n CYS . CYS 77  A 77  
+A 78  1 n LEU . LEU 78  A 78  
+A 79  1 n SER . SER 79  A 79  
+A 80  1 n ILE . ILE 80  A 80  
+A 81  1 n LYS . LYS 81  A 81  
+A 82  1 n GLY . GLY 82  A 82  
+A 83  1 n ALA . ALA 83  A 83  
+A 84  1 n GLU . GLU 84  A 84  
+A 85  1 n ASP . ASP 85  A 85  
+A 86  1 n THR . THR 86  A 86  
+A 87  1 n ILE . ILE 87  A 87  
+A 88  1 n ASN . ASN 88  A 88  
+A 89  1 n LYS . LYS 89  A 89  
+A 90  1 n ALA . ALA 90  A 90  
+A 91  1 n ASN . ASN 91  A 91  
+A 92  1 n ALA . ALA 92  A 92  
+A 93  1 n PHE . PHE 93  A 93  
+A 94  1 n GLU . GLU 94  A 94  
+A 95  1 n ILE . ILE 95  A 95  
+A 96  1 n SER . SER 96  A 96  
+A 97  1 n THR . THR 97  A 97  
+A 98  1 n GLN . GLN 98  A 98  
+A 99  1 n THR . THR 99  A 99  
+A 100 1 n GLU . GLU 100 A 100 
+A 101 1 n SER . SER 101 A 101 
+A 102 1 n MET . MET 102 A 102 
+A 103 1 n PHE . PHE 103 A 103 
+A 104 1 n PHE . PHE 104 A 104 
+A 105 1 n ILE . ILE 105 A 105 
+A 106 1 n ALA . ALA 106 A 106 
+A 107 1 n ASP . ASP 107 A 107 
+A 108 1 n THR . THR 108 A 108 
+A 109 1 n ASP . ASP 109 A 109 
+A 110 1 n LYS . LYS 110 A 110 
+A 111 1 n GLU . GLU 111 A 111 
+A 112 1 n LYS . LYS 112 A 112 
+A 113 1 n GLU . GLU 113 A 113 
+A 114 1 n ASP . ASP 114 A 114 
+A 115 1 n TRP . TRP 115 A 115 
+A 116 1 n ILE . ILE 116 A 116 
+A 117 1 n ASN . ASN 117 A 117 
+A 118 1 n ALA . ALA 118 A 118 
+A 119 1 n ILE . ILE 119 A 119 
+A 120 1 n GLY . GLY 120 A 120 
+A 121 1 n ARG . ARG 121 A 121 
+A 122 1 n ALA . ALA 122 A 122 
+A 123 1 n ILE . ILE 123 A 123 
+A 124 1 n VAL . VAL 124 A 124 
+A 125 1 n LYS . LYS 125 A 125 
+A 126 1 n HIS . HIS 126 A 126 
+A 127 1 n SER . SER 127 A 127 
+A 128 1 n ARG . ARG 128 A 128 
+A 129 1 n SER . SER 129 A 129 
+A 130 1 n LEU . LEU 130 A 130 
+A 131 1 n LEU . LEU 131 A 131 
+A 132 1 n GLU . GLU 132 A 132 
+A 133 1 n HIS . HIS 133 A 133 
+A 134 1 n ASP . ASP 134 A 134 
+A 135 1 n ARG . ARG 135 A 135 
+A 136 1 n ALA . ALA 136 A 136 
+A 137 1 n ASP . ASP 137 A 137 
+A 138 1 n TYR . TYR 138 A 138 
+A 139 1 n THR . THR 139 A 139 
+A 140 1 n ASN . ASN 140 A 140 
+A 141 1 n ASN . ASN 141 A 141 
+#
+loop_
+_software.classification
+_software.date
+_software.description
+_software.name
+_software.pdbx_ordinal
+_software.type
+_software.version
+other ? "Structure prediction" AlphaFold 1 package v2.0 
+other ? "Secondary structure"  dssp      2 library 4    
+#
+_struct_asym.entity_id 1
+_struct_asym.id        A
+#
+loop_
+_struct_conf.beg_auth_asym_id
+_struct_conf.beg_auth_comp_id
+_struct_conf.beg_auth_seq_id
+_struct_conf.beg_label_asym_id
+_struct_conf.beg_label_comp_id
+_struct_conf.beg_label_seq_id
+_struct_conf.conf_type_id
+_struct_conf.end_auth_asym_id
+_struct_conf.end_auth_comp_id
+_struct_conf.end_auth_seq_id
+_struct_conf.end_label_asym_id
+_struct_conf.end_label_comp_id
+_struct_conf.end_label_seq_id
+_struct_conf.id
+_struct_conf.pdbx_beg_PDB_ins_code
+_struct_conf.pdbx_end_PDB_ins_code
+A SER 16  A SER 16  TURN_TY1_P   A GLY 19  A GLY 19  TURN_TY1_P1   ? ? 
+A PHE 22  A PHE 22  TURN_TY1_P   A TRP 23  A TRP 23  TURN_TY1_P2   ? ? 
+A HIS 24  A HIS 24  BEND         A SER 25  A SER 25  BEND1         ? ? 
+A GLU 27  A GLU 27  BEND         A GLU 27  A GLU 27  BEND2         ? ? 
+A ARG 28  A ARG 28  STRN         A GLN 35  A GLN 35  STRN1         ? ? 
+A GLY 36  A GLY 36  HELX_LH_PP_P A GLY 36  A GLY 36  HELX_LH_PP_P1 ? ? 
+A GLU 37  A GLU 37  BEND         A ILE 39  A ILE 39  BEND3         ? ? 
+A TRP 42  A TRP 42  STRN         A LYS 50  A LYS 50  STRN2         ? ? 
+A GLN 51  A GLN 51  TURN_TY1_P   A GLY 52  A GLY 52  TURN_TY1_P3   ? ? 
+A LYS 53  A LYS 53  STRN         A PHE 57  A PHE 57  STRN3         ? ? 
+A LYS 58  A LYS 58  BEND         A ASP 60  A ASP 60  BEND4         ? ? 
+A PRO 64  A PRO 64  TURN_TY1_P   A ASP 65  A ASP 65  TURN_TY1_P4   ? ? 
+A SER 66  A SER 66  HELX_LH_PP_P A PRO 68  A PRO 68  HELX_LH_PP_P2 ? ? 
+A ARG 69  A ARG 69  BEND         A ARG 69  A ARG 69  BEND5         ? ? 
+A GLY 70  A GLY 70  STRN         A ASP 73  A ASP 73  STRN4         ? ? 
+A VAL 74  A VAL 74  HELX_RH_3T_P A LYS 76  A LYS 76  HELX_RH_3T_P1 ? ? 
+A CYS 77  A CYS 77  STRN         A GLY 82  A GLY 82  STRN5         ? ? 
+A GLU 84  A GLU 84  HELX_RH_AL_P A ILE 87  A ILE 87  HELX_RH_AL_P1 ? ? 
+A ASN 88  A ASN 88  TURN_TY1_P   A ASN 88  A ASN 88  TURN_TY1_P5   ? ? 
+A ALA 90  A ALA 90  TURN_TY1_P   A ASN 91  A ASN 91  TURN_TY1_P6   ? ? 
+A ALA 92  A ALA 92  STRN         A THR 97  A THR 97  STRN6         ? ? 
+A GLN 98  A GLN 98  BEND         A THR 99  A THR 99  BEND6         ? ? 
+A SER 101 A SER 101 STRN         A ILE 105 A ILE 105 STRN7         ? ? 
+A ASP 107 A ASP 107 BEND         A THR 108 A THR 108 BEND7         ? ? 
+A ASP 109 A ASP 109 HELX_RH_AL_P A ALA 136 A ALA 136 HELX_RH_AL_P2 ? ? 
+A ASP 137 A ASP 137 HELX_RH_3T_P A THR 139 A THR 139 HELX_RH_3T_P2 ? ? 
+#
+loop_
+_struct_conf_type.criteria
+_struct_conf_type.id
+DSSP TURN_TY1_P   
+DSSP BEND         
+DSSP STRN         
+DSSP HELX_LH_PP_P 
+DSSP HELX_RH_3T_P 
+DSSP HELX_RH_AL_P 
+#
+_struct_ref.db_code                  A8JAP8_CHLRE
+_struct_ref.db_name                  UNP
+_struct_ref.entity_id                1
+_struct_ref.id                       1
+_struct_ref.pdbx_align_begin         1
+_struct_ref.pdbx_align_end           141
+_struct_ref.pdbx_db_accession        A8JAP8
+_struct_ref.pdbx_db_isoform          ?
+_struct_ref.pdbx_seq_one_letter_code 
+;MQALTNTLWGGAKKDSCGGVEFWHSPERCGWLQKQGEIIKTWRRRWFVMKQGKIFWFKSDVVTPDSVPRGVIDVNKCLSI
+KGAEDTINKANAFEISTQTESMFFIADTDKEKEDWINAIGRAIVKHSRSLLEHDRADYTNN
+;
+#
+_struct_ref_seq.align_id                    1
+_struct_ref_seq.db_align_beg                1
+_struct_ref_seq.db_align_end                141
+_struct_ref_seq.pdbx_PDB_id_code            AF-A8JAP8-F1
+_struct_ref_seq.pdbx_auth_seq_align_beg     1
+_struct_ref_seq.pdbx_auth_seq_align_end     141
+_struct_ref_seq.pdbx_db_accession           A8JAP8
+_struct_ref_seq.pdbx_db_align_beg_ins_code  ?
+_struct_ref_seq.pdbx_db_align_end_ins_code  ?
+_struct_ref_seq.pdbx_seq_align_beg_ins_code ?
+_struct_ref_seq.pdbx_seq_align_end_ins_code ?
+_struct_ref_seq.pdbx_strand_id              A
+_struct_ref_seq.ref_id                      1
+_struct_ref_seq.seq_align_beg               1
+_struct_ref_seq.seq_align_end               141
+#
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.pdbx_formal_charge
+_atom_site.auth_seq_id
+_atom_site.auth_comp_id
+_atom_site.auth_asym_id
+_atom_site.auth_atom_id
+_atom_site.pdbx_PDB_model_num
+_atom_site.pdbx_sifts_xref_db_acc
+_atom_site.pdbx_sifts_xref_db_name
+_atom_site.pdbx_sifts_xref_db_num
+_atom_site.pdbx_sifts_xref_db_res
+ATOM 1    N N   . MET A 1 1   ? 42.272  -45.620 7.767   1.00 39.25 ? 1   MET A N   1 A8JAP8 UNP 1   M 
+ATOM 2    C CA  . MET A 1 1   ? 41.651  -44.297 7.975   1.00 39.25 ? 1   MET A CA  1 A8JAP8 UNP 1   M 
+ATOM 3    C C   . MET A 1 1   ? 40.905  -43.901 6.715   1.00 39.25 ? 1   MET A C   1 A8JAP8 UNP 1   M 
+ATOM 4    C CB  . MET A 1 1   ? 42.696  -43.202 8.279   1.00 39.25 ? 1   MET A CB  1 A8JAP8 UNP 1   M 
+ATOM 5    O O   . MET A 1 1   ? 41.567  -43.626 5.728   1.00 39.25 ? 1   MET A O   1 A8JAP8 UNP 1   M 
+ATOM 6    C CG  . MET A 1 1   ? 43.184  -43.205 9.729   1.00 39.25 ? 1   MET A CG  1 A8JAP8 UNP 1   M 
+ATOM 7    S SD  . MET A 1 1   ? 43.809  -41.592 10.273  1.00 39.25 ? 1   MET A SD  1 A8JAP8 UNP 1   M 
+ATOM 8    C CE  . MET A 1 1   ? 45.479  -41.566 9.565   1.00 39.25 ? 1   MET A CE  1 A8JAP8 UNP 1   M 
+ATOM 9    N N   . GLN A 1 2   ? 39.574  -43.904 6.741   1.00 34.91 ? 2   GLN A N   1 A8JAP8 UNP 2   Q 
+ATOM 10   C CA  . GLN A 1 2   ? 38.738  -42.789 6.283   1.00 34.91 ? 2   GLN A CA  1 A8JAP8 UNP 2   Q 
+ATOM 11   C C   . GLN A 1 2   ? 37.287  -43.079 6.690   1.00 34.91 ? 2   GLN A C   1 A8JAP8 UNP 2   Q 
+ATOM 12   C CB  . GLN A 1 2   ? 38.885  -42.465 4.785   1.00 34.91 ? 2   GLN A CB  1 A8JAP8 UNP 2   Q 
+ATOM 13   O O   . GLN A 1 2   ? 36.764  -44.169 6.480   1.00 34.91 ? 2   GLN A O   1 A8JAP8 UNP 2   Q 
+ATOM 14   C CG  . GLN A 1 2   ? 39.831  -41.257 4.608   1.00 34.91 ? 2   GLN A CG  1 A8JAP8 UNP 2   Q 
+ATOM 15   C CD  . GLN A 1 2   ? 40.187  -40.982 3.153   1.00 34.91 ? 2   GLN A CD  1 A8JAP8 UNP 2   Q 
+ATOM 16   N NE2 . GLN A 1 2   ? 41.397  -40.561 2.859   1.00 34.91 ? 2   GLN A NE2 1 A8JAP8 UNP 2   Q 
+ATOM 17   O OE1 . GLN A 1 2   ? 39.382  -41.119 2.254   1.00 34.91 ? 2   GLN A OE1 1 A8JAP8 UNP 2   Q 
+ATOM 18   N N   . ALA A 1 3   ? 36.738  -42.106 7.408   1.00 33.62 ? 3   ALA A N   1 A8JAP8 UNP 3   A 
+ATOM 19   C CA  . ALA A 1 3   ? 35.451  -42.078 8.081   1.00 33.62 ? 3   ALA A CA  1 A8JAP8 UNP 3   A 
+ATOM 20   C C   . ALA A 1 3   ? 34.325  -41.787 7.069   1.00 33.62 ? 3   ALA A C   1 A8JAP8 UNP 3   A 
+ATOM 21   C CB  . ALA A 1 3   ? 35.605  -40.994 9.158   1.00 33.62 ? 3   ALA A CB  1 A8JAP8 UNP 3   A 
+ATOM 22   O O   . ALA A 1 3   ? 34.526  -41.022 6.134   1.00 33.62 ? 3   ALA A O   1 A8JAP8 UNP 3   A 
+ATOM 23   N N   . LEU A 1 4   ? 33.227  -42.539 7.151   1.00 33.94 ? 4   LEU A N   1 A8JAP8 UNP 4   L 
+ATOM 24   C CA  . LEU A 1 4   ? 31.906  -42.143 7.672   1.00 33.94 ? 4   LEU A CA  1 A8JAP8 UNP 4   L 
+ATOM 25   C C   . LEU A 1 4   ? 30.974  -41.436 6.673   1.00 33.94 ? 4   LEU A C   1 A8JAP8 UNP 4   L 
+ATOM 26   C CB  . LEU A 1 4   ? 31.935  -41.432 9.039   1.00 33.94 ? 4   LEU A CB  1 A8JAP8 UNP 4   L 
+ATOM 27   O O   . LEU A 1 4   ? 31.306  -40.468 5.999   1.00 33.94 ? 4   LEU A O   1 A8JAP8 UNP 4   L 
+ATOM 28   C CG  . LEU A 1 4   ? 32.390  -42.292 10.234  1.00 33.94 ? 4   LEU A CG  1 A8JAP8 UNP 4   L 
+ATOM 29   C CD1 . LEU A 1 4   ? 32.414  -41.431 11.498  1.00 33.94 ? 4   LEU A CD1 1 A8JAP8 UNP 4   L 
+ATOM 30   C CD2 . LEU A 1 4   ? 31.472  -43.487 10.500  1.00 33.94 ? 4   LEU A CD2 1 A8JAP8 UNP 4   L 
+ATOM 31   N N   . THR A 1 5   ? 29.768  -41.992 6.646   1.00 44.91 ? 5   THR A N   1 A8JAP8 UNP 5   T 
+ATOM 32   C CA  . THR A 1 5   ? 28.551  -41.604 5.941   1.00 44.91 ? 5   THR A CA  1 A8JAP8 UNP 5   T 
+ATOM 33   C C   . THR A 1 5   ? 28.026  -40.239 6.393   1.00 44.91 ? 5   THR A C   1 A8JAP8 UNP 5   T 
+ATOM 34   C CB  . THR A 1 5   ? 27.486  -42.668 6.292   1.00 44.91 ? 5   THR A CB  1 A8JAP8 UNP 5   T 
+ATOM 35   O O   . THR A 1 5   ? 28.216  -39.855 7.545   1.00 44.91 ? 5   THR A O   1 A8JAP8 UNP 5   T 
+ATOM 36   C CG2 . THR A 1 5   ? 27.831  -44.054 5.742   1.00 44.91 ? 5   THR A CG2 1 A8JAP8 UNP 5   T 
+ATOM 37   O OG1 . THR A 1 5   ? 27.392  -42.825 7.694   1.00 44.91 ? 5   THR A OG1 1 A8JAP8 UNP 5   T 
+ATOM 38   N N   . ASN A 1 6   ? 27.274  -39.546 5.531   1.00 30.11 ? 6   ASN A N   1 A8JAP8 UNP 6   N 
+ATOM 39   C CA  . ASN A 1 6   ? 25.847  -39.291 5.774   1.00 30.11 ? 6   ASN A CA  1 A8JAP8 UNP 6   N 
+ATOM 40   C C   . ASN A 1 6   ? 25.208  -38.438 4.670   1.00 30.11 ? 6   ASN A C   1 A8JAP8 UNP 6   N 
+ATOM 41   C CB  . ASN A 1 6   ? 25.557  -38.679 7.163   1.00 30.11 ? 6   ASN A CB  1 A8JAP8 UNP 6   N 
+ATOM 42   O O   . ASN A 1 6   ? 25.593  -37.304 4.399   1.00 30.11 ? 6   ASN A O   1 A8JAP8 UNP 6   N 
+ATOM 43   C CG  . ASN A 1 6   ? 25.402  -39.739 8.248   1.00 30.11 ? 6   ASN A CG  1 A8JAP8 UNP 6   N 
+ATOM 44   N ND2 . ASN A 1 6   ? 25.335  -39.342 9.495   1.00 30.11 ? 6   ASN A ND2 1 A8JAP8 UNP 6   N 
+ATOM 45   O OD1 . ASN A 1 6   ? 25.320  -40.935 7.998   1.00 30.11 ? 6   ASN A OD1 1 A8JAP8 UNP 6   N 
+ATOM 46   N N   . THR A 1 7   ? 24.177  -39.041 4.083   1.00 40.41 ? 7   THR A N   1 A8JAP8 UNP 7   T 
+ATOM 47   C CA  . THR A 1 7   ? 22.939  -38.466 3.555   1.00 40.41 ? 7   THR A CA  1 A8JAP8 UNP 7   T 
+ATOM 48   C C   . THR A 1 7   ? 22.684  -37.020 3.989   1.00 40.41 ? 7   THR A C   1 A8JAP8 UNP 7   T 
+ATOM 49   C CB  . THR A 1 7   ? 21.801  -39.360 4.090   1.00 40.41 ? 7   THR A CB  1 A8JAP8 UNP 7   T 
+ATOM 50   O O   . THR A 1 7   ? 22.393  -36.751 5.155   1.00 40.41 ? 7   THR A O   1 A8JAP8 UNP 7   T 
+ATOM 51   C CG2 . THR A 1 7   ? 20.452  -39.113 3.425   1.00 40.41 ? 7   THR A CG2 1 A8JAP8 UNP 7   T 
+ATOM 52   O OG1 . THR A 1 7   ? 22.133  -40.718 3.869   1.00 40.41 ? 7   THR A OG1 1 A8JAP8 UNP 7   T 
+ATOM 53   N N   . LEU A 1 8   ? 22.728  -36.092 3.031   1.00 37.75 ? 8   LEU A N   1 A8JAP8 UNP 8   L 
+ATOM 54   C CA  . LEU A 1 8   ? 22.253  -34.729 3.240   1.00 37.75 ? 8   LEU A CA  1 A8JAP8 UNP 8   L 
+ATOM 55   C C   . LEU A 1 8   ? 20.735  -34.688 3.071   1.00 37.75 ? 8   LEU A C   1 A8JAP8 UNP 8   L 
+ATOM 56   C CB  . LEU A 1 8   ? 22.992  -33.738 2.326   1.00 37.75 ? 8   LEU A CB  1 A8JAP8 UNP 8   L 
+ATOM 57   O O   . LEU A 1 8   ? 20.186  -34.908 1.993   1.00 37.75 ? 8   LEU A O   1 A8JAP8 UNP 8   L 
+ATOM 58   C CG  . LEU A 1 8   ? 24.385  -33.362 2.867   1.00 37.75 ? 8   LEU A CG  1 A8JAP8 UNP 8   L 
+ATOM 59   C CD1 . LEU A 1 8   ? 25.188  -32.657 1.775   1.00 37.75 ? 8   LEU A CD1 1 A8JAP8 UNP 8   L 
+ATOM 60   C CD2 . LEU A 1 8   ? 24.301  -32.412 4.069   1.00 37.75 ? 8   LEU A CD2 1 A8JAP8 UNP 8   L 
+ATOM 61   N N   . TRP A 1 9   ? 20.086  -34.398 4.192   1.00 38.91 ? 9   TRP A N   1 A8JAP8 UNP 9   W 
+ATOM 62   C CA  . TRP A 1 9   ? 18.686  -34.035 4.336   1.00 38.91 ? 9   TRP A CA  1 A8JAP8 UNP 9   W 
+ATOM 63   C C   . TRP A 1 9   ? 18.359  -32.860 3.399   1.00 38.91 ? 9   TRP A C   1 A8JAP8 UNP 9   W 
+ATOM 64   C CB  . TRP A 1 9   ? 18.472  -33.677 5.823   1.00 38.91 ? 9   TRP A CB  1 A8JAP8 UNP 9   W 
+ATOM 65   O O   . TRP A 1 9   ? 18.681  -31.705 3.680   1.00 38.91 ? 9   TRP A O   1 A8JAP8 UNP 9   W 
+ATOM 66   C CG  . TRP A 1 9   ? 17.261  -34.243 6.487   1.00 38.91 ? 9   TRP A CG  1 A8JAP8 UNP 9   W 
+ATOM 67   C CD1 . TRP A 1 9   ? 16.006  -33.748 6.407   1.00 38.91 ? 9   TRP A CD1 1 A8JAP8 UNP 9   W 
+ATOM 68   C CD2 . TRP A 1 9   ? 17.192  -35.380 7.402   1.00 38.91 ? 9   TRP A CD2 1 A8JAP8 UNP 9   W 
+ATOM 69   C CE2 . TRP A 1 9   ? 15.847  -35.501 7.862   1.00 38.91 ? 9   TRP A CE2 1 A8JAP8 UNP 9   W 
+ATOM 70   C CE3 . TRP A 1 9   ? 18.131  -36.310 7.900   1.00 38.91 ? 9   TRP A CE3 1 A8JAP8 UNP 9   W 
+ATOM 71   N NE1 . TRP A 1 9   ? 15.167  -34.492 7.214   1.00 38.91 ? 9   TRP A NE1 1 A8JAP8 UNP 9   W 
+ATOM 72   C CH2 . TRP A 1 9   ? 16.412  -37.396 9.256   1.00 38.91 ? 9   TRP A CH2 1 A8JAP8 UNP 9   W 
+ATOM 73   C CZ2 . TRP A 1 9   ? 15.453  -36.488 8.777   1.00 38.91 ? 9   TRP A CZ2 1 A8JAP8 UNP 9   W 
+ATOM 74   C CZ3 . TRP A 1 9   ? 17.745  -37.308 8.816   1.00 38.91 ? 9   TRP A CZ3 1 A8JAP8 UNP 9   W 
+ATOM 75   N N   . GLY A 1 10  ? 17.717  -33.148 2.268   1.00 36.47 ? 10  GLY A N   1 A8JAP8 UNP 10  G 
+ATOM 76   C CA  . GLY A 1 10  ? 17.065  -32.141 1.439   1.00 36.47 ? 10  GLY A CA  1 A8JAP8 UNP 10  G 
+ATOM 77   C C   . GLY A 1 10  ? 15.828  -31.632 2.167   1.00 36.47 ? 10  GLY A C   1 A8JAP8 UNP 10  G 
+ATOM 78   O O   . GLY A 1 10  ? 14.734  -32.153 1.976   1.00 36.47 ? 10  GLY A O   1 A8JAP8 UNP 10  G 
+ATOM 79   N N   . GLY A 1 11  ? 16.006  -30.655 3.057   1.00 32.78 ? 11  GLY A N   1 A8JAP8 UNP 11  G 
+ATOM 80   C CA  . GLY A 1 11  ? 14.900  -29.972 3.717   1.00 32.78 ? 11  GLY A CA  1 A8JAP8 UNP 11  G 
+ATOM 81   C C   . GLY A 1 11  ? 14.007  -29.313 2.670   1.00 32.78 ? 11  GLY A C   1 A8JAP8 UNP 11  G 
+ATOM 82   O O   . GLY A 1 11  ? 14.393  -28.313 2.064   1.00 32.78 ? 11  GLY A O   1 A8JAP8 UNP 11  G 
+ATOM 83   N N   . ALA A 1 12  ? 12.821  -29.883 2.455   1.00 37.62 ? 12  ALA A N   1 A8JAP8 UNP 12  A 
+ATOM 84   C CA  . ALA A 1 12  ? 11.766  -29.271 1.668   1.00 37.62 ? 12  ALA A CA  1 A8JAP8 UNP 12  A 
+ATOM 85   C C   . ALA A 1 12  ? 11.500  -27.865 2.224   1.00 37.62 ? 12  ALA A C   1 A8JAP8 UNP 12  A 
+ATOM 86   C CB  . ALA A 1 12  ? 10.523  -30.170 1.730   1.00 37.62 ? 12  ALA A CB  1 A8JAP8 UNP 12  A 
+ATOM 87   O O   . ALA A 1 12  ? 11.093  -27.701 3.379   1.00 37.62 ? 12  ALA A O   1 A8JAP8 UNP 12  A 
+ATOM 88   N N   . LYS A 1 13  ? 11.766  -26.834 1.415   1.00 44.50 ? 13  LYS A N   1 A8JAP8 UNP 13  K 
+ATOM 89   C CA  . LYS A 1 13  ? 11.306  -25.480 1.715   1.00 44.50 ? 13  LYS A CA  1 A8JAP8 UNP 13  K 
+ATOM 90   C C   . LYS A 1 13  ? 9.786   -25.548 1.759   1.00 44.50 ? 13  LYS A C   1 A8JAP8 UNP 13  K 
+ATOM 91   C CB  . LYS A 1 13  ? 11.773  -24.481 0.648   1.00 44.50 ? 13  LYS A CB  1 A8JAP8 UNP 13  K 
+ATOM 92   O O   . LYS A 1 13  ? 9.155   -25.741 0.732   1.00 44.50 ? 13  LYS A O   1 A8JAP8 UNP 13  K 
+ATOM 93   C CG  . LYS A 1 13  ? 13.253  -24.109 0.797   1.00 44.50 ? 13  LYS A CG  1 A8JAP8 UNP 13  K 
+ATOM 94   C CD  . LYS A 1 13  ? 13.618  -23.058 -0.258  1.00 44.50 ? 13  LYS A CD  1 A8JAP8 UNP 13  K 
+ATOM 95   C CE  . LYS A 1 13  ? 15.088  -22.652 -0.141  1.00 44.50 ? 13  LYS A CE  1 A8JAP8 UNP 13  K 
+ATOM 96   N NZ  . LYS A 1 13  ? 15.480  -21.784 -1.278  1.00 44.50 ? 13  LYS A NZ  1 A8JAP8 UNP 13  K 
+ATOM 97   N N   . LYS A 1 14  ? 9.220   -25.425 2.958   1.00 43.25 ? 14  LYS A N   1 A8JAP8 UNP 14  K 
+ATOM 98   C CA  . LYS A 1 14  ? 7.780   -25.287 3.169   1.00 43.25 ? 14  LYS A CA  1 A8JAP8 UNP 14  K 
+ATOM 99   C C   . LYS A 1 14  ? 7.306   -24.120 2.306   1.00 43.25 ? 14  LYS A C   1 A8JAP8 UNP 14  K 
+ATOM 100  C CB  . LYS A 1 14  ? 7.547   -25.067 4.674   1.00 43.25 ? 14  LYS A CB  1 A8JAP8 UNP 14  K 
+ATOM 101  O O   . LYS A 1 14  ? 7.729   -22.986 2.552   1.00 43.25 ? 14  LYS A O   1 A8JAP8 UNP 14  K 
+ATOM 102  C CG  . LYS A 1 14  ? 6.087   -25.253 5.105   1.00 43.25 ? 14  LYS A CG  1 A8JAP8 UNP 14  K 
+ATOM 103  C CD  . LYS A 1 14  ? 5.959   -25.030 6.620   1.00 43.25 ? 14  LYS A CD  1 A8JAP8 UNP 14  K 
+ATOM 104  C CE  . LYS A 1 14  ? 4.545   -25.381 7.096   1.00 43.25 ? 14  LYS A CE  1 A8JAP8 UNP 14  K 
+ATOM 105  N NZ  . LYS A 1 14  ? 4.385   -25.180 8.560   1.00 43.25 ? 14  LYS A NZ  1 A8JAP8 UNP 14  K 
+ATOM 106  N N   . ASP A 1 15  ? 6.501   -24.412 1.289   1.00 50.50 ? 15  ASP A N   1 A8JAP8 UNP 15  D 
+ATOM 107  C CA  . ASP A 1 15  ? 5.973   -23.434 0.343   1.00 50.50 ? 15  ASP A CA  1 A8JAP8 UNP 15  D 
+ATOM 108  C C   . ASP A 1 15  ? 5.349   -22.274 1.116   1.00 50.50 ? 15  ASP A C   1 A8JAP8 UNP 15  D 
+ATOM 109  C CB  . ASP A 1 15  ? 4.948   -24.095 -0.588  1.00 50.50 ? 15  ASP A CB  1 A8JAP8 UNP 15  D 
+ATOM 110  O O   . ASP A 1 15  ? 4.254   -22.358 1.670   1.00 50.50 ? 15  ASP A O   1 A8JAP8 UNP 15  D 
+ATOM 111  C CG  . ASP A 1 15  ? 5.602   -25.164 -1.460  1.00 50.50 ? 15  ASP A CG  1 A8JAP8 UNP 15  D 
+ATOM 112  O OD1 . ASP A 1 15  ? 6.640   -24.828 -2.069  1.00 50.50 ? 15  ASP A OD1 1 A8JAP8 UNP 15  D 
+ATOM 113  O OD2 . ASP A 1 15  ? 5.085   -26.299 -1.445  1.00 50.50 ? 15  ASP A OD2 1 A8JAP8 UNP 15  D 
+ATOM 114  N N   . SER A 1 16  ? 6.086   -21.169 1.215   1.00 50.28 ? 16  SER A N   1 A8JAP8 UNP 16  S 
+ATOM 115  C CA  . SER A 1 16  ? 5.702   -20.039 2.069   1.00 50.28 ? 16  SER A CA  1 A8JAP8 UNP 16  S 
+ATOM 116  C C   . SER A 1 16  ? 4.591   -19.199 1.431   1.00 50.28 ? 16  SER A C   1 A8JAP8 UNP 16  S 
+ATOM 117  C CB  . SER A 1 16  ? 6.923   -19.183 2.414   1.00 50.28 ? 16  SER A CB  1 A8JAP8 UNP 16  S 
+ATOM 118  O O   . SER A 1 16  ? 4.193   -18.169 1.965   1.00 50.28 ? 16  SER A O   1 A8JAP8 UNP 16  S 
+ATOM 119  O OG  . SER A 1 16  ? 8.076   -19.985 2.620   1.00 50.28 ? 16  SER A OG  1 A8JAP8 UNP 16  S 
+ATOM 120  N N   . CYS A 1 17  ? 4.092   -19.633 0.274   1.00 54.97 ? 17  CYS A N   1 A8JAP8 UNP 17  C 
+ATOM 121  C CA  . CYS A 1 17  ? 3.076   -18.959 -0.511  1.00 54.97 ? 17  CYS A CA  1 A8JAP8 UNP 17  C 
+ATOM 122  C C   . CYS A 1 17  ? 2.002   -19.953 -0.973  1.00 54.97 ? 17  CYS A C   1 A8JAP8 UNP 17  C 
+ATOM 123  C CB  . CYS A 1 17  ? 3.762   -18.215 -1.663  1.00 54.97 ? 17  CYS A CB  1 A8JAP8 UNP 17  C 
+ATOM 124  O O   . CYS A 1 17  ? 1.589   -19.925 -2.127  1.00 54.97 ? 17  CYS A O   1 A8JAP8 UNP 17  C 
+ATOM 125  S SG  . CYS A 1 17  ? 2.676   -16.869 -2.191  1.00 54.97 ? 17  CYS A SG  1 A8JAP8 UNP 17  C 
+ATOM 126  N N   . GLY A 1 18  ? 1.569   -20.859 -0.087  1.00 47.19 ? 18  GLY A N   1 A8JAP8 UNP 18  G 
+ATOM 127  C CA  . GLY A 1 18  ? 0.463   -21.774 -0.375  1.00 47.19 ? 18  GLY A CA  1 A8JAP8 UNP 18  G 
+ATOM 128  C C   . GLY A 1 18  ? -0.750  -21.003 -0.910  1.00 47.19 ? 18  GLY A C   1 A8JAP8 UNP 18  G 
+ATOM 129  O O   . GLY A 1 18  ? -1.388  -20.253 -0.164  1.00 47.19 ? 18  GLY A O   1 A8JAP8 UNP 18  G 
+ATOM 130  N N   . GLY A 1 19  ? -0.997  -21.133 -2.215  1.00 59.31 ? 19  GLY A N   1 A8JAP8 UNP 19  G 
+ATOM 131  C CA  . GLY A 1 19  ? -2.205  -20.677 -2.904  1.00 59.31 ? 19  GLY A CA  1 A8JAP8 UNP 19  G 
+ATOM 132  C C   . GLY A 1 19  ? -2.083  -19.501 -3.883  1.00 59.31 ? 19  GLY A C   1 A8JAP8 UNP 19  G 
+ATOM 133  O O   . GLY A 1 19  ? -3.002  -19.339 -4.676  1.00 59.31 ? 19  GLY A O   1 A8JAP8 UNP 19  G 
+ATOM 134  N N   . VAL A 1 20  ? -1.007  -18.697 -3.899  1.00 64.94 ? 20  VAL A N   1 A8JAP8 UNP 20  V 
+ATOM 135  C CA  . VAL A 1 20  ? -0.954  -17.550 -4.838  1.00 64.94 ? 20  VAL A CA  1 A8JAP8 UNP 20  V 
+ATOM 136  C C   . VAL A 1 20  ? -0.487  -18.005 -6.216  1.00 64.94 ? 20  VAL A C   1 A8JAP8 UNP 20  V 
+ATOM 137  C CB  . VAL A 1 20  ? -0.160  -16.341 -4.317  1.00 64.94 ? 20  VAL A CB  1 A8JAP8 UNP 20  V 
+ATOM 138  O O   . VAL A 1 20  ? 0.689   -18.304 -6.409  1.00 64.94 ? 20  VAL A O   1 A8JAP8 UNP 20  V 
+ATOM 139  C CG1 . VAL A 1 20  ? -0.284  -15.134 -5.259  1.00 64.94 ? 20  VAL A CG1 1 A8JAP8 UNP 20  V 
+ATOM 140  C CG2 . VAL A 1 20  ? -0.697  -15.905 -2.947  1.00 64.94 ? 20  VAL A CG2 1 A8JAP8 UNP 20  V 
+ATOM 141  N N   . GLU A 1 21  ? -1.416  -18.035 -7.175  1.00 66.88 ? 21  GLU A N   1 A8JAP8 UNP 21  E 
+ATOM 142  C CA  . GLU A 1 21  ? -1.195  -18.441 -8.572  1.00 66.88 ? 21  GLU A CA  1 A8JAP8 UNP 21  E 
+ATOM 143  C C   . GLU A 1 21  ? -0.226  -17.502 -9.314  1.00 66.88 ? 21  GLU A C   1 A8JAP8 UNP 21  E 
+ATOM 144  C CB  . GLU A 1 21  ? -2.528  -18.470 -9.335  1.00 66.88 ? 21  GLU A CB  1 A8JAP8 UNP 21  E 
+ATOM 145  O O   . GLU A 1 21  ? -0.650  -16.661 -10.104 1.00 66.88 ? 21  GLU A O   1 A8JAP8 UNP 21  E 
+ATOM 146  C CG  . GLU A 1 21  ? -3.518  -19.547 -8.889  1.00 66.88 ? 21  GLU A CG  1 A8JAP8 UNP 21  E 
+ATOM 147  C CD  . GLU A 1 21  ? -4.726  -19.596 -9.840  1.00 66.88 ? 21  GLU A CD  1 A8JAP8 UNP 21  E 
+ATOM 148  O OE1 . GLU A 1 21  ? -5.337  -20.679 -9.936  1.00 66.88 ? 21  GLU A OE1 1 A8JAP8 UNP 21  E 
+ATOM 149  O OE2 . GLU A 1 21  ? -5.028  -18.539 -10.445 1.00 66.88 ? 21  GLU A OE2 1 A8JAP8 UNP 21  E 
+ATOM 150  N N   . PHE A 1 22  ? 1.080   -17.611 -9.067  1.00 72.69 ? 22  PHE A N   1 A8JAP8 UNP 22  F 
+ATOM 151  C CA  . PHE A 1 22  ? 2.133   -16.775 -9.666  1.00 72.69 ? 22  PHE A CA  1 A8JAP8 UNP 22  F 
+ATOM 152  C C   . PHE A 1 22  ? 1.875   -15.249 -9.542  1.00 72.69 ? 22  PHE A C   1 A8JAP8 UNP 22  F 
+ATOM 153  C CB  . PHE A 1 22  ? 2.347   -17.221 -11.125 1.00 72.69 ? 22  PHE A CB  1 A8JAP8 UNP 22  F 
+ATOM 154  O O   . PHE A 1 22  ? 0.872   -14.779 -9.003  1.00 72.69 ? 22  PHE A O   1 A8JAP8 UNP 22  F 
+ATOM 155  C CG  . PHE A 1 22  ? 2.685   -18.688 -11.328 1.00 72.69 ? 22  PHE A CG  1 A8JAP8 UNP 22  F 
+ATOM 156  C CD1 . PHE A 1 22  ? 3.961   -19.172 -10.984 1.00 72.69 ? 22  PHE A CD1 1 A8JAP8 UNP 22  F 
+ATOM 157  C CD2 . PHE A 1 22  ? 1.729   -19.573 -11.866 1.00 72.69 ? 22  PHE A CD2 1 A8JAP8 UNP 22  F 
+ATOM 158  C CE1 . PHE A 1 22  ? 4.285   -20.524 -11.197 1.00 72.69 ? 22  PHE A CE1 1 A8JAP8 UNP 22  F 
+ATOM 159  C CE2 . PHE A 1 22  ? 2.054   -20.925 -12.071 1.00 72.69 ? 22  PHE A CE2 1 A8JAP8 UNP 22  F 
+ATOM 160  C CZ  . PHE A 1 22  ? 3.334   -21.400 -11.742 1.00 72.69 ? 22  PHE A CZ  1 A8JAP8 UNP 22  F 
+ATOM 161  N N   . TRP A 1 23  ? 2.777   -14.416 -10.059 1.00 79.38 ? 23  TRP A N   1 A8JAP8 UNP 23  W 
+ATOM 162  C CA  . TRP A 1 23  ? 2.666   -12.949 -9.961  1.00 79.38 ? 23  TRP A CA  1 A8JAP8 UNP 23  W 
+ATOM 163  C C   . TRP A 1 23  ? 1.888   -12.303 -11.117 1.00 79.38 ? 23  TRP A C   1 A8JAP8 UNP 23  W 
+ATOM 164  C CB  . TRP A 1 23  ? 4.051   -12.350 -9.705  1.00 79.38 ? 23  TRP A CB  1 A8JAP8 UNP 23  W 
+ATOM 165  O O   . TRP A 1 23  ? 2.020   -11.109 -11.368 1.00 79.38 ? 23  TRP A O   1 A8JAP8 UNP 23  W 
+ATOM 166  C CG  . TRP A 1 23  ? 4.727   -12.988 -8.532  1.00 79.38 ? 23  TRP A CG  1 A8JAP8 UNP 23  W 
+ATOM 167  C CD1 . TRP A 1 23  ? 5.780   -13.829 -8.598  1.00 79.38 ? 23  TRP A CD1 1 A8JAP8 UNP 23  W 
+ATOM 168  C CD2 . TRP A 1 23  ? 4.333   -12.956 -7.128  1.00 79.38 ? 23  TRP A CD2 1 A8JAP8 UNP 23  W 
+ATOM 169  C CE2 . TRP A 1 23  ? 5.206   -13.813 -6.394  1.00 79.38 ? 23  TRP A CE2 1 A8JAP8 UNP 23  W 
+ATOM 170  C CE3 . TRP A 1 23  ? 3.286   -12.335 -6.414  1.00 79.38 ? 23  TRP A CE3 1 A8JAP8 UNP 23  W 
+ATOM 171  N NE1 . TRP A 1 23  ? 6.101   -14.279 -7.333  1.00 79.38 ? 23  TRP A NE1 1 A8JAP8 UNP 23  W 
+ATOM 172  C CH2 . TRP A 1 23  ? 3.974   -13.433 -4.344  1.00 79.38 ? 23  TRP A CH2 1 A8JAP8 UNP 23  W 
+ATOM 173  C CZ2 . TRP A 1 23  ? 5.028   -14.069 -5.027  1.00 79.38 ? 23  TRP A CZ2 1 A8JAP8 UNP 23  W 
+ATOM 174  C CZ3 . TRP A 1 23  ? 3.115   -12.562 -5.038  1.00 79.38 ? 23  TRP A CZ3 1 A8JAP8 UNP 23  W 
+ATOM 175  N N   . HIS A 1 24  ? 1.056   -13.080 -11.816 1.00 77.56 ? 24  HIS A N   1 A8JAP8 UNP 24  H 
+ATOM 176  C CA  . HIS A 1 24  ? 0.222   -12.586 -12.914 1.00 77.56 ? 24  HIS A CA  1 A8JAP8 UNP 24  H 
+ATOM 177  C C   . HIS A 1 24  ? -1.009  -11.832 -12.397 1.00 77.56 ? 24  HIS A C   1 A8JAP8 UNP 24  H 
+ATOM 178  C CB  . HIS A 1 24  ? -0.192  -13.746 -13.826 1.00 77.56 ? 24  HIS A CB  1 A8JAP8 UNP 24  H 
+ATOM 179  O O   . HIS A 1 24  ? -1.613  -12.247 -11.404 1.00 77.56 ? 24  HIS A O   1 A8JAP8 UNP 24  H 
+ATOM 180  C CG  . HIS A 1 24  ? 0.982   -14.544 -14.328 1.00 77.56 ? 24  HIS A CG  1 A8JAP8 UNP 24  H 
+ATOM 181  C CD2 . HIS A 1 24  ? 1.927   -14.142 -15.233 1.00 77.56 ? 24  HIS A CD2 1 A8JAP8 UNP 24  H 
+ATOM 182  N ND1 . HIS A 1 24  ? 1.328   -15.809 -13.919 1.00 77.56 ? 24  HIS A ND1 1 A8JAP8 UNP 24  H 
+ATOM 183  C CE1 . HIS A 1 24  ? 2.460   -16.160 -14.550 1.00 77.56 ? 24  HIS A CE1 1 A8JAP8 UNP 24  H 
+ATOM 184  N NE2 . HIS A 1 24  ? 2.865   -15.170 -15.356 1.00 77.56 ? 24  HIS A NE2 1 A8JAP8 UNP 24  H 
+ATOM 185  N N   . SER A 1 25  ? -1.388  -10.759 -13.094 1.00 87.06 ? 25  SER A N   1 A8JAP8 UNP 25  S 
+ATOM 186  C CA  . SER A 1 25  ? -2.593  -9.954  -12.832 1.00 87.06 ? 25  SER A CA  1 A8JAP8 UNP 25  S 
+ATOM 187  C C   . SER A 1 25  ? -2.793  -9.590  -11.351 1.00 87.06 ? 25  SER A C   1 A8JAP8 UNP 25  S 
+ATOM 188  C CB  . SER A 1 25  ? -3.827  -10.646 -13.425 1.00 87.06 ? 25  SER A CB  1 A8JAP8 UNP 25  S 
+ATOM 189  O O   . SER A 1 25  ? -3.824  -9.938  -10.769 1.00 87.06 ? 25  SER A O   1 A8JAP8 UNP 25  S 
+ATOM 190  O OG  . SER A 1 25  ? -3.608  -10.910 -14.798 1.00 87.06 ? 25  SER A OG  1 A8JAP8 UNP 25  S 
+ATOM 191  N N   . PRO A 1 26  ? -1.809  -8.942  -10.699 1.00 92.00 ? 26  PRO A N   1 A8JAP8 UNP 26  P 
+ATOM 192  C CA  . PRO A 1 26  ? -1.978  -8.509  -9.321  1.00 92.00 ? 26  PRO A CA  1 A8JAP8 UNP 26  P 
+ATOM 193  C C   . PRO A 1 26  ? -3.083  -7.451  -9.218  1.00 92.00 ? 26  PRO A C   1 A8JAP8 UNP 26  P 
+ATOM 194  C CB  . PRO A 1 26  ? -0.610  -7.978  -8.907  1.00 92.00 ? 26  PRO A CB  1 A8JAP8 UNP 26  P 
+ATOM 195  O O   . PRO A 1 26  ? -3.255  -6.624  -10.111 1.00 92.00 ? 26  PRO A O   1 A8JAP8 UNP 26  P 
+ATOM 196  C CG  . PRO A 1 26  ? -0.029  -7.429  -10.209 1.00 92.00 ? 26  PRO A CG  1 A8JAP8 UNP 26  P 
+ATOM 197  C CD  . PRO A 1 26  ? -0.559  -8.419  -11.247 1.00 92.00 ? 26  PRO A CD  1 A8JAP8 UNP 26  P 
+ATOM 198  N N   . GLU A 1 27  ? -3.799  -7.445  -8.095  1.00 93.75 ? 27  GLU A N   1 A8JAP8 UNP 27  E 
+ATOM 199  C CA  . GLU A 1 27  ? -4.821  -6.431  -7.797  1.00 93.75 ? 27  GLU A CA  1 A8JAP8 UNP 27  E 
+ATOM 200  C C   . GLU A 1 27  ? -4.192  -5.039  -7.685  1.00 93.75 ? 27  GLU A C   1 A8JAP8 UNP 27  E 
+ATOM 201  C CB  . GLU A 1 27  ? -5.501  -6.772  -6.463  1.00 93.75 ? 27  GLU A CB  1 A8JAP8 UNP 27  E 
+ATOM 202  O O   . GLU A 1 27  ? -4.809  -4.025  -8.014  1.00 93.75 ? 27  GLU A O   1 A8JAP8 UNP 27  E 
+ATOM 203  C CG  . GLU A 1 27  ? -6.313  -8.074  -6.509  1.00 93.75 ? 27  GLU A CG  1 A8JAP8 UNP 27  E 
+ATOM 204  C CD  . GLU A 1 27  ? -6.722  -8.555  -5.110  1.00 93.75 ? 27  GLU A CD  1 A8JAP8 UNP 27  E 
+ATOM 205  O OE1 . GLU A 1 27  ? -6.757  -9.793  -4.913  1.00 93.75 ? 27  GLU A OE1 1 A8JAP8 UNP 27  E 
+ATOM 206  O OE2 . GLU A 1 27  ? -6.981  -7.704  -4.233  1.00 93.75 ? 27  GLU A OE2 1 A8JAP8 UNP 27  E 
+ATOM 207  N N   . ARG A 1 28  ? -2.941  -4.998  -7.213  1.00 95.19 ? 28  ARG A N   1 A8JAP8 UNP 28  R 
+ATOM 208  C CA  . ARG A 1 28  ? -2.100  -3.807  -7.212  1.00 95.19 ? 28  ARG A CA  1 A8JAP8 UNP 28  R 
+ATOM 209  C C   . ARG A 1 28  ? -0.629  -4.189  -7.158  1.00 95.19 ? 28  ARG A C   1 A8JAP8 UNP 28  R 
+ATOM 210  C CB  . ARG A 1 28  ? -2.497  -2.931  -6.016  1.00 95.19 ? 28  ARG A CB  1 A8JAP8 UNP 28  R 
+ATOM 211  O O   . ARG A 1 28  ? -0.256  -5.142  -6.481  1.00 95.19 ? 28  ARG A O   1 A8JAP8 UNP 28  R 
+ATOM 212  C CG  . ARG A 1 28  ? -1.809  -1.569  -6.071  1.00 95.19 ? 28  ARG A CG  1 A8JAP8 UNP 28  R 
+ATOM 213  C CD  . ARG A 1 28  ? -2.479  -0.618  -5.083  1.00 95.19 ? 28  ARG A CD  1 A8JAP8 UNP 28  R 
+ATOM 214  N NE  . ARG A 1 28  ? -1.901  0.723   -5.196  1.00 95.19 ? 28  ARG A NE  1 A8JAP8 UNP 28  R 
+ATOM 215  N NH1 . ARG A 1 28  ? -3.107  1.381   -7.028  1.00 95.19 ? 28  ARG A NH1 1 A8JAP8 UNP 28  R 
+ATOM 216  N NH2 . ARG A 1 28  ? -1.488  2.698   -6.196  1.00 95.19 ? 28  ARG A NH2 1 A8JAP8 UNP 28  R 
+ATOM 217  C CZ  . ARG A 1 28  ? -2.175  1.597   -6.137  1.00 95.19 ? 28  ARG A CZ  1 A8JAP8 UNP 28  R 
+ATOM 218  N N   . CYS A 1 29  ? 0.217   -3.403  -7.804  1.00 97.06 ? 29  CYS A N   1 A8JAP8 UNP 29  C 
+ATOM 219  C CA  . CYS A 1 29  ? 1.660   -3.476  -7.633  1.00 97.06 ? 29  CYS A CA  1 A8JAP8 UNP 29  C 
+ATOM 220  C C   . CYS A 1 29  ? 2.284   -2.085  -7.741  1.00 97.06 ? 29  CYS A C   1 A8JAP8 UNP 29  C 
+ATOM 221  C CB  . CYS A 1 29  ? 2.258   -4.462  -8.641  1.00 97.06 ? 29  CYS A CB  1 A8JAP8 UNP 29  C 
+ATOM 222  O O   . CYS A 1 29  ? 1.694   -1.193  -8.350  1.00 97.06 ? 29  CYS A O   1 A8JAP8 UNP 29  C 
+ATOM 223  S SG  . CYS A 1 29  ? 1.859   -3.949  -10.338 1.00 97.06 ? 29  CYS A SG  1 A8JAP8 UNP 29  C 
+ATOM 224  N N   . GLY A 1 30  ? 3.451   -1.891  -7.136  1.00 97.94 ? 30  GLY A N   1 A8JAP8 UNP 30  G 
+ATOM 225  C CA  . GLY A 1 30  ? 4.114   -0.591  -7.132  1.00 97.94 ? 30  GLY A CA  1 A8JAP8 UNP 30  G 
+ATOM 226  C C   . GLY A 1 30  ? 5.282   -0.513  -6.160  1.00 97.94 ? 30  GLY A C   1 A8JAP8 UNP 30  G 
+ATOM 227  O O   . GLY A 1 30  ? 5.411   -1.323  -5.240  1.00 97.94 ? 30  GLY A O   1 A8JAP8 UNP 30  G 
+ATOM 228  N N   . TRP A 1 31  ? 6.135   0.487   -6.353  1.00 98.44 ? 31  TRP A N   1 A8JAP8 UNP 31  W 
+ATOM 229  C CA  . TRP A 1 31  ? 7.217   0.786   -5.425  1.00 98.44 ? 31  TRP A CA  1 A8JAP8 UNP 31  W 
+ATOM 230  C C   . TRP A 1 31  ? 6.691   1.519   -4.194  1.00 98.44 ? 31  TRP A C   1 A8JAP8 UNP 31  W 
+ATOM 231  C CB  . TRP A 1 31  ? 8.297   1.604   -6.134  1.00 98.44 ? 31  TRP A CB  1 A8JAP8 UNP 31  W 
+ATOM 232  O O   . TRP A 1 31  ? 5.888   2.437   -4.305  1.00 98.44 ? 31  TRP A O   1 A8JAP8 UNP 31  W 
+ATOM 233  C CG  . TRP A 1 31  ? 9.102   0.828   -7.130  1.00 98.44 ? 31  TRP A CG  1 A8JAP8 UNP 31  W 
+ATOM 234  C CD1 . TRP A 1 31  ? 8.996   0.887   -8.477  1.00 98.44 ? 31  TRP A CD1 1 A8JAP8 UNP 31  W 
+ATOM 235  C CD2 . TRP A 1 31  ? 10.135  -0.162  -6.857  1.00 98.44 ? 31  TRP A CD2 1 A8JAP8 UNP 31  W 
+ATOM 236  C CE2 . TRP A 1 31  ? 10.639  -0.652  -8.096  1.00 98.44 ? 31  TRP A CE2 1 A8JAP8 UNP 31  W 
+ATOM 237  C CE3 . TRP A 1 31  ? 10.695  -0.685  -5.675  1.00 98.44 ? 31  TRP A CE3 1 A8JAP8 UNP 31  W 
+ATOM 238  N NE1 . TRP A 1 31  ? 9.888   -0.004  -9.052  1.00 98.44 ? 31  TRP A NE1 1 A8JAP8 UNP 31  W 
+ATOM 239  C CH2 . TRP A 1 31  ? 12.270  -2.028  -6.961  1.00 98.44 ? 31  TRP A CH2 1 A8JAP8 UNP 31  W 
+ATOM 240  C CZ2 . TRP A 1 31  ? 11.687  -1.579  -8.158  1.00 98.44 ? 31  TRP A CZ2 1 A8JAP8 UNP 31  W 
+ATOM 241  C CZ3 . TRP A 1 31  ? 11.763  -1.602  -5.722  1.00 98.44 ? 31  TRP A CZ3 1 A8JAP8 UNP 31  W 
+ATOM 242  N N   . LEU A 1 32  ? 7.186   1.130   -3.020  1.00 98.75 ? 32  LEU A N   1 A8JAP8 UNP 32  L 
+ATOM 243  C CA  . LEU A 1 32  ? 6.997   1.859   -1.768  1.00 98.75 ? 32  LEU A CA  1 A8JAP8 UNP 32  L 
+ATOM 244  C C   . LEU A 1 32  ? 8.300   1.840   -0.972  1.00 98.75 ? 32  LEU A C   1 A8JAP8 UNP 32  L 
+ATOM 245  C CB  . LEU A 1 32  ? 5.869   1.222   -0.936  1.00 98.75 ? 32  LEU A CB  1 A8JAP8 UNP 32  L 
+ATOM 246  O O   . LEU A 1 32  ? 9.102   0.901   -1.072  1.00 98.75 ? 32  LEU A O   1 A8JAP8 UNP 32  L 
+ATOM 247  C CG  . LEU A 1 32  ? 4.458   1.270   -1.548  1.00 98.75 ? 32  LEU A CG  1 A8JAP8 UNP 32  L 
+ATOM 248  C CD1 . LEU A 1 32  ? 3.527   0.404   -0.701  1.00 98.75 ? 32  LEU A CD1 1 A8JAP8 UNP 32  L 
+ATOM 249  C CD2 . LEU A 1 32  ? 3.935   2.704   -1.567  1.00 98.75 ? 32  LEU A CD2 1 A8JAP8 UNP 32  L 
+ATOM 250  N N   . GLN A 1 33  ? 8.504   2.843   -0.126  1.00 98.62 ? 33  GLN A N   1 A8JAP8 UNP 33  Q 
+ATOM 251  C CA  . GLN A 1 33  ? 9.492   2.756   0.944   1.00 98.62 ? 33  GLN A CA  1 A8JAP8 UNP 33  Q 
+ATOM 252  C C   . GLN A 1 33  ? 8.822   2.156   2.179   1.00 98.62 ? 33  GLN A C   1 A8JAP8 UNP 33  Q 
+ATOM 253  C CB  . GLN A 1 33  ? 10.105  4.123   1.255   1.00 98.62 ? 33  GLN A CB  1 A8JAP8 UNP 33  Q 
+ATOM 254  O O   . GLN A 1 33  ? 7.855   2.717   2.678   1.00 98.62 ? 33  GLN A O   1 A8JAP8 UNP 33  Q 
+ATOM 255  C CG  . GLN A 1 33  ? 10.700  4.816   0.023   1.00 98.62 ? 33  GLN A CG  1 A8JAP8 UNP 33  Q 
+ATOM 256  C CD  . GLN A 1 33  ? 11.366  6.129   0.409   1.00 98.62 ? 33  GLN A CD  1 A8JAP8 UNP 33  Q 
+ATOM 257  N NE2 . GLN A 1 33  ? 10.871  7.251   -0.064  1.00 98.62 ? 33  GLN A NE2 1 A8JAP8 UNP 33  Q 
+ATOM 258  O OE1 . GLN A 1 33  ? 12.343  6.149   1.142   1.00 98.62 ? 33  GLN A OE1 1 A8JAP8 UNP 33  Q 
+ATOM 259  N N   . LYS A 1 34  ? 9.341   1.035   2.690   1.00 97.94 ? 34  LYS A N   1 A8JAP8 UNP 34  K 
+ATOM 260  C CA  . LYS A 1 34  ? 8.885   0.415   3.946   1.00 97.94 ? 34  LYS A CA  1 A8JAP8 UNP 34  K 
+ATOM 261  C C   . LYS A 1 34  ? 9.845   0.757   5.077   1.00 97.94 ? 34  LYS A C   1 A8JAP8 UNP 34  K 
+ATOM 262  C CB  . LYS A 1 34  ? 8.739   -1.109  3.772   1.00 97.94 ? 34  LYS A CB  1 A8JAP8 UNP 34  K 
+ATOM 263  O O   . LYS A 1 34  ? 11.063  0.649   4.893   1.00 97.94 ? 34  LYS A O   1 A8JAP8 UNP 34  K 
+ATOM 264  C CG  . LYS A 1 34  ? 8.097   -1.799  4.998   1.00 97.94 ? 34  LYS A CG  1 A8JAP8 UNP 34  K 
+ATOM 265  C CD  . LYS A 1 34  ? 8.049   -3.339  4.932   1.00 97.94 ? 34  LYS A CD  1 A8JAP8 UNP 34  K 
+ATOM 266  C CE  . LYS A 1 34  ? 7.221   -3.972  6.077   1.00 97.94 ? 34  LYS A CE  1 A8JAP8 UNP 34  K 
+ATOM 267  N NZ  . LYS A 1 34  ? 7.871   -4.002  7.424   1.00 97.94 ? 34  LYS A NZ  1 A8JAP8 UNP 34  K 
+ATOM 268  N N   . GLN A 1 35  ? 9.309   1.086   6.248   1.00 98.00 ? 35  GLN A N   1 A8JAP8 UNP 35  Q 
+ATOM 269  C CA  . GLN A 1 35  ? 10.096  1.184   7.472   1.00 98.00 ? 35  GLN A CA  1 A8JAP8 UNP 35  Q 
+ATOM 270  C C   . GLN A 1 35  ? 10.484  -0.215  7.991   1.00 98.00 ? 35  GLN A C   1 A8JAP8 UNP 35  Q 
+ATOM 271  C CB  . GLN A 1 35  ? 9.315   1.989   8.517   1.00 98.00 ? 35  GLN A CB  1 A8JAP8 UNP 35  Q 
+ATOM 272  O O   . GLN A 1 35  ? 9.663   -1.135  8.056   1.00 98.00 ? 35  GLN A O   1 A8JAP8 UNP 35  Q 
+ATOM 273  C CG  . GLN A 1 35  ? 10.230  2.474   9.648   1.00 98.00 ? 35  GLN A CG  1 A8JAP8 UNP 35  Q 
+ATOM 274  C CD  . GLN A 1 35  ? 9.446   3.205   10.728  1.00 98.00 ? 35  GLN A CD  1 A8JAP8 UNP 35  Q 
+ATOM 275  N NE2 . GLN A 1 35  ? 9.882   4.362   11.170  1.00 98.00 ? 35  GLN A NE2 1 A8JAP8 UNP 35  Q 
+ATOM 276  O OE1 . GLN A 1 35  ? 8.456   2.719   11.240  1.00 98.00 ? 35  GLN A OE1 1 A8JAP8 UNP 35  Q 
+ATOM 277  N N   . GLY A 1 36  ? 11.753  -0.395  8.357   1.00 94.88 ? 36  GLY A N   1 A8JAP8 UNP 36  G 
+ATOM 278  C CA  . GLY A 1 36  ? 12.234  -1.616  8.999   1.00 94.88 ? 36  GLY A CA  1 A8JAP8 UNP 36  G 
+ATOM 279  C C   . GLY A 1 36  ? 11.617  -1.823  10.387  1.00 94.88 ? 36  GLY A C   1 A8JAP8 UNP 36  G 
+ATOM 280  O O   . GLY A 1 36  ? 11.390  -0.863  11.121  1.00 94.88 ? 36  GLY A O   1 A8JAP8 UNP 36  G 
+ATOM 281  N N   . GLU A 1 37  ? 11.359  -3.081  10.747  1.00 89.56 ? 37  GLU A N   1 A8JAP8 UNP 37  E 
+ATOM 282  C CA  . GLU A 1 37  ? 10.692  -3.456  12.004  1.00 89.56 ? 37  GLU A CA  1 A8JAP8 UNP 37  E 
+ATOM 283  C C   . GLU A 1 37  ? 11.568  -3.176  13.230  1.00 89.56 ? 37  GLU A C   1 A8JAP8 UNP 37  E 
+ATOM 284  C CB  . GLU A 1 37  ? 10.307  -4.941  11.936  1.00 89.56 ? 37  GLU A CB  1 A8JAP8 UNP 37  E 
+ATOM 285  O O   . GLU A 1 37  ? 11.153  -2.437  14.123  1.00 89.56 ? 37  GLU A O   1 A8JAP8 UNP 37  E 
+ATOM 286  C CG  . GLU A 1 37  ? 9.076   -5.158  11.037  1.00 89.56 ? 37  GLU A CG  1 A8JAP8 UNP 37  E 
+ATOM 287  C CD  . GLU A 1 37  ? 9.183   -6.405  10.159  1.00 89.56 ? 37  GLU A CD  1 A8JAP8 UNP 37  E 
+ATOM 288  O OE1 . GLU A 1 37  ? 8.860   -6.244  8.948   1.00 89.56 ? 37  GLU A OE1 1 A8JAP8 UNP 37  E 
+ATOM 289  O OE2 . GLU A 1 37  ? 9.780   -7.404  10.618  1.00 89.56 ? 37  GLU A OE2 1 A8JAP8 UNP 37  E 
+ATOM 290  N N   . ILE A 1 38  ? 12.800  -3.699  13.230  1.00 89.81 ? 38  ILE A N   1 A8JAP8 UNP 38  I 
+ATOM 291  C CA  . ILE A 1 38  ? 13.764  -3.541  14.330  1.00 89.81 ? 38  ILE A CA  1 A8JAP8 UNP 38  I 
+ATOM 292  C C   . ILE A 1 38  ? 14.493  -2.201  14.202  1.00 89.81 ? 38  ILE A C   1 A8JAP8 UNP 38  I 
+ATOM 293  C CB  . ILE A 1 38  ? 14.752  -4.735  14.372  1.00 89.81 ? 38  ILE A CB  1 A8JAP8 UNP 38  I 
+ATOM 294  O O   . ILE A 1 38  ? 14.386  -1.326  15.056  1.00 89.81 ? 38  ILE A O   1 A8JAP8 UNP 38  I 
+ATOM 295  C CG1 . ILE A 1 38  ? 13.997  -6.080  14.490  1.00 89.81 ? 38  ILE A CG1 1 A8JAP8 UNP 38  I 
+ATOM 296  C CG2 . ILE A 1 38  ? 15.751  -4.563  15.532  1.00 89.81 ? 38  ILE A CG2 1 A8JAP8 UNP 38  I 
+ATOM 297  C CD1 . ILE A 1 38  ? 14.901  -7.316  14.395  1.00 89.81 ? 38  ILE A CD1 1 A8JAP8 UNP 38  I 
+ATOM 298  N N   . ILE A 1 39  ? 15.215  -2.020  13.094  1.00 93.25 ? 39  ILE A N   1 A8JAP8 UNP 39  I 
+ATOM 299  C CA  . ILE A 1 39  ? 15.929  -0.779  12.799  1.00 93.25 ? 39  ILE A CA  1 A8JAP8 UNP 39  I 
+ATOM 300  C C   . ILE A 1 39  ? 15.054  0.032   11.849  1.00 93.25 ? 39  ILE A C   1 A8JAP8 UNP 39  I 
+ATOM 301  C CB  . ILE A 1 39  ? 17.335  -1.041  12.216  1.00 93.25 ? 39  ILE A CB  1 A8JAP8 UNP 39  I 
+ATOM 302  O O   . ILE A 1 39  ? 14.836  -0.390  10.710  1.00 93.25 ? 39  ILE A O   1 A8JAP8 UNP 39  I 
+ATOM 303  C CG1 . ILE A 1 39  ? 18.132  -2.072  13.049  1.00 93.25 ? 39  ILE A CG1 1 A8JAP8 UNP 39  I 
+ATOM 304  C CG2 . ILE A 1 39  ? 18.100  0.295   12.154  1.00 93.25 ? 39  ILE A CG2 1 A8JAP8 UNP 39  I 
+ATOM 305  C CD1 . ILE A 1 39  ? 19.508  -2.409  12.461  1.00 93.25 ? 39  ILE A CD1 1 A8JAP8 UNP 39  I 
+ATOM 306  N N   . LYS A 1 40  ? 14.605  1.211   12.294  1.00 93.88 ? 40  LYS A N   1 A8JAP8 UNP 40  K 
+ATOM 307  C CA  . LYS A 1 40  ? 13.640  2.098   11.609  1.00 93.88 ? 40  LYS A CA  1 A8JAP8 UNP 40  K 
+ATOM 308  C C   . LYS A 1 40  ? 14.166  2.777   10.326  1.00 93.88 ? 40  LYS A C   1 A8JAP8 UNP 40  K 
+ATOM 309  C CB  . LYS A 1 40  ? 13.066  3.110   12.625  1.00 93.88 ? 40  LYS A CB  1 A8JAP8 UNP 40  K 
+ATOM 310  O O   . LYS A 1 40  ? 13.776  3.888   9.981   1.00 93.88 ? 40  LYS A O   1 A8JAP8 UNP 40  K 
+ATOM 311  C CG  . LYS A 1 40  ? 12.393  2.499   13.873  1.00 93.88 ? 40  LYS A CG  1 A8JAP8 UNP 40  K 
+ATOM 312  C CD  . LYS A 1 40  ? 11.341  1.430   13.540  1.00 93.88 ? 40  LYS A CD  1 A8JAP8 UNP 40  K 
+ATOM 313  C CE  . LYS A 1 40  ? 10.541  1.004   14.775  1.00 93.88 ? 40  LYS A CE  1 A8JAP8 UNP 40  K 
+ATOM 314  N NZ  . LYS A 1 40  ? 9.607   -0.103  14.450  1.00 93.88 ? 40  LYS A NZ  1 A8JAP8 UNP 40  K 
+ATOM 315  N N   . THR A 1 41  ? 15.053  2.096   9.604   1.00 96.38 ? 41  THR A N   1 A8JAP8 UNP 41  T 
+ATOM 316  C CA  . THR A 1 41  ? 15.538  2.465   8.267   1.00 96.38 ? 41  THR A CA  1 A8JAP8 UNP 41  T 
+ATOM 317  C C   . THR A 1 41  ? 14.453  2.291   7.211   1.00 96.38 ? 41  THR A C   1 A8JAP8 UNP 41  T 
+ATOM 318  C CB  . THR A 1 41  ? 16.767  1.640   7.846   1.00 96.38 ? 41  THR A CB  1 A8JAP8 UNP 41  T 
+ATOM 319  O O   . THR A 1 41  ? 13.648  1.364   7.286   1.00 96.38 ? 41  THR A O   1 A8JAP8 UNP 41  T 
+ATOM 320  C CG2 . THR A 1 41  ? 17.987  1.970   8.701   1.00 96.38 ? 41  THR A CG2 1 A8JAP8 UNP 41  T 
+ATOM 321  O OG1 . THR A 1 41  ? 16.540  0.242   7.910   1.00 96.38 ? 41  THR A OG1 1 A8JAP8 UNP 41  T 
+ATOM 322  N N   . TRP A 1 42  ? 14.466  3.149   6.195   1.00 97.75 ? 42  TRP A N   1 A8JAP8 UNP 42  W 
+ATOM 323  C CA  . TRP A 1 42  ? 13.555  3.072   5.055   1.00 97.75 ? 42  TRP A CA  1 A8JAP8 UNP 42  W 
+ATOM 324  C C   . TRP A 1 42  ? 14.187  2.271   3.921   1.00 97.75 ? 42  TRP A C   1 A8JAP8 UNP 42  W 
+ATOM 325  C CB  . TRP A 1 42  ? 13.166  4.485   4.621   1.00 97.75 ? 42  TRP A CB  1 A8JAP8 UNP 42  W 
+ATOM 326  O O   . TRP A 1 42  ? 15.352  2.471   3.578   1.00 97.75 ? 42  TRP A O   1 A8JAP8 UNP 42  W 
+ATOM 327  C CG  . TRP A 1 42  ? 12.363  5.199   5.659   1.00 97.75 ? 42  TRP A CG  1 A8JAP8 UNP 42  W 
+ATOM 328  C CD1 . TRP A 1 42  ? 12.852  5.969   6.659   1.00 97.75 ? 42  TRP A CD1 1 A8JAP8 UNP 42  W 
+ATOM 329  C CD2 . TRP A 1 42  ? 10.922  5.135   5.868   1.00 97.75 ? 42  TRP A CD2 1 A8JAP8 UNP 42  W 
+ATOM 330  C CE2 . TRP A 1 42  ? 10.604  5.898   7.030   1.00 97.75 ? 42  TRP A CE2 1 A8JAP8 UNP 42  W 
+ATOM 331  C CE3 . TRP A 1 42  ? 9.860   4.482   5.207   1.00 97.75 ? 42  TRP A CE3 1 A8JAP8 UNP 42  W 
+ATOM 332  N NE1 . TRP A 1 42  ? 11.815  6.384   7.472   1.00 97.75 ? 42  TRP A NE1 1 A8JAP8 UNP 42  W 
+ATOM 333  C CH2 . TRP A 1 42  ? 8.259   5.360   6.825   1.00 97.75 ? 42  TRP A CH2 1 A8JAP8 UNP 42  W 
+ATOM 334  C CZ2 . TRP A 1 42  ? 9.297   6.012   7.514   1.00 97.75 ? 42  TRP A CZ2 1 A8JAP8 UNP 42  W 
+ATOM 335  C CZ3 . TRP A 1 42  ? 8.542   4.595   5.681   1.00 97.75 ? 42  TRP A CZ3 1 A8JAP8 UNP 42  W 
+ATOM 336  N N   . ARG A 1 43  ? 13.433  1.334   3.343   1.00 97.75 ? 43  ARG A N   1 A8JAP8 UNP 43  R 
+ATOM 337  C CA  . ARG A 1 43  ? 13.902  0.494   2.235   1.00 97.75 ? 43  ARG A CA  1 A8JAP8 UNP 43  R 
+ATOM 338  C C   . ARG A 1 43  ? 12.885  0.492   1.109   1.00 97.75 ? 43  ARG A C   1 A8JAP8 UNP 43  R 
+ATOM 339  C CB  . ARG A 1 43  ? 14.189  -0.928  2.738   1.00 97.75 ? 43  ARG A CB  1 A8JAP8 UNP 43  R 
+ATOM 340  O O   . ARG A 1 43  ? 11.738  0.106   1.318   1.00 97.75 ? 43  ARG A O   1 A8JAP8 UNP 43  R 
+ATOM 341  C CG  . ARG A 1 43  ? 15.395  -0.970  3.691   1.00 97.75 ? 43  ARG A CG  1 A8JAP8 UNP 43  R 
+ATOM 342  C CD  . ARG A 1 43  ? 15.626  -2.392  4.207   1.00 97.75 ? 43  ARG A CD  1 A8JAP8 UNP 43  R 
+ATOM 343  N NE  . ARG A 1 43  ? 16.869  -2.491  4.992   1.00 97.75 ? 43  ARG A NE  1 A8JAP8 UNP 43  R 
+ATOM 344  N NH1 . ARG A 1 43  ? 16.840  -4.758  5.369   1.00 97.75 ? 43  ARG A NH1 1 A8JAP8 UNP 43  R 
+ATOM 345  N NH2 . ARG A 1 43  ? 18.552  -3.535  6.115   1.00 97.75 ? 43  ARG A NH2 1 A8JAP8 UNP 43  R 
+ATOM 346  C CZ  . ARG A 1 43  ? 17.416  -3.591  5.482   1.00 97.75 ? 43  ARG A CZ  1 A8JAP8 UNP 43  R 
+ATOM 347  N N   . ARG A 1 44  ? 13.333  0.849   -0.096  1.00 98.00 ? 44  ARG A N   1 A8JAP8 UNP 44  R 
+ATOM 348  C CA  . ARG A 1 44  ? 12.530  0.748   -1.318  1.00 98.00 ? 44  ARG A CA  1 A8JAP8 UNP 44  R 
+ATOM 349  C C   . ARG A 1 44  ? 12.311  -0.724  -1.674  1.00 98.00 ? 44  ARG A C   1 A8JAP8 UNP 44  R 
+ATOM 350  C CB  . ARG A 1 44  ? 13.190  1.574   -2.436  1.00 98.00 ? 44  ARG A CB  1 A8JAP8 UNP 44  R 
+ATOM 351  O O   . ARG A 1 44  ? 13.268  -1.506  -1.731  1.00 98.00 ? 44  ARG A O   1 A8JAP8 UNP 44  R 
+ATOM 352  C CG  . ARG A 1 44  ? 12.249  1.780   -3.629  1.00 98.00 ? 44  ARG A CG  1 A8JAP8 UNP 44  R 
+ATOM 353  C CD  . ARG A 1 44  ? 12.816  2.792   -4.633  1.00 98.00 ? 44  ARG A CD  1 A8JAP8 UNP 44  R 
+ATOM 354  N NE  . ARG A 1 44  ? 11.860  3.072   -5.723  1.00 98.00 ? 44  ARG A NE  1 A8JAP8 UNP 44  R 
+ATOM 355  N NH1 . ARG A 1 44  ? 10.799  4.937   -4.851  1.00 98.00 ? 44  ARG A NH1 1 A8JAP8 UNP 44  R 
+ATOM 356  N NH2 . ARG A 1 44  ? 10.211  4.160   -6.831  1.00 98.00 ? 44  ARG A NH2 1 A8JAP8 UNP 44  R 
+ATOM 357  C CZ  . ARG A 1 44  ? 10.973  4.055   -5.791  1.00 98.00 ? 44  ARG A CZ  1 A8JAP8 UNP 44  R 
+ATOM 358  N N   . ARG A 1 45  ? 11.052  -1.123  -1.832  1.00 98.31 ? 45  ARG A N   1 A8JAP8 UNP 45  R 
+ATOM 359  C CA  . ARG A 1 45  ? 10.641  -2.492  -2.159  1.00 98.31 ? 45  ARG A CA  1 A8JAP8 UNP 45  R 
+ATOM 360  C C   . ARG A 1 45  ? 9.495   -2.458  -3.157  1.00 98.31 ? 45  ARG A C   1 A8JAP8 UNP 45  R 
+ATOM 361  C CB  . ARG A 1 45  ? 10.218  -3.248  -0.888  1.00 98.31 ? 45  ARG A CB  1 A8JAP8 UNP 45  R 
+ATOM 362  O O   . ARG A 1 45  ? 8.678   -1.541  -3.125  1.00 98.31 ? 45  ARG A O   1 A8JAP8 UNP 45  R 
+ATOM 363  C CG  . ARG A 1 45  ? 11.327  -3.477  0.145   1.00 98.31 ? 45  ARG A CG  1 A8JAP8 UNP 45  R 
+ATOM 364  C CD  . ARG A 1 45  ? 12.361  -4.470  -0.389  1.00 98.31 ? 45  ARG A CD  1 A8JAP8 UNP 45  R 
+ATOM 365  N NE  . ARG A 1 45  ? 13.459  -4.686  0.569   1.00 98.31 ? 45  ARG A NE  1 A8JAP8 UNP 45  R 
+ATOM 366  N NH1 . ARG A 1 45  ? 15.007  -3.300  -0.431  1.00 98.31 ? 45  ARG A NH1 1 A8JAP8 UNP 45  R 
+ATOM 367  N NH2 . ARG A 1 45  ? 15.603  -4.566  1.302   1.00 98.31 ? 45  ARG A NH2 1 A8JAP8 UNP 45  R 
+ATOM 368  C CZ  . ARG A 1 45  ? 14.675  -4.179  0.472   1.00 98.31 ? 45  ARG A CZ  1 A8JAP8 UNP 45  R 
+ATOM 369  N N   . TRP A 1 46  ? 9.465   -3.451  -4.035  1.00 97.81 ? 46  TRP A N   1 A8JAP8 UNP 46  W 
+ATOM 370  C CA  . TRP A 1 46  ? 8.366   -3.631  -4.971  1.00 97.81 ? 46  TRP A CA  1 A8JAP8 UNP 46  W 
+ATOM 371  C C   . TRP A 1 46  ? 7.269   -4.427  -4.287  1.00 97.81 ? 46  TRP A C   1 A8JAP8 UNP 46  W 
+ATOM 372  C CB  . TRP A 1 46  ? 8.857   -4.359  -6.213  1.00 97.81 ? 46  TRP A CB  1 A8JAP8 UNP 46  W 
+ATOM 373  O O   . TRP A 1 46  ? 7.515   -5.559  -3.870  1.00 97.81 ? 46  TRP A O   1 A8JAP8 UNP 46  W 
+ATOM 374  C CG  . TRP A 1 46  ? 7.762   -4.613  -7.190  1.00 97.81 ? 46  TRP A CG  1 A8JAP8 UNP 46  W 
+ATOM 375  C CD1 . TRP A 1 46  ? 7.189   -5.808  -7.451  1.00 97.81 ? 46  TRP A CD1 1 A8JAP8 UNP 46  W 
+ATOM 376  C CD2 . TRP A 1 46  ? 7.118   -3.657  -8.078  1.00 97.81 ? 46  TRP A CD2 1 A8JAP8 UNP 46  W 
+ATOM 377  C CE2 . TRP A 1 46  ? 6.188   -4.358  -8.898  1.00 97.81 ? 46  TRP A CE2 1 A8JAP8 UNP 46  W 
+ATOM 378  C CE3 . TRP A 1 46  ? 7.262   -2.272  -8.296  1.00 97.81 ? 46  TRP A CE3 1 A8JAP8 UNP 46  W 
+ATOM 379  N NE1 . TRP A 1 46  ? 6.270   -5.666  -8.472  1.00 97.81 ? 46  TRP A NE1 1 A8JAP8 UNP 46  W 
+ATOM 380  C CH2 . TRP A 1 46  ? 5.613   -2.336  -10.094 1.00 97.81 ? 46  TRP A CH2 1 A8JAP8 UNP 46  W 
+ATOM 381  C CZ2 . TRP A 1 46  ? 5.448   -3.717  -9.899  1.00 97.81 ? 46  TRP A CZ2 1 A8JAP8 UNP 46  W 
+ATOM 382  C CZ3 . TRP A 1 46  ? 6.522   -1.619  -9.297  1.00 97.81 ? 46  TRP A CZ3 1 A8JAP8 UNP 46  W 
+ATOM 383  N N   . PHE A 1 47  ? 6.095   -3.833  -4.132  1.00 98.06 ? 47  PHE A N   1 A8JAP8 UNP 47  F 
+ATOM 384  C CA  . PHE A 1 47  ? 4.952   -4.456  -3.485  1.00 98.06 ? 47  PHE A CA  1 A8JAP8 UNP 47  F 
+ATOM 385  C C   . PHE A 1 47  ? 4.009   -5.058  -4.513  1.00 98.06 ? 47  PHE A C   1 A8JAP8 UNP 47  F 
+ATOM 386  C CB  . PHE A 1 47  ? 4.236   -3.459  -2.573  1.00 98.06 ? 47  PHE A CB  1 A8JAP8 UNP 47  F 
+ATOM 387  O O   . PHE A 1 47  ? 3.800   -4.493  -5.584  1.00 98.06 ? 47  PHE A O   1 A8JAP8 UNP 47  F 
+ATOM 388  C CG  . PHE A 1 47  ? 4.967   -3.242  -1.270  1.00 98.06 ? 47  PHE A CG  1 A8JAP8 UNP 47  F 
+ATOM 389  C CD1 . PHE A 1 47  ? 4.517   -3.878  -0.101  1.00 98.06 ? 47  PHE A CD1 1 A8JAP8 UNP 47  F 
+ATOM 390  C CD2 . PHE A 1 47  ? 6.103   -2.419  -1.226  1.00 98.06 ? 47  PHE A CD2 1 A8JAP8 UNP 47  F 
+ATOM 391  C CE1 . PHE A 1 47  ? 5.211   -3.712  1.107   1.00 98.06 ? 47  PHE A CE1 1 A8JAP8 UNP 47  F 
+ATOM 392  C CE2 . PHE A 1 47  ? 6.794   -2.240  -0.017  1.00 98.06 ? 47  PHE A CE2 1 A8JAP8 UNP 47  F 
+ATOM 393  C CZ  . PHE A 1 47  ? 6.360   -2.907  1.140   1.00 98.06 ? 47  PHE A CZ  1 A8JAP8 UNP 47  F 
+ATOM 394  N N   . VAL A 1 48  ? 3.414   -6.192  -4.153  1.00 96.50 ? 48  VAL A N   1 A8JAP8 UNP 48  V 
+ATOM 395  C CA  . VAL A 1 48  ? 2.408   -6.892  -4.950  1.00 96.50 ? 48  VAL A CA  1 A8JAP8 UNP 48  V 
+ATOM 396  C C   . VAL A 1 48  ? 1.271   -7.319  -4.033  1.00 96.50 ? 48  VAL A C   1 A8JAP8 UNP 48  V 
+ATOM 397  C CB  . VAL A 1 48  ? 3.013   -8.109  -5.678  1.00 96.50 ? 48  VAL A CB  1 A8JAP8 UNP 48  V 
+ATOM 398  O O   . VAL A 1 48  ? 1.492   -8.062  -3.081  1.00 96.50 ? 48  VAL A O   1 A8JAP8 UNP 48  V 
+ATOM 399  C CG1 . VAL A 1 48  ? 1.953   -8.743  -6.577  1.00 96.50 ? 48  VAL A CG1 1 A8JAP8 UNP 48  V 
+ATOM 400  C CG2 . VAL A 1 48  ? 4.197   -7.721  -6.575  1.00 96.50 ? 48  VAL A CG2 1 A8JAP8 UNP 48  V 
+ATOM 401  N N   . MET A 1 49  ? 0.058   -6.863  -4.322  1.00 95.25 ? 49  MET A N   1 A8JAP8 UNP 49  M 
+ATOM 402  C CA  . MET A 1 49  ? -1.172  -7.282  -3.659  1.00 95.25 ? 49  MET A CA  1 A8JAP8 UNP 49  M 
+ATOM 403  C C   . MET A 1 49  ? -1.926  -8.259  -4.555  1.00 95.25 ? 49  MET A C   1 A8JAP8 UNP 49  M 
+ATOM 404  C CB  . MET A 1 49  ? -2.027  -6.061  -3.318  1.00 95.25 ? 49  MET A CB  1 A8JAP8 UNP 49  M 
+ATOM 405  O O   . MET A 1 49  ? -2.219  -7.947  -5.713  1.00 95.25 ? 49  MET A O   1 A8JAP8 UNP 49  M 
+ATOM 406  C CG  . MET A 1 49  ? -3.249  -6.439  -2.476  1.00 95.25 ? 49  MET A CG  1 A8JAP8 UNP 49  M 
+ATOM 407  S SD  . MET A 1 49  ? -4.246  -5.009  -1.984  1.00 95.25 ? 49  MET A SD  1 A8JAP8 UNP 49  M 
+ATOM 408  C CE  . MET A 1 49  ? -5.201  -4.788  -3.506  1.00 95.25 ? 49  MET A CE  1 A8JAP8 UNP 49  M 
+ATOM 409  N N   . LYS A 1 50  ? -2.232  -9.442  -4.026  1.00 92.75 ? 50  LYS A N   1 A8JAP8 UNP 50  K 
+ATOM 410  C CA  . LYS A 1 50  ? -2.956  -10.491 -4.743  1.00 92.75 ? 50  LYS A CA  1 A8JAP8 UNP 50  K 
+ATOM 411  C C   . LYS A 1 50  ? -3.616  -11.460 -3.765  1.00 92.75 ? 50  LYS A C   1 A8JAP8 UNP 50  K 
+ATOM 412  C CB  . LYS A 1 50  ? -1.958  -11.209 -5.672  1.00 92.75 ? 50  LYS A CB  1 A8JAP8 UNP 50  K 
+ATOM 413  O O   . LYS A 1 50  ? -2.957  -11.925 -2.838  1.00 92.75 ? 50  LYS A O   1 A8JAP8 UNP 50  K 
+ATOM 414  C CG  . LYS A 1 50  ? -2.645  -12.292 -6.507  1.00 92.75 ? 50  LYS A CG  1 A8JAP8 UNP 50  K 
+ATOM 415  C CD  . LYS A 1 50  ? -1.761  -12.785 -7.655  1.00 92.75 ? 50  LYS A CD  1 A8JAP8 UNP 50  K 
+ATOM 416  C CE  . LYS A 1 50  ? -2.503  -13.919 -8.364  1.00 92.75 ? 50  LYS A CE  1 A8JAP8 UNP 50  K 
+ATOM 417  N NZ  . LYS A 1 50  ? -1.802  -14.329 -9.590  1.00 92.75 ? 50  LYS A NZ  1 A8JAP8 UNP 50  K 
+ATOM 418  N N   . GLN A 1 51  ? -4.887  -11.791 -4.008  1.00 90.69 ? 51  GLN A N   1 A8JAP8 UNP 51  Q 
+ATOM 419  C CA  . GLN A 1 51  ? -5.642  -12.807 -3.260  1.00 90.69 ? 51  GLN A CA  1 A8JAP8 UNP 51  Q 
+ATOM 420  C C   . GLN A 1 51  ? -5.615  -12.564 -1.740  1.00 90.69 ? 51  GLN A C   1 A8JAP8 UNP 51  Q 
+ATOM 421  C CB  . GLN A 1 51  ? -5.168  -14.222 -3.634  1.00 90.69 ? 51  GLN A CB  1 A8JAP8 UNP 51  Q 
+ATOM 422  O O   . GLN A 1 51  ? -5.338  -13.466 -0.951  1.00 90.69 ? 51  GLN A O   1 A8JAP8 UNP 51  Q 
+ATOM 423  C CG  . GLN A 1 51  ? -5.423  -14.635 -5.093  1.00 90.69 ? 51  GLN A CG  1 A8JAP8 UNP 51  Q 
+ATOM 424  C CD  . GLN A 1 51  ? -4.798  -15.995 -5.392  1.00 90.69 ? 51  GLN A CD  1 A8JAP8 UNP 51  Q 
+ATOM 425  N NE2 . GLN A 1 51  ? -4.864  -16.496 -6.607  1.00 90.69 ? 51  GLN A NE2 1 A8JAP8 UNP 51  Q 
+ATOM 426  O OE1 . GLN A 1 51  ? -4.209  -16.626 -4.537  1.00 90.69 ? 51  GLN A OE1 1 A8JAP8 UNP 51  Q 
+ATOM 427  N N   . GLY A 1 52  ? -5.843  -11.316 -1.326  1.00 91.25 ? 52  GLY A N   1 A8JAP8 UNP 52  G 
+ATOM 428  C CA  . GLY A 1 52  ? -5.864  -10.955 0.096   1.00 91.25 ? 52  GLY A CA  1 A8JAP8 UNP 52  G 
+ATOM 429  C C   . GLY A 1 52  ? -4.502  -11.025 0.789   1.00 91.25 ? 52  GLY A C   1 A8JAP8 UNP 52  G 
+ATOM 430  O O   . GLY A 1 52  ? -4.436  -11.033 2.014   1.00 91.25 ? 52  GLY A O   1 A8JAP8 UNP 52  G 
+ATOM 431  N N   . LYS A 1 53  ? -3.402  -11.067 0.034   1.00 93.62 ? 53  LYS A N   1 A8JAP8 UNP 53  K 
+ATOM 432  C CA  . LYS A 1 53  ? -2.039  -11.007 0.568   1.00 93.62 ? 53  LYS A CA  1 A8JAP8 UNP 53  K 
+ATOM 433  C C   . LYS A 1 53  ? -1.263  -9.874  -0.089  1.00 93.62 ? 53  LYS A C   1 A8JAP8 UNP 53  K 
+ATOM 434  C CB  . LYS A 1 53  ? -1.346  -12.363 0.379   1.00 93.62 ? 53  LYS A CB  1 A8JAP8 UNP 53  K 
+ATOM 435  O O   . LYS A 1 53  ? -1.415  -9.613  -1.281  1.00 93.62 ? 53  LYS A O   1 A8JAP8 UNP 53  K 
+ATOM 436  C CG  . LYS A 1 53  ? -1.988  -13.490 1.203   1.00 93.62 ? 53  LYS A CG  1 A8JAP8 UNP 53  K 
+ATOM 437  C CD  . LYS A 1 53  ? -1.285  -14.830 0.938   1.00 93.62 ? 53  LYS A CD  1 A8JAP8 UNP 53  K 
+ATOM 438  C CE  . LYS A 1 53  ? -2.002  -15.965 1.680   1.00 93.62 ? 53  LYS A CE  1 A8JAP8 UNP 53  K 
+ATOM 439  N NZ  . LYS A 1 53  ? -1.487  -17.307 1.292   1.00 93.62 ? 53  LYS A NZ  1 A8JAP8 UNP 53  K 
+ATOM 440  N N   . ILE A 1 54  ? -0.410  -9.214  0.687   1.00 95.88 ? 54  ILE A N   1 A8JAP8 UNP 54  I 
+ATOM 441  C CA  . ILE A 1 54  ? 0.501   -8.166  0.222   1.00 95.88 ? 54  ILE A CA  1 A8JAP8 UNP 54  I 
+ATOM 442  C C   . ILE A 1 54  ? 1.929   -8.658  0.428   1.00 95.88 ? 54  ILE A C   1 A8JAP8 UNP 54  I 
+ATOM 443  C CB  . ILE A 1 54  ? 0.262   -6.826  0.949   1.00 95.88 ? 54  ILE A CB  1 A8JAP8 UNP 54  I 
+ATOM 444  O O   . ILE A 1 54  ? 2.362   -8.876  1.555   1.00 95.88 ? 54  ILE A O   1 A8JAP8 UNP 54  I 
+ATOM 445  C CG1 . ILE A 1 54  ? -1.212  -6.369  0.918   1.00 95.88 ? 54  ILE A CG1 1 A8JAP8 UNP 54  I 
+ATOM 446  C CG2 . ILE A 1 54  ? 1.175   -5.748  0.338   1.00 95.88 ? 54  ILE A CG2 1 A8JAP8 UNP 54  I 
+ATOM 447  C CD1 . ILE A 1 54  ? -1.506  -5.239  1.911   1.00 95.88 ? 54  ILE A CD1 1 A8JAP8 UNP 54  I 
+ATOM 448  N N   . PHE A 1 55  ? 2.673   -8.811  -0.656  1.00 95.81 ? 55  PHE A N   1 A8JAP8 UNP 55  F 
+ATOM 449  C CA  . PHE A 1 55  ? 4.060   -9.260  -0.667  1.00 95.81 ? 55  PHE A CA  1 A8JAP8 UNP 55  F 
+ATOM 450  C C   . PHE A 1 55  ? 4.985   -8.117  -1.047  1.00 95.81 ? 55  PHE A C   1 A8JAP8 UNP 55  F 
+ATOM 451  C CB  . PHE A 1 55  ? 4.215   -10.402 -1.670  1.00 95.81 ? 55  PHE A CB  1 A8JAP8 UNP 55  F 
+ATOM 452  O O   . PHE A 1 55  ? 4.561   -7.170  -1.708  1.00 95.81 ? 55  PHE A O   1 A8JAP8 UNP 55  F 
+ATOM 453  C CG  . PHE A 1 55  ? 3.291   -11.562 -1.401  1.00 95.81 ? 55  PHE A CG  1 A8JAP8 UNP 55  F 
+ATOM 454  C CD1 . PHE A 1 55  ? 3.710   -12.617 -0.571  1.00 95.81 ? 55  PHE A CD1 1 A8JAP8 UNP 55  F 
+ATOM 455  C CD2 . PHE A 1 55  ? 2.011   -11.582 -1.982  1.00 95.81 ? 55  PHE A CD2 1 A8JAP8 UNP 55  F 
+ATOM 456  C CE1 . PHE A 1 55  ? 2.860   -13.713 -0.356  1.00 95.81 ? 55  PHE A CE1 1 A8JAP8 UNP 55  F 
+ATOM 457  C CE2 . PHE A 1 55  ? 1.169   -12.683 -1.780  1.00 95.81 ? 55  PHE A CE2 1 A8JAP8 UNP 55  F 
+ATOM 458  C CZ  . PHE A 1 55  ? 1.597   -13.748 -0.967  1.00 95.81 ? 55  PHE A CZ  1 A8JAP8 UNP 55  F 
+ATOM 459  N N   . TRP A 1 56  ? 6.266   -8.229  -0.696  1.00 97.00 ? 56  TRP A N   1 A8JAP8 UNP 56  W 
+ATOM 460  C CA  . TRP A 1 56  ? 7.272   -7.297  -1.197  1.00 97.00 ? 56  TRP A CA  1 A8JAP8 UNP 56  W 
+ATOM 461  C C   . TRP A 1 56  ? 8.593   -7.951  -1.583  1.00 97.00 ? 56  TRP A C   1 A8JAP8 UNP 56  W 
+ATOM 462  C CB  . TRP A 1 56  ? 7.474   -6.145  -0.218  1.00 97.00 ? 56  TRP A CB  1 A8JAP8 UNP 56  W 
+ATOM 463  O O   . TRP A 1 56  ? 9.066   -8.890  -0.944  1.00 97.00 ? 56  TRP A O   1 A8JAP8 UNP 56  W 
+ATOM 464  C CG  . TRP A 1 56  ? 8.012   -6.509  1.128   1.00 97.00 ? 56  TRP A CG  1 A8JAP8 UNP 56  W 
+ATOM 465  C CD1 . TRP A 1 56  ? 9.307   -6.507  1.510   1.00 97.00 ? 56  TRP A CD1 1 A8JAP8 UNP 56  W 
+ATOM 466  C CD2 . TRP A 1 56  ? 7.253   -6.931  2.293   1.00 97.00 ? 56  TRP A CD2 1 A8JAP8 UNP 56  W 
+ATOM 467  C CE2 . TRP A 1 56  ? 8.158   -7.149  3.372   1.00 97.00 ? 56  TRP A CE2 1 A8JAP8 UNP 56  W 
+ATOM 468  C CE3 . TRP A 1 56  ? 5.887   -7.146  2.543   1.00 97.00 ? 56  TRP A CE3 1 A8JAP8 UNP 56  W 
+ATOM 469  N NE1 . TRP A 1 56  ? 9.400   -6.911  2.832   1.00 97.00 ? 56  TRP A NE1 1 A8JAP8 UNP 56  W 
+ATOM 470  C CH2 . TRP A 1 56  ? 6.357   -7.726  4.872   1.00 97.00 ? 56  TRP A CH2 1 A8JAP8 UNP 56  W 
+ATOM 471  C CZ2 . TRP A 1 56  ? 7.729   -7.519  4.654   1.00 97.00 ? 56  TRP A CZ2 1 A8JAP8 UNP 56  W 
+ATOM 472  C CZ3 . TRP A 1 56  ? 5.451   -7.556  3.810   1.00 97.00 ? 56  TRP A CZ3 1 A8JAP8 UNP 56  W 
+ATOM 473  N N   . PHE A 1 57  ? 9.228   -7.400  -2.614  1.00 96.50 ? 57  PHE A N   1 A8JAP8 UNP 57  F 
+ATOM 474  C CA  . PHE A 1 57  ? 10.421  -7.936  -3.264  1.00 96.50 ? 57  PHE A CA  1 A8JAP8 UNP 57  F 
+ATOM 475  C C   . PHE A 1 57  ? 11.537  -6.896  -3.331  1.00 96.50 ? 57  PHE A C   1 A8JAP8 UNP 57  F 
+ATOM 476  C CB  . PHE A 1 57  ? 10.054  -8.458  -4.660  1.00 96.50 ? 57  PHE A CB  1 A8JAP8 UNP 57  F 
+ATOM 477  O O   . PHE A 1 57  ? 11.344  -5.706  -3.068  1.00 96.50 ? 57  PHE A O   1 A8JAP8 UNP 57  F 
+ATOM 478  C CG  . PHE A 1 57  ? 8.981   -9.519  -4.612  1.00 96.50 ? 57  PHE A CG  1 A8JAP8 UNP 57  F 
+ATOM 479  C CD1 . PHE A 1 57  ? 9.324   -10.877 -4.463  1.00 96.50 ? 57  PHE A CD1 1 A8JAP8 UNP 57  F 
+ATOM 480  C CD2 . PHE A 1 57  ? 7.630   -9.125  -4.650  1.00 96.50 ? 57  PHE A CD2 1 A8JAP8 UNP 57  F 
+ATOM 481  C CE1 . PHE A 1 57  ? 8.309   -11.836 -4.322  1.00 96.50 ? 57  PHE A CE1 1 A8JAP8 UNP 57  F 
+ATOM 482  C CE2 . PHE A 1 57  ? 6.621   -10.081 -4.486  1.00 96.50 ? 57  PHE A CE2 1 A8JAP8 UNP 57  F 
+ATOM 483  C CZ  . PHE A 1 57  ? 6.968   -11.424 -4.298  1.00 96.50 ? 57  PHE A CZ  1 A8JAP8 UNP 57  F 
+ATOM 484  N N   . LYS A 1 58  ? 12.750  -7.362  -3.652  1.00 95.62 ? 58  LYS A N   1 A8JAP8 UNP 58  K 
+ATOM 485  C CA  . LYS A 1 58  ? 13.906  -6.476  -3.859  1.00 95.62 ? 58  LYS A CA  1 A8JAP8 UNP 58  K 
+ATOM 486  C C   . LYS A 1 58  ? 13.797  -5.680  -5.167  1.00 95.62 ? 58  LYS A C   1 A8JAP8 UNP 58  K 
+ATOM 487  C CB  . LYS A 1 58  ? 15.219  -7.274  -3.845  1.00 95.62 ? 58  LYS A CB  1 A8JAP8 UNP 58  K 
+ATOM 488  O O   . LYS A 1 58  ? 14.297  -4.563  -5.200  1.00 95.62 ? 58  LYS A O   1 A8JAP8 UNP 58  K 
+ATOM 489  C CG  . LYS A 1 58  ? 15.646  -7.747  -2.446  1.00 95.62 ? 58  LYS A CG  1 A8JAP8 UNP 58  K 
+ATOM 490  C CD  . LYS A 1 58  ? 17.025  -8.423  -2.540  1.00 95.62 ? 58  LYS A CD  1 A8JAP8 UNP 58  K 
+ATOM 491  C CE  . LYS A 1 58  ? 17.585  -8.842  -1.173  1.00 95.62 ? 58  LYS A CE  1 A8JAP8 UNP 58  K 
+ATOM 492  N NZ  . LYS A 1 58  ? 18.941  -9.442  -1.314  1.00 95.62 ? 58  LYS A NZ  1 A8JAP8 UNP 58  K 
+ATOM 493  N N   . SER A 1 59  ? 13.166  -6.256  -6.187  1.00 95.44 ? 59  SER A N   1 A8JAP8 UNP 59  S 
+ATOM 494  C CA  . SER A 1 59  ? 12.995  -5.706  -7.534  1.00 95.44 ? 59  SER A CA  1 A8JAP8 UNP 59  S 
+ATOM 495  C C   . SER A 1 59  ? 11.559  -5.888  -8.018  1.00 95.44 ? 59  SER A C   1 A8JAP8 UNP 59  S 
+ATOM 496  C CB  . SER A 1 59  ? 13.965  -6.369  -8.520  1.00 95.44 ? 59  SER A CB  1 A8JAP8 UNP 59  S 
+ATOM 497  O O   . SER A 1 59  ? 10.830  -6.731  -7.497  1.00 95.44 ? 59  SER A O   1 A8JAP8 UNP 59  S 
+ATOM 498  O OG  . SER A 1 59  ? 13.855  -7.781  -8.466  1.00 95.44 ? 59  SER A OG  1 A8JAP8 UNP 59  S 
+ATOM 499  N N   . ASP A 1 60  ? 11.194  -5.104  -9.022  1.00 94.81 ? 60  ASP A N   1 A8JAP8 UNP 60  D 
+ATOM 500  C CA  . ASP A 1 60  ? 9.960   -5.182  -9.810  1.00 94.81 ? 60  ASP A CA  1 A8JAP8 UNP 60  D 
+ATOM 501  C C   . ASP A 1 60  ? 9.934   -6.350  -10.802 1.00 94.81 ? 60  ASP A C   1 A8JAP8 UNP 60  D 
+ATOM 502  C CB  . ASP A 1 60  ? 9.767   -3.844  -10.537 1.00 94.81 ? 60  ASP A CB  1 A8JAP8 UNP 60  D 
+ATOM 503  O O   . ASP A 1 60  ? 8.865   -6.810  -11.198 1.00 94.81 ? 60  ASP A O   1 A8JAP8 UNP 60  D 
+ATOM 504  C CG  . ASP A 1 60  ? 10.922  -3.457  -11.475 1.00 94.81 ? 60  ASP A CG  1 A8JAP8 UNP 60  D 
+ATOM 505  O OD1 . ASP A 1 60  ? 12.052  -3.977  -11.283 1.00 94.81 ? 60  ASP A OD1 1 A8JAP8 UNP 60  D 
+ATOM 506  O OD2 . ASP A 1 60  ? 10.688  -2.564  -12.311 1.00 94.81 ? 60  ASP A OD2 1 A8JAP8 UNP 60  D 
+ATOM 507  N N   . VAL A 1 61  ? 11.099  -6.901  -11.139 1.00 92.38 ? 61  VAL A N   1 A8JAP8 UNP 61  V 
+ATOM 508  C CA  . VAL A 1 61  ? 11.203  -8.193  -11.822 1.00 92.38 ? 61  VAL A CA  1 A8JAP8 UNP 61  V 
+ATOM 509  C C   . VAL A 1 61  ? 10.832  -9.306  -10.838 1.00 92.38 ? 61  VAL A C   1 A8JAP8 UNP 61  V 
+ATOM 510  C CB  . VAL A 1 61  ? 12.602  -8.396  -12.433 1.00 92.38 ? 61  VAL A CB  1 A8JAP8 UNP 61  V 
+ATOM 511  O O   . VAL A 1 61  ? 11.681  -9.766  -10.069 1.00 92.38 ? 61  VAL A O   1 A8JAP8 UNP 61  V 
+ATOM 512  C CG1 . VAL A 1 61  ? 12.636  -9.672  -13.284 1.00 92.38 ? 61  VAL A CG1 1 A8JAP8 UNP 61  V 
+ATOM 513  C CG2 . VAL A 1 61  ? 12.999  -7.219  -13.333 1.00 92.38 ? 61  VAL A CG2 1 A8JAP8 UNP 61  V 
+ATOM 514  N N   . VAL A 1 62  ? 9.554   -9.703  -10.837 1.00 90.06 ? 62  VAL A N   1 A8JAP8 UNP 62  V 
+ATOM 515  C CA  . VAL A 1 62  ? 9.020   -10.776 -9.987  1.00 90.06 ? 62  VAL A CA  1 A8JAP8 UNP 62  V 
+ATOM 516  C C   . VAL A 1 62  ? 8.659   -11.997 -10.834 1.00 90.06 ? 62  VAL A C   1 A8JAP8 UNP 62  V 
+ATOM 517  C CB  . VAL A 1 62  ? 7.822   -10.331 -9.125  1.00 90.06 ? 62  VAL A CB  1 A8JAP8 UNP 62  V 
+ATOM 518  O O   . VAL A 1 62  ? 7.718   -11.988 -11.622 1.00 90.06 ? 62  VAL A O   1 A8JAP8 UNP 62  V 
+ATOM 519  C CG1 . VAL A 1 62  ? 7.657   -11.312 -7.964  1.00 90.06 ? 62  VAL A CG1 1 A8JAP8 UNP 62  V 
+ATOM 520  C CG2 . VAL A 1 62  ? 7.999   -8.959  -8.471  1.00 90.06 ? 62  VAL A CG2 1 A8JAP8 UNP 62  V 
+ATOM 521  N N   . THR A 1 63  ? 9.422   -13.065 -10.647 1.00 88.31 ? 63  THR A N   1 A8JAP8 UNP 63  T 
+ATOM 522  C CA  . THR A 1 63  ? 9.280   -14.364 -11.320 1.00 88.31 ? 63  THR A CA  1 A8JAP8 UNP 63  T 
+ATOM 523  C C   . THR A 1 63  ? 8.692   -15.418 -10.374 1.00 88.31 ? 63  THR A C   1 A8JAP8 UNP 63  T 
+ATOM 524  C CB  . THR A 1 63  ? 10.643  -14.846 -11.847 1.00 88.31 ? 63  THR A CB  1 A8JAP8 UNP 63  T 
+ATOM 525  O O   . THR A 1 63  ? 8.641   -15.186 -9.162  1.00 88.31 ? 63  THR A O   1 A8JAP8 UNP 63  T 
+ATOM 526  C CG2 . THR A 1 63  ? 11.310  -13.824 -12.766 1.00 88.31 ? 63  THR A CG2 1 A8JAP8 UNP 63  T 
+ATOM 527  O OG1 . THR A 1 63  ? 11.516  -15.112 -10.768 1.00 88.31 ? 63  THR A OG1 1 A8JAP8 UNP 63  T 
+ATOM 528  N N   . PRO A 1 64  ? 8.284   -16.600 -10.871 1.00 83.56 ? 64  PRO A N   1 A8JAP8 UNP 64  P 
+ATOM 529  C CA  . PRO A 1 64  ? 7.900   -17.721 -10.010 1.00 83.56 ? 64  PRO A CA  1 A8JAP8 UNP 64  P 
+ATOM 530  C C   . PRO A 1 64  ? 8.944   -18.080 -8.937  1.00 83.56 ? 64  PRO A C   1 A8JAP8 UNP 64  P 
+ATOM 531  C CB  . PRO A 1 64  ? 7.674   -18.884 -10.975 1.00 83.56 ? 64  PRO A CB  1 A8JAP8 UNP 64  P 
+ATOM 532  O O   . PRO A 1 64  ? 8.578   -18.387 -7.808  1.00 83.56 ? 64  PRO A O   1 A8JAP8 UNP 64  P 
+ATOM 533  C CG  . PRO A 1 64  ? 7.211   -18.193 -12.259 1.00 83.56 ? 64  PRO A CG  1 A8JAP8 UNP 64  P 
+ATOM 534  C CD  . PRO A 1 64  ? 8.085   -16.946 -12.275 1.00 83.56 ? 64  PRO A CD  1 A8JAP8 UNP 64  P 
+ATOM 535  N N   . ASP A 1 65  ? 10.236  -17.945 -9.252  1.00 86.12 ? 65  ASP A N   1 A8JAP8 UNP 65  D 
+ATOM 536  C CA  . ASP A 1 65  ? 11.345  -18.239 -8.330  1.00 86.12 ? 65  ASP A CA  1 A8JAP8 UNP 65  D 
+ATOM 537  C C   . ASP A 1 65  ? 11.676  -17.083 -7.369  1.00 86.12 ? 65  ASP A C   1 A8JAP8 UNP 65  D 
+ATOM 538  C CB  . ASP A 1 65  ? 12.589  -18.606 -9.147  1.00 86.12 ? 65  ASP A CB  1 A8JAP8 UNP 65  D 
+ATOM 539  O O   . ASP A 1 65  ? 12.571  -17.181 -6.521  1.00 86.12 ? 65  ASP A O   1 A8JAP8 UNP 65  D 
+ATOM 540  C CG  . ASP A 1 65  ? 12.311  -19.758 -10.106 1.00 86.12 ? 65  ASP A CG  1 A8JAP8 UNP 65  D 
+ATOM 541  O OD1 . ASP A 1 65  ? 11.846  -20.810 -9.621  1.00 86.12 ? 65  ASP A OD1 1 A8JAP8 UNP 65  D 
+ATOM 542  O OD2 . ASP A 1 65  ? 12.532  -19.535 -11.315 1.00 86.12 ? 65  ASP A OD2 1 A8JAP8 UNP 65  D 
+ATOM 543  N N   . SER A 1 66  ? 10.989  -15.946 -7.501  1.00 89.81 ? 66  SER A N   1 A8JAP8 UNP 66  S 
+ATOM 544  C CA  . SER A 1 66  ? 11.252  -14.772 -6.677  1.00 89.81 ? 66  SER A CA  1 A8JAP8 UNP 66  S 
+ATOM 545  C C   . SER A 1 66  ? 10.799  -14.991 -5.240  1.00 89.81 ? 66  SER A C   1 A8JAP8 UNP 66  S 
+ATOM 546  C CB  . SER A 1 66  ? 10.601  -13.527 -7.266  1.00 89.81 ? 66  SER A CB  1 A8JAP8 UNP 66  S 
+ATOM 547  O O   . SER A 1 66  ? 9.626   -15.209 -4.950  1.00 89.81 ? 66  SER A O   1 A8JAP8 UNP 66  S 
+ATOM 548  O OG  . SER A 1 66  ? 11.291  -13.209 -8.454  1.00 89.81 ? 66  SER A OG  1 A8JAP8 UNP 66  S 
+ATOM 549  N N   . VAL A 1 67  ? 11.746  -14.858 -4.311  1.00 90.81 ? 67  VAL A N   1 A8JAP8 UNP 67  V 
+ATOM 550  C CA  . VAL A 1 67  ? 11.482  -15.019 -2.879  1.00 90.81 ? 67  VAL A CA  1 A8JAP8 UNP 67  V 
+ATOM 551  C C   . VAL A 1 67  ? 10.981  -13.697 -2.280  1.00 90.81 ? 67  VAL A C   1 A8JAP8 UNP 67  V 
+ATOM 552  C CB  . VAL A 1 67  ? 12.718  -15.548 -2.132  1.00 90.81 ? 67  VAL A CB  1 A8JAP8 UNP 67  V 
+ATOM 553  O O   . VAL A 1 67  ? 11.750  -12.719 -2.258  1.00 90.81 ? 67  VAL A O   1 A8JAP8 UNP 67  V 
+ATOM 554  C CG1 . VAL A 1 67  ? 12.424  -15.773 -0.644  1.00 90.81 ? 67  VAL A CG1 1 A8JAP8 UNP 67  V 
+ATOM 555  C CG2 . VAL A 1 67  ? 13.190  -16.885 -2.718  1.00 90.81 ? 67  VAL A CG2 1 A8JAP8 UNP 67  V 
+ATOM 556  N N   . PRO A 1 68  ? 9.740   -13.646 -1.754  1.00 94.31 ? 68  PRO A N   1 A8JAP8 UNP 68  P 
+ATOM 557  C CA  . PRO A 1 68  ? 9.235   -12.467 -1.065  1.00 94.31 ? 68  PRO A CA  1 A8JAP8 UNP 68  P 
+ATOM 558  C C   . PRO A 1 68  ? 10.055  -12.198 0.197   1.00 94.31 ? 68  PRO A C   1 A8JAP8 UNP 68  P 
+ATOM 559  C CB  . PRO A 1 68  ? 7.761   -12.750 -0.761  1.00 94.31 ? 68  PRO A CB  1 A8JAP8 UNP 68  P 
+ATOM 560  O O   . PRO A 1 68  ? 10.594  -13.099 0.838   1.00 94.31 ? 68  PRO A O   1 A8JAP8 UNP 68  P 
+ATOM 561  C CG  . PRO A 1 68  ? 7.708   -14.271 -0.663  1.00 94.31 ? 68  PRO A CG  1 A8JAP8 UNP 68  P 
+ATOM 562  C CD  . PRO A 1 68  ? 8.756   -14.723 -1.679  1.00 94.31 ? 68  PRO A CD  1 A8JAP8 UNP 68  P 
+ATOM 563  N N   . ARG A 1 69  ? 10.185  -10.923 0.555   1.00 95.19 ? 69  ARG A N   1 A8JAP8 UNP 69  R 
+ATOM 564  C CA  . ARG A 1 69  ? 10.898  -10.478 1.764   1.00 95.19 ? 69  ARG A CA  1 A8JAP8 UNP 69  R 
+ATOM 565  C C   . ARG A 1 69  ? 9.989   -10.356 2.973   1.00 95.19 ? 69  ARG A C   1 A8JAP8 UNP 69  R 
+ATOM 566  C CB  . ARG A 1 69  ? 11.693  -9.199  1.466   1.00 95.19 ? 69  ARG A CB  1 A8JAP8 UNP 69  R 
+ATOM 567  O O   . ARG A 1 69  ? 10.492  -10.180 4.074   1.00 95.19 ? 69  ARG A O   1 A8JAP8 UNP 69  R 
+ATOM 568  C CG  . ARG A 1 69  ? 12.639  -9.344  0.267   1.00 95.19 ? 69  ARG A CG  1 A8JAP8 UNP 69  R 
+ATOM 569  C CD  . ARG A 1 69  ? 13.449  -10.639 0.369   1.00 95.19 ? 69  ARG A CD  1 A8JAP8 UNP 69  R 
+ATOM 570  N NE  . ARG A 1 69  ? 14.340  -10.836 -0.777  1.00 95.19 ? 69  ARG A NE  1 A8JAP8 UNP 69  R 
+ATOM 571  N NH1 . ARG A 1 69  ? 15.803  -12.218 0.328   1.00 95.19 ? 69  ARG A NH1 1 A8JAP8 UNP 69  R 
+ATOM 572  N NH2 . ARG A 1 69  ? 16.056  -11.853 -1.861  1.00 95.19 ? 69  ARG A NH2 1 A8JAP8 UNP 69  R 
+ATOM 573  C CZ  . ARG A 1 69  ? 15.389  -11.634 -0.764  1.00 95.19 ? 69  ARG A CZ  1 A8JAP8 UNP 69  R 
+ATOM 574  N N   . GLY A 1 70  ? 8.695   -10.495 2.745   1.00 94.44 ? 70  GLY A N   1 A8JAP8 UNP 70  G 
+ATOM 575  C CA  . GLY A 1 70  ? 7.679   -10.735 3.745   1.00 94.44 ? 70  GLY A CA  1 A8JAP8 UNP 70  G 
+ATOM 576  C C   . GLY A 1 70  ? 6.304   -10.708 3.096   1.00 94.44 ? 70  GLY A C   1 A8JAP8 UNP 70  G 
+ATOM 577  O O   . GLY A 1 70  ? 6.175   -10.544 1.875   1.00 94.44 ? 70  GLY A O   1 A8JAP8 UNP 70  G 
+ATOM 578  N N   . VAL A 1 71  ? 5.298   -10.926 3.930   1.00 94.56 ? 71  VAL A N   1 A8JAP8 UNP 71  V 
+ATOM 579  C CA  . VAL A 1 71  ? 3.897   -10.993 3.542   1.00 94.56 ? 71  VAL A CA  1 A8JAP8 UNP 71  V 
+ATOM 580  C C   . VAL A 1 71  ? 3.049   -10.367 4.640   1.00 94.56 ? 71  VAL A C   1 A8JAP8 UNP 71  V 
+ATOM 581  C CB  . VAL A 1 71  ? 3.477   -12.444 3.229   1.00 94.56 ? 71  VAL A CB  1 A8JAP8 UNP 71  V 
+ATOM 582  O O   . VAL A 1 71  ? 3.309   -10.582 5.821   1.00 94.56 ? 71  VAL A O   1 A8JAP8 UNP 71  V 
+ATOM 583  C CG1 . VAL A 1 71  ? 3.669   -13.416 4.402   1.00 94.56 ? 71  VAL A CG1 1 A8JAP8 UNP 71  V 
+ATOM 584  C CG2 . VAL A 1 71  ? 2.025   -12.525 2.746   1.00 94.56 ? 71  VAL A CG2 1 A8JAP8 UNP 71  V 
+ATOM 585  N N   . ILE A 1 72  ? 2.033   -9.614  4.241   1.00 94.88 ? 72  ILE A N   1 A8JAP8 UNP 72  I 
+ATOM 586  C CA  . ILE A 1 72  ? 0.933   -9.192  5.103   1.00 94.88 ? 72  ILE A CA  1 A8JAP8 UNP 72  I 
+ATOM 587  C C   . ILE A 1 72  ? -0.307  -9.931  4.616   1.00 94.88 ? 72  ILE A C   1 A8JAP8 UNP 72  I 
+ATOM 588  C CB  . ILE A 1 72  ? 0.752   -7.663  5.077   1.00 94.88 ? 72  ILE A CB  1 A8JAP8 UNP 72  I 
+ATOM 589  O O   . ILE A 1 72  ? -0.653  -9.866  3.436   1.00 94.88 ? 72  ILE A O   1 A8JAP8 UNP 72  I 
+ATOM 590  C CG1 . ILE A 1 72  ? 2.001   -6.939  5.615   1.00 94.88 ? 72  ILE A CG1 1 A8JAP8 UNP 72  I 
+ATOM 591  C CG2 . ILE A 1 72  ? -0.476  -7.237  5.897   1.00 94.88 ? 72  ILE A CG2 1 A8JAP8 UNP 72  I 
+ATOM 592  C CD1 . ILE A 1 72  ? 2.107   -5.485  5.140   1.00 94.88 ? 72  ILE A CD1 1 A8JAP8 UNP 72  I 
+ATOM 593  N N   . ASP A 1 73  ? -0.960  -10.644 5.525   1.00 93.75 ? 73  ASP A N   1 A8JAP8 UNP 73  D 
+ATOM 594  C CA  . ASP A 1 73  ? -2.285  -11.205 5.288   1.00 93.75 ? 73  ASP A CA  1 A8JAP8 UNP 73  D 
+ATOM 595  C C   . ASP A 1 73  ? -3.322  -10.118 5.571   1.00 93.75 ? 73  ASP A C   1 A8JAP8 UNP 73  D 
+ATOM 596  C CB  . ASP A 1 73  ? -2.469  -12.435 6.179   1.00 93.75 ? 73  ASP A CB  1 A8JAP8 UNP 73  D 
+ATOM 597  O O   . ASP A 1 73  ? -3.419  -9.629  6.698   1.00 93.75 ? 73  ASP A O   1 A8JAP8 UNP 73  D 
+ATOM 598  C CG  . ASP A 1 73  ? -3.759  -13.208 5.906   1.00 93.75 ? 73  ASP A CG  1 A8JAP8 UNP 73  D 
+ATOM 599  O OD1 . ASP A 1 73  ? -4.686  -12.659 5.269   1.00 93.75 ? 73  ASP A OD1 1 A8JAP8 UNP 73  D 
+ATOM 600  O OD2 . ASP A 1 73  ? -3.796  -14.369 6.360   1.00 93.75 ? 73  ASP A OD2 1 A8JAP8 UNP 73  D 
+ATOM 601  N N   . VAL A 1 74  ? -4.083  -9.731  4.548   1.00 92.94 ? 74  VAL A N   1 A8JAP8 UNP 74  V 
+ATOM 602  C CA  . VAL A 1 74  ? -5.070  -8.650  4.638   1.00 92.94 ? 74  VAL A CA  1 A8JAP8 UNP 74  V 
+ATOM 603  C C   . VAL A 1 74  ? -6.164  -8.980  5.658   1.00 92.94 ? 74  VAL A C   1 A8JAP8 UNP 74  V 
+ATOM 604  C CB  . VAL A 1 74  ? -5.650  -8.346  3.244   1.00 92.94 ? 74  VAL A CB  1 A8JAP8 UNP 74  V 
+ATOM 605  O O   . VAL A 1 74  ? -6.692  -8.068  6.286   1.00 92.94 ? 74  VAL A O   1 A8JAP8 UNP 74  V 
+ATOM 606  C CG1 . VAL A 1 74  ? -6.745  -7.289  3.292   1.00 92.94 ? 74  VAL A CG1 1 A8JAP8 UNP 74  V 
+ATOM 607  C CG2 . VAL A 1 74  ? -4.566  -7.802  2.299   1.00 92.94 ? 74  VAL A CG2 1 A8JAP8 UNP 74  V 
+ATOM 608  N N   . ASN A 1 75  ? -6.442  -10.265 5.913   1.00 89.88 ? 75  ASN A N   1 A8JAP8 UNP 75  N 
+ATOM 609  C CA  . ASN A 1 75  ? -7.391  -10.687 6.950   1.00 89.88 ? 75  ASN A CA  1 A8JAP8 UNP 75  N 
+ATOM 610  C C   . ASN A 1 75  ? -6.956  -10.288 8.367   1.00 89.88 ? 75  ASN A C   1 A8JAP8 UNP 75  N 
+ATOM 611  C CB  . ASN A 1 75  ? -7.544  -12.211 6.904   1.00 89.88 ? 75  ASN A CB  1 A8JAP8 UNP 75  N 
+ATOM 612  O O   . ASN A 1 75  ? -7.782  -10.213 9.273   1.00 89.88 ? 75  ASN A O   1 A8JAP8 UNP 75  N 
+ATOM 613  C CG  . ASN A 1 75  ? -8.141  -12.692 5.607   1.00 89.88 ? 75  ASN A CG  1 A8JAP8 UNP 75  N 
+ATOM 614  N ND2 . ASN A 1 75  ? -7.383  -13.382 4.793   1.00 89.88 ? 75  ASN A ND2 1 A8JAP8 UNP 75  N 
+ATOM 615  O OD1 . ASN A 1 75  ? -9.285  -12.427 5.307   1.00 89.88 ? 75  ASN A OD1 1 A8JAP8 UNP 75  N 
+ATOM 616  N N   . LYS A 1 76  ? -5.656  -10.055 8.579   1.00 91.94 ? 76  LYS A N   1 A8JAP8 UNP 76  K 
+ATOM 617  C CA  . LYS A 1 76  ? -5.094  -9.656  9.877   1.00 91.94 ? 76  LYS A CA  1 A8JAP8 UNP 76  K 
+ATOM 618  C C   . LYS A 1 76  ? -4.976  -8.142  10.029  1.00 91.94 ? 76  LYS A C   1 A8JAP8 UNP 76  K 
+ATOM 619  C CB  . LYS A 1 76  ? -3.737  -10.338 10.087  1.00 91.94 ? 76  LYS A CB  1 A8JAP8 UNP 76  K 
+ATOM 620  O O   . LYS A 1 76  ? -4.592  -7.675  11.104  1.00 91.94 ? 76  LYS A O   1 A8JAP8 UNP 76  K 
+ATOM 621  C CG  . LYS A 1 76  ? -3.867  -11.865 10.066  1.00 91.94 ? 76  LYS A CG  1 A8JAP8 UNP 76  K 
+ATOM 622  C CD  . LYS A 1 76  ? -2.513  -12.512 10.352  1.00 91.94 ? 76  LYS A CD  1 A8JAP8 UNP 76  K 
+ATOM 623  C CE  . LYS A 1 76  ? -2.677  -14.029 10.276  1.00 91.94 ? 76  LYS A CE  1 A8JAP8 UNP 76  K 
+ATOM 624  N NZ  . LYS A 1 76  ? -1.398  -14.714 10.567  1.00 91.94 ? 76  LYS A NZ  1 A8JAP8 UNP 76  K 
+ATOM 625  N N   . CYS A 1 77  ? -5.267  -7.386  8.972   1.00 94.88 ? 77  CYS A N   1 A8JAP8 UNP 77  C 
+ATOM 626  C CA  . CYS A 1 77  ? -5.251  -5.932  8.999   1.00 94.88 ? 77  CYS A CA  1 A8JAP8 UNP 77  C 
+ATOM 627  C C   . CYS A 1 77  ? -6.496  -5.407  9.718   1.00 94.88 ? 77  CYS A C   1 A8JAP8 UNP 77  C 
+ATOM 628  C CB  . CYS A 1 77  ? -5.162  -5.380  7.575   1.00 94.88 ? 77  CYS A CB  1 A8JAP8 UNP 77  C 
+ATOM 629  O O   . CYS A 1 77  ? -7.622  -5.755  9.376   1.00 94.88 ? 77  CYS A O   1 A8JAP8 UNP 77  C 
+ATOM 630  S SG  . CYS A 1 77  ? -3.589  -5.844  6.800   1.00 94.88 ? 77  CYS A SG  1 A8JAP8 UNP 77  C 
+ATOM 631  N N   . LEU A 1 78  ? -6.279  -4.534  10.695  1.00 93.69 ? 78  LEU A N   1 A8JAP8 UNP 78  L 
+ATOM 632  C CA  . LEU A 1 78  ? -7.327  -3.859  11.455  1.00 93.69 ? 78  LEU A CA  1 A8JAP8 UNP 78  L 
+ATOM 633  C C   . LEU A 1 78  ? -7.696  -2.516  10.826  1.00 93.69 ? 78  LEU A C   1 A8JAP8 UNP 78  L 
+ATOM 634  C CB  . LEU A 1 78  ? -6.834  -3.651  12.897  1.00 93.69 ? 78  LEU A CB  1 A8JAP8 UNP 78  L 
+ATOM 635  O O   . LEU A 1 78  ? -8.861  -2.129  10.819  1.00 93.69 ? 78  LEU A O   1 A8JAP8 UNP 78  L 
+ATOM 636  C CG  . LEU A 1 78  ? -6.525  -4.944  13.671  1.00 93.69 ? 78  LEU A CG  1 A8JAP8 UNP 78  L 
+ATOM 637  C CD1 . LEU A 1 78  ? -6.051  -4.576  15.074  1.00 93.69 ? 78  LEU A CD1 1 A8JAP8 UNP 78  L 
+ATOM 638  C CD2 . LEU A 1 78  ? -7.751  -5.851  13.790  1.00 93.69 ? 78  LEU A CD2 1 A8JAP8 UNP 78  L 
+ATOM 639  N N   . SER A 1 79  ? -6.704  -1.789  10.309  1.00 95.06 ? 79  SER A N   1 A8JAP8 UNP 79  S 
+ATOM 640  C CA  . SER A 1 79  ? -6.928  -0.489  9.679   1.00 95.06 ? 79  SER A CA  1 A8JAP8 UNP 79  S 
+ATOM 641  C C   . SER A 1 79  ? -5.825  -0.121  8.693   1.00 95.06 ? 79  SER A C   1 A8JAP8 UNP 79  S 
+ATOM 642  C CB  . SER A 1 79  ? -7.087  0.609   10.741  1.00 95.06 ? 79  SER A CB  1 A8JAP8 UNP 79  S 
+ATOM 643  O O   . SER A 1 79  ? -4.710  -0.649  8.739   1.00 95.06 ? 79  SER A O   1 A8JAP8 UNP 79  S 
+ATOM 644  O OG  . SER A 1 79  ? -5.914  0.770   11.511  1.00 95.06 ? 79  SER A OG  1 A8JAP8 UNP 79  S 
+ATOM 645  N N   . ILE A 1 80  ? -6.160  0.813   7.805   1.00 97.88 ? 80  ILE A N   1 A8JAP8 UNP 80  I 
+ATOM 646  C CA  . ILE A 1 80  ? -5.226  1.507   6.926   1.00 97.88 ? 80  ILE A CA  1 A8JAP8 UNP 80  I 
+ATOM 647  C C   . ILE A 1 80  ? -5.596  2.991   6.880   1.00 97.88 ? 80  ILE A C   1 A8JAP8 UNP 80  I 
+ATOM 648  C CB  . ILE A 1 80  ? -5.175  0.848   5.535   1.00 97.88 ? 80  ILE A CB  1 A8JAP8 UNP 80  I 
+ATOM 649  O O   . ILE A 1 80  ? -6.776  3.324   6.767   1.00 97.88 ? 80  ILE A O   1 A8JAP8 UNP 80  I 
+ATOM 650  C CG1 . ILE A 1 80  ? -4.088  1.548   4.696   1.00 97.88 ? 80  ILE A CG1 1 A8JAP8 UNP 80  I 
+ATOM 651  C CG2 . ILE A 1 80  ? -6.544  0.836   4.821   1.00 97.88 ? 80  ILE A CG2 1 A8JAP8 UNP 80  I 
+ATOM 652  C CD1 . ILE A 1 80  ? -3.726  0.782   3.431   1.00 97.88 ? 80  ILE A CD1 1 A8JAP8 UNP 80  I 
+ATOM 653  N N   . LYS A 1 81  ? -4.609  3.880   7.017   1.00 97.88 ? 81  LYS A N   1 A8JAP8 UNP 81  K 
+ATOM 654  C CA  . LYS A 1 81  ? -4.826  5.336   7.095   1.00 97.88 ? 81  LYS A CA  1 A8JAP8 UNP 81  K 
+ATOM 655  C C   . LYS A 1 81  ? -3.580  6.122   6.687   1.00 97.88 ? 81  LYS A C   1 A8JAP8 UNP 81  K 
+ATOM 656  C CB  . LYS A 1 81  ? -5.274  5.721   8.521   1.00 97.88 ? 81  LYS A CB  1 A8JAP8 UNP 81  K 
+ATOM 657  O O   . LYS A 1 81  ? -2.480  5.572   6.701   1.00 97.88 ? 81  LYS A O   1 A8JAP8 UNP 81  K 
+ATOM 658  C CG  . LYS A 1 81  ? -4.260  5.307   9.598   1.00 97.88 ? 81  LYS A CG  1 A8JAP8 UNP 81  K 
+ATOM 659  C CD  . LYS A 1 81  ? -4.684  5.738   11.006  1.00 97.88 ? 81  LYS A CD  1 A8JAP8 UNP 81  K 
+ATOM 660  C CE  . LYS A 1 81  ? -3.562  5.262   11.929  1.00 97.88 ? 81  LYS A CE  1 A8JAP8 UNP 81  K 
+ATOM 661  N NZ  . LYS A 1 81  ? -3.743  5.635   13.346  1.00 97.88 ? 81  LYS A NZ  1 A8JAP8 UNP 81  K 
+ATOM 662  N N   . GLY A 1 82  ? -3.755  7.406   6.373   1.00 98.38 ? 82  GLY A N   1 A8JAP8 UNP 82  G 
+ATOM 663  C CA  . GLY A 1 82  ? -2.643  8.355   6.254   1.00 98.38 ? 82  GLY A CA  1 A8JAP8 UNP 82  G 
+ATOM 664  C C   . GLY A 1 82  ? -1.841  8.443   7.557   1.00 98.38 ? 82  GLY A C   1 A8JAP8 UNP 82  G 
+ATOM 665  O O   . GLY A 1 82  ? -2.379  8.239   8.648   1.00 98.38 ? 82  GLY A O   1 A8JAP8 UNP 82  G 
+ATOM 666  N N   . ALA A 1 83  ? -0.540  8.686   7.431   1.00 98.31 ? 83  ALA A N   1 A8JAP8 UNP 83  A 
+ATOM 667  C CA  . ALA A 1 83  ? 0.406   8.730   8.545   1.00 98.31 ? 83  ALA A CA  1 A8JAP8 UNP 83  A 
+ATOM 668  C C   . ALA A 1 83  ? 1.358   9.932   8.463   1.00 98.31 ? 83  ALA A C   1 A8JAP8 UNP 83  A 
+ATOM 669  C CB  . ALA A 1 83  ? 1.151   7.392   8.617   1.00 98.31 ? 83  ALA A CB  1 A8JAP8 UNP 83  A 
+ATOM 670  O O   . ALA A 1 83  ? 2.362   9.970   9.176   1.00 98.31 ? 83  ALA A O   1 A8JAP8 UNP 83  A 
+ATOM 671  N N   . GLU A 1 84  ? 1.058   10.910  7.610   1.00 98.38 ? 84  GLU A N   1 A8JAP8 UNP 84  E 
+ATOM 672  C CA  . GLU A 1 84  ? 1.913   12.060  7.329   1.00 98.38 ? 84  GLU A CA  1 A8JAP8 UNP 84  E 
+ATOM 673  C C   . GLU A 1 84  ? 2.278   12.819  8.603   1.00 98.38 ? 84  GLU A C   1 A8JAP8 UNP 84  E 
+ATOM 674  C CB  . GLU A 1 84  ? 1.252   12.996  6.301   1.00 98.38 ? 84  GLU A CB  1 A8JAP8 UNP 84  E 
+ATOM 675  O O   . GLU A 1 84  ? 3.463   13.011  8.878   1.00 98.38 ? 84  GLU A O   1 A8JAP8 UNP 84  E 
+ATOM 676  C CG  . GLU A 1 84  ? 1.052   12.365  4.910   1.00 98.38 ? 84  GLU A CG  1 A8JAP8 UNP 84  E 
+ATOM 677  C CD  . GLU A 1 84  ? -0.289  11.637  4.704   1.00 98.38 ? 84  GLU A CD  1 A8JAP8 UNP 84  E 
+ATOM 678  O OE1 . GLU A 1 84  ? -0.713  11.565  3.529   1.00 98.38 ? 84  GLU A OE1 1 A8JAP8 UNP 84  E 
+ATOM 679  O OE2 . GLU A 1 84  ? -0.864  11.099  5.678   1.00 98.38 ? 84  GLU A OE2 1 A8JAP8 UNP 84  E 
+ATOM 680  N N   . ASP A 1 85  ? 1.280   13.131  9.431   1.00 97.12 ? 85  ASP A N   1 A8JAP8 UNP 85  D 
+ATOM 681  C CA  . ASP A 1 85  ? 1.470   13.815  10.714  1.00 97.12 ? 85  ASP A CA  1 A8JAP8 UNP 85  D 
+ATOM 682  C C   . ASP A 1 85  ? 2.089   12.902  11.782  1.00 97.12 ? 85  ASP A C   1 A8JAP8 UNP 85  D 
+ATOM 683  C CB  . ASP A 1 85  ? 0.113   14.328  11.213  1.00 97.12 ? 85  ASP A CB  1 A8JAP8 UNP 85  D 
+ATOM 684  O O   . ASP A 1 85  ? 2.794   13.360  12.678  1.00 97.12 ? 85  ASP A O   1 A8JAP8 UNP 85  D 
+ATOM 685  C CG  . ASP A 1 85  ? -0.546  15.307  10.240  1.00 97.12 ? 85  ASP A CG  1 A8JAP8 UNP 85  D 
+ATOM 686  O OD1 . ASP A 1 85  ? 0.187   16.150  9.678   1.00 97.12 ? 85  ASP A OD1 1 A8JAP8 UNP 85  D 
+ATOM 687  O OD2 . ASP A 1 85  ? -1.776  15.178  10.065  1.00 97.12 ? 85  ASP A OD2 1 A8JAP8 UNP 85  D 
+ATOM 688  N N   . THR A 1 86  ? 1.855   11.589  11.685  1.00 96.69 ? 86  THR A N   1 A8JAP8 UNP 86  T 
+ATOM 689  C CA  . THR A 1 86  ? 2.322   10.610  12.681  1.00 96.69 ? 86  THR A CA  1 A8JAP8 UNP 86  T 
+ATOM 690  C C   . THR A 1 86  ? 3.830   10.402  12.602  1.00 96.69 ? 86  THR A C   1 A8JAP8 UNP 86  T 
+ATOM 691  C CB  . THR A 1 86  ? 1.603   9.266   12.495  1.00 96.69 ? 86  THR A CB  1 A8JAP8 UNP 86  T 
+ATOM 692  O O   . THR A 1 86  ? 4.494   10.262  13.628  1.00 96.69 ? 86  THR A O   1 A8JAP8 UNP 86  T 
+ATOM 693  C CG2 . THR A 1 86  ? 1.994   8.210   13.530  1.00 96.69 ? 86  THR A CG2 1 A8JAP8 UNP 86  T 
+ATOM 694  O OG1 . THR A 1 86  ? 0.214   9.456   12.622  1.00 96.69 ? 86  THR A OG1 1 A8JAP8 UNP 86  T 
+ATOM 695  N N   . ILE A 1 87  ? 4.383   10.368  11.386  1.00 96.62 ? 87  ILE A N   1 A8JAP8 UNP 87  I 
+ATOM 696  C CA  . ILE A 1 87  ? 5.812   10.100  11.166  1.00 96.62 ? 87  ILE A CA  1 A8JAP8 UNP 87  I 
+ATOM 697  C C   . ILE A 1 87  ? 6.567   11.270  10.522  1.00 96.62 ? 87  ILE A C   1 A8JAP8 UNP 87  I 
+ATOM 698  C CB  . ILE A 1 87  ? 6.020   8.769   10.417  1.00 96.62 ? 87  ILE A CB  1 A8JAP8 UNP 87  I 
+ATOM 699  O O   . ILE A 1 87  ? 7.757   11.131  10.231  1.00 96.62 ? 87  ILE A O   1 A8JAP8 UNP 87  I 
+ATOM 700  C CG1 . ILE A 1 87  ? 5.500   8.826   8.967   1.00 96.62 ? 87  ILE A CG1 1 A8JAP8 UNP 87  I 
+ATOM 701  C CG2 . ILE A 1 87  ? 5.387   7.596   11.189  1.00 96.62 ? 87  ILE A CG2 1 A8JAP8 UNP 87  I 
+ATOM 702  C CD1 . ILE A 1 87  ? 6.092   7.711   8.111   1.00 96.62 ? 87  ILE A CD1 1 A8JAP8 UNP 87  I 
+ATOM 703  N N   . ASN A 1 88  ? 5.894   12.404  10.300  1.00 97.31 ? 88  ASN A N   1 A8JAP8 UNP 88  N 
+ATOM 704  C CA  . ASN A 1 88  ? 6.428   13.605  9.658   1.00 97.31 ? 88  ASN A CA  1 A8JAP8 UNP 88  N 
+ATOM 705  C C   . ASN A 1 88  ? 7.086   13.308  8.294   1.00 97.31 ? 88  ASN A C   1 A8JAP8 UNP 88  N 
+ATOM 706  C CB  . ASN A 1 88  ? 7.312   14.357  10.663  1.00 97.31 ? 88  ASN A CB  1 A8JAP8 UNP 88  N 
+ATOM 707  O O   . ASN A 1 88  ? 8.250   13.635  8.035   1.00 97.31 ? 88  ASN A O   1 A8JAP8 UNP 88  N 
+ATOM 708  C CG  . ASN A 1 88  ? 7.645   15.761  10.199  1.00 97.31 ? 88  ASN A CG  1 A8JAP8 UNP 88  N 
+ATOM 709  N ND2 . ASN A 1 88  ? 8.729   16.324  10.676  1.00 97.31 ? 88  ASN A ND2 1 A8JAP8 UNP 88  N 
+ATOM 710  O OD1 . ASN A 1 88  ? 6.942   16.389  9.431   1.00 97.31 ? 88  ASN A OD1 1 A8JAP8 UNP 88  N 
+ATOM 711  N N   . LYS A 1 89  ? 6.352   12.599  7.429   1.00 97.62 ? 89  LYS A N   1 A8JAP8 UNP 89  K 
+ATOM 712  C CA  . LYS A 1 89  ? 6.773   12.225  6.068   1.00 97.62 ? 89  LYS A CA  1 A8JAP8 UNP 89  K 
+ATOM 713  C C   . LYS A 1 89  ? 5.606   12.429  5.108   1.00 97.62 ? 89  LYS A C   1 A8JAP8 UNP 89  K 
+ATOM 714  C CB  . LYS A 1 89  ? 7.212   10.748  6.012   1.00 97.62 ? 89  LYS A CB  1 A8JAP8 UNP 89  K 
+ATOM 715  O O   . LYS A 1 89  ? 4.541   11.867  5.324   1.00 97.62 ? 89  LYS A O   1 A8JAP8 UNP 89  K 
+ATOM 716  C CG  . LYS A 1 89  ? 8.485   10.379  6.787   1.00 97.62 ? 89  LYS A CG  1 A8JAP8 UNP 89  K 
+ATOM 717  C CD  . LYS A 1 89  ? 9.754   10.815  6.057   1.00 97.62 ? 89  LYS A CD  1 A8JAP8 UNP 89  K 
+ATOM 718  C CE  . LYS A 1 89  ? 10.978  10.307  6.818   1.00 97.62 ? 89  LYS A CE  1 A8JAP8 UNP 89  K 
+ATOM 719  N NZ  . LYS A 1 89  ? 12.201  10.989  6.335   1.00 97.62 ? 89  LYS A NZ  1 A8JAP8 UNP 89  K 
+ATOM 720  N N   . ALA A 1 90  ? 5.818   13.173  4.025   1.00 98.25 ? 90  ALA A N   1 A8JAP8 UNP 90  A 
+ATOM 721  C CA  . ALA A 1 90  ? 4.820   13.295  2.965   1.00 98.25 ? 90  ALA A CA  1 A8JAP8 UNP 90  A 
+ATOM 722  C C   . ALA A 1 90  ? 4.508   11.927  2.336   1.00 98.25 ? 90  ALA A C   1 A8JAP8 UNP 90  A 
+ATOM 723  C CB  . ALA A 1 90  ? 5.316   14.294  1.915   1.00 98.25 ? 90  ALA A CB  1 A8JAP8 UNP 90  A 
+ATOM 724  O O   . ALA A 1 90  ? 5.376   11.051  2.286   1.00 98.25 ? 90  ALA A O   1 A8JAP8 UNP 90  A 
+ATOM 725  N N   . ASN A 1 91  ? 3.284   11.772  1.831   1.00 98.44 ? 91  ASN A N   1 A8JAP8 UNP 91  N 
+ATOM 726  C CA  . ASN A 1 91  ? 2.796   10.568  1.149   1.00 98.44 ? 91  ASN A CA  1 A8JAP8 UNP 91  N 
+ATOM 727  C C   . ASN A 1 91  ? 2.887   9.287   2.003   1.00 98.44 ? 91  ASN A C   1 A8JAP8 UNP 91  N 
+ATOM 728  C CB  . ASN A 1 91  ? 3.472   10.417  -0.223  1.00 98.44 ? 91  ASN A CB  1 A8JAP8 UNP 91  N 
+ATOM 729  O O   . ASN A 1 91  ? 3.039   8.181   1.469   1.00 98.44 ? 91  ASN A O   1 A8JAP8 UNP 91  N 
+ATOM 730  C CG  . ASN A 1 91  ? 3.474   11.683  -1.053  1.00 98.44 ? 91  ASN A CG  1 A8JAP8 UNP 91  N 
+ATOM 731  N ND2 . ASN A 1 91  ? 4.459   11.839  -1.904  1.00 98.44 ? 91  ASN A ND2 1 A8JAP8 UNP 91  N 
+ATOM 732  O OD1 . ASN A 1 91  ? 2.622   12.547  -0.954  1.00 98.44 ? 91  ASN A OD1 1 A8JAP8 UNP 91  N 
+ATOM 733  N N   . ALA A 1 92  ? 2.858   9.437   3.329   1.00 98.69 ? 92  ALA A N   1 A8JAP8 UNP 92  A 
+ATOM 734  C CA  . ALA A 1 92  ? 2.992   8.336   4.264   1.00 98.69 ? 92  ALA A CA  1 A8JAP8 UNP 92  A 
+ATOM 735  C C   . ALA A 1 92  ? 1.642   7.725   4.626   1.00 98.69 ? 92  ALA A C   1 A8JAP8 UNP 92  A 
+ATOM 736  C CB  . ALA A 1 92  ? 3.736   8.794   5.512   1.00 98.69 ? 92  ALA A CB  1 A8JAP8 UNP 92  A 
+ATOM 737  O O   . ALA A 1 92  ? 0.650   8.426   4.797   1.00 98.69 ? 92  ALA A O   1 A8JAP8 UNP 92  A 
+ATOM 738  N N   . PHE A 1 93  ? 1.626   6.412   4.817   1.00 98.75 ? 93  PHE A N   1 A8JAP8 UNP 93  F 
+ATOM 739  C CA  . PHE A 1 93  ? 0.462   5.696   5.318   1.00 98.75 ? 93  PHE A CA  1 A8JAP8 UNP 93  F 
+ATOM 740  C C   . PHE A 1 93  ? 0.870   4.551   6.245   1.00 98.75 ? 93  PHE A C   1 A8JAP8 UNP 93  F 
+ATOM 741  C CB  . PHE A 1 93  ? -0.410  5.238   4.144   1.00 98.75 ? 93  PHE A CB  1 A8JAP8 UNP 93  F 
+ATOM 742  O O   . PHE A 1 93  ? 2.006   4.067   6.221   1.00 98.75 ? 93  PHE A O   1 A8JAP8 UNP 93  F 
+ATOM 743  C CG  . PHE A 1 93  ? 0.187   4.157   3.271   1.00 98.75 ? 93  PHE A CG  1 A8JAP8 UNP 93  F 
+ATOM 744  C CD1 . PHE A 1 93  ? 1.024   4.498   2.193   1.00 98.75 ? 93  PHE A CD1 1 A8JAP8 UNP 93  F 
+ATOM 745  C CD2 . PHE A 1 93  ? -0.136  2.809   3.511   1.00 98.75 ? 93  PHE A CD2 1 A8JAP8 UNP 93  F 
+ATOM 746  C CE1 . PHE A 1 93  ? 1.492   3.501   1.322   1.00 98.75 ? 93  PHE A CE1 1 A8JAP8 UNP 93  F 
+ATOM 747  C CE2 . PHE A 1 93  ? 0.348   1.809   2.652   1.00 98.75 ? 93  PHE A CE2 1 A8JAP8 UNP 93  F 
+ATOM 748  C CZ  . PHE A 1 93  ? 1.143   2.158   1.548   1.00 98.75 ? 93  PHE A CZ  1 A8JAP8 UNP 93  F 
+ATOM 749  N N   . GLU A 1 94  ? -0.071  4.130   7.078   1.00 98.38 ? 94  GLU A N   1 A8JAP8 UNP 94  E 
+ATOM 750  C CA  . GLU A 1 94  ? 0.082   3.073   8.070   1.00 98.38 ? 94  GLU A CA  1 A8JAP8 UNP 94  E 
+ATOM 751  C C   . GLU A 1 94  ? -0.862  1.915   7.746   1.00 98.38 ? 94  GLU A C   1 A8JAP8 UNP 94  E 
+ATOM 752  C CB  . GLU A 1 94  ? -0.201  3.641   9.469   1.00 98.38 ? 94  GLU A CB  1 A8JAP8 UNP 94  E 
+ATOM 753  O O   . GLU A 1 94  ? -2.041  2.133   7.472   1.00 98.38 ? 94  GLU A O   1 A8JAP8 UNP 94  E 
+ATOM 754  C CG  . GLU A 1 94  ? 0.034   2.626   10.601  1.00 98.38 ? 94  GLU A CG  1 A8JAP8 UNP 94  E 
+ATOM 755  C CD  . GLU A 1 94  ? -0.482  3.112   11.966  1.00 98.38 ? 94  GLU A CD  1 A8JAP8 UNP 94  E 
+ATOM 756  O OE1 . GLU A 1 94  ? -0.588  2.255   12.872  1.00 98.38 ? 94  GLU A OE1 1 A8JAP8 UNP 94  E 
+ATOM 757  O OE2 . GLU A 1 94  ? -0.830  4.304   12.120  1.00 98.38 ? 94  GLU A OE2 1 A8JAP8 UNP 94  E 
+ATOM 758  N N   . ILE A 1 95  ? -0.353  0.685   7.830   1.00 98.19 ? 95  ILE A N   1 A8JAP8 UNP 95  I 
+ATOM 759  C CA  . ILE A 1 95  ? -1.166  -0.529  7.933   1.00 98.19 ? 95  ILE A CA  1 A8JAP8 UNP 95  I 
+ATOM 760  C C   . ILE A 1 95  ? -1.018  -1.052  9.356   1.00 98.19 ? 95  ILE A C   1 A8JAP8 UNP 95  I 
+ATOM 761  C CB  . ILE A 1 95  ? -0.752  -1.601  6.903   1.00 98.19 ? 95  ILE A CB  1 A8JAP8 UNP 95  I 
+ATOM 762  O O   . ILE A 1 95  ? 0.084   -1.422  9.769   1.00 98.19 ? 95  ILE A O   1 A8JAP8 UNP 95  I 
+ATOM 763  C CG1 . ILE A 1 95  ? -0.814  -1.041  5.466   1.00 98.19 ? 95  ILE A CG1 1 A8JAP8 UNP 95  I 
+ATOM 764  C CG2 . ILE A 1 95  ? -1.656  -2.841  7.049   1.00 98.19 ? 95  ILE A CG2 1 A8JAP8 UNP 95  I 
+ATOM 765  C CD1 . ILE A 1 95  ? -0.318  -2.031  4.405   1.00 98.19 ? 95  ILE A CD1 1 A8JAP8 UNP 95  I 
+ATOM 766  N N   . SER A 1 96  ? -2.126  -1.112  10.086  1.00 96.94 ? 96  SER A N   1 A8JAP8 UNP 96  S 
+ATOM 767  C CA  . SER A 1 96  ? -2.166  -1.701  11.420  1.00 96.94 ? 96  SER A CA  1 A8JAP8 UNP 96  S 
+ATOM 768  C C   . SER A 1 96  ? -2.726  -3.116  11.347  1.00 96.94 ? 96  SER A C   1 A8JAP8 UNP 96  S 
+ATOM 769  C CB  . SER A 1 96  ? -2.971  -0.817  12.366  1.00 96.94 ? 96  SER A CB  1 A8JAP8 UNP 96  S 
+ATOM 770  O O   . SER A 1 96  ? -3.758  -3.364  10.719  1.00 96.94 ? 96  SER A O   1 A8JAP8 UNP 96  S 
+ATOM 771  O OG  . SER A 1 96  ? -2.887  -1.317  13.682  1.00 96.94 ? 96  SER A OG  1 A8JAP8 UNP 96  S 
+ATOM 772  N N   . THR A 1 97  ? -2.039  -4.050  11.991  1.00 94.12 ? 97  THR A N   1 A8JAP8 UNP 97  T 
+ATOM 773  C CA  . THR A 1 97  ? -2.457  -5.443  12.178  1.00 94.12 ? 97  THR A CA  1 A8JAP8 UNP 97  T 
+ATOM 774  C C   . THR A 1 97  ? -2.695  -5.712  13.661  1.00 94.12 ? 97  THR A C   1 A8JAP8 UNP 97  T 
+ATOM 775  C CB  . THR A 1 97  ? -1.414  -6.425  11.623  1.00 94.12 ? 97  THR A CB  1 A8JAP8 UNP 97  T 
+ATOM 776  O O   . THR A 1 97  ? -2.401  -4.871  14.506  1.00 94.12 ? 97  THR A O   1 A8JAP8 UNP 97  T 
+ATOM 777  C CG2 . THR A 1 97  ? -1.087  -6.195  10.149  1.00 94.12 ? 97  THR A CG2 1 A8JAP8 UNP 97  T 
+ATOM 778  O OG1 . THR A 1 97  ? -0.221  -6.334  12.366  1.00 94.12 ? 97  THR A OG1 1 A8JAP8 UNP 97  T 
+ATOM 779  N N   . GLN A 1 98  ? -3.181  -6.906  14.005  1.00 89.31 ? 98  GLN A N   1 A8JAP8 UNP 98  Q 
+ATOM 780  C CA  . GLN A 1 98  ? -3.330  -7.314  15.410  1.00 89.31 ? 98  GLN A CA  1 A8JAP8 UNP 98  Q 
+ATOM 781  C C   . GLN A 1 98  ? -2.013  -7.299  16.205  1.00 89.31 ? 98  GLN A C   1 A8JAP8 UNP 98  Q 
+ATOM 782  C CB  . GLN A 1 98  ? -3.931  -8.723  15.470  1.00 89.31 ? 98  GLN A CB  1 A8JAP8 UNP 98  Q 
+ATOM 783  O O   . GLN A 1 98  ? -2.045  -7.203  17.428  1.00 89.31 ? 98  GLN A O   1 A8JAP8 UNP 98  Q 
+ATOM 784  C CG  . GLN A 1 98  ? -5.369  -8.779  14.934  1.00 89.31 ? 98  GLN A CG  1 A8JAP8 UNP 98  Q 
+ATOM 785  C CD  . GLN A 1 98  ? -5.945  -10.191 14.961  1.00 89.31 ? 98  GLN A CD  1 A8JAP8 UNP 98  Q 
+ATOM 786  N NE2 . GLN A 1 98  ? -7.053  -10.424 14.295  1.00 89.31 ? 98  GLN A NE2 1 A8JAP8 UNP 98  Q 
+ATOM 787  O OE1 . GLN A 1 98  ? -5.409  -11.113 15.552  1.00 89.31 ? 98  GLN A OE1 1 A8JAP8 UNP 98  Q 
+ATOM 788  N N   . THR A 1 99  ? -0.867  -7.421  15.531  1.00 90.06 ? 99  THR A N   1 A8JAP8 UNP 99  T 
+ATOM 789  C CA  . THR A 1 99  ? 0.443   -7.582  16.181  1.00 90.06 ? 99  THR A CA  1 A8JAP8 UNP 99  T 
+ATOM 790  C C   . THR A 1 99  ? 1.355   -6.373  16.033  1.00 90.06 ? 99  THR A C   1 A8JAP8 UNP 99  T 
+ATOM 791  C CB  . THR A 1 99  ? 1.159   -8.825  15.634  1.00 90.06 ? 99  THR A CB  1 A8JAP8 UNP 99  T 
+ATOM 792  O O   . THR A 1 99  ? 2.212   -6.155  16.884  1.00 90.06 ? 99  THR A O   1 A8JAP8 UNP 99  T 
+ATOM 793  C CG2 . THR A 1 99  ? 0.430   -10.105 16.046  1.00 90.06 ? 99  THR A CG2 1 A8JAP8 UNP 99  T 
+ATOM 794  O OG1 . THR A 1 99  ? 1.197   -8.824  14.220  1.00 90.06 ? 99  THR A OG1 1 A8JAP8 UNP 99  T 
+ATOM 795  N N   . GLU A 1 100 ? 1.217   -5.603  14.956  1.00 92.75 ? 100 GLU A N   1 A8JAP8 UNP 100 E 
+ATOM 796  C CA  . GLU A 1 100 ? 2.116   -4.486  14.666  1.00 92.75 ? 100 GLU A CA  1 A8JAP8 UNP 100 E 
+ATOM 797  C C   . GLU A 1 100 ? 1.496   -3.422  13.754  1.00 92.75 ? 100 GLU A C   1 A8JAP8 UNP 100 E 
+ATOM 798  C CB  . GLU A 1 100 ? 3.432   -5.003  14.054  1.00 92.75 ? 100 GLU A CB  1 A8JAP8 UNP 100 E 
+ATOM 799  O O   . GLU A 1 100 ? 0.592   -3.702  12.960  1.00 92.75 ? 100 GLU A O   1 A8JAP8 UNP 100 E 
+ATOM 800  C CG  . GLU A 1 100 ? 3.259   -5.695  12.691  1.00 92.75 ? 100 GLU A CG  1 A8JAP8 UNP 100 E 
+ATOM 801  C CD  . GLU A 1 100 ? 4.589   -6.129  12.059  1.00 92.75 ? 100 GLU A CD  1 A8JAP8 UNP 100 E 
+ATOM 802  O OE1 . GLU A 1 100 ? 4.539   -7.040  11.204  1.00 92.75 ? 100 GLU A OE1 1 A8JAP8 UNP 100 E 
+ATOM 803  O OE2 . GLU A 1 100 ? 5.634   -5.521  12.389  1.00 92.75 ? 100 GLU A OE2 1 A8JAP8 UNP 100 E 
+ATOM 804  N N   . SER A 1 101 ? 2.063   -2.216  13.828  1.00 95.38 ? 101 SER A N   1 A8JAP8 UNP 101 S 
+ATOM 805  C CA  . SER A 1 101 ? 1.822   -1.110  12.902  1.00 95.38 ? 101 SER A CA  1 A8JAP8 UNP 101 S 
+ATOM 806  C C   . SER A 1 101 ? 3.021   -0.922  11.976  1.00 95.38 ? 101 SER A C   1 A8JAP8 UNP 101 S 
+ATOM 807  C CB  . SER A 1 101 ? 1.542   0.185   13.662  1.00 95.38 ? 101 SER A CB  1 A8JAP8 UNP 101 S 
+ATOM 808  O O   . SER A 1 101 ? 4.155   -0.737  12.426  1.00 95.38 ? 101 SER A O   1 A8JAP8 UNP 101 S 
+ATOM 809  O OG  . SER A 1 101 ? 0.228   0.174   14.174  1.00 95.38 ? 101 SER A OG  1 A8JAP8 UNP 101 S 
+ATOM 810  N N   . MET A 1 102 ? 2.766   -0.954  10.671  1.00 97.69 ? 102 MET A N   1 A8JAP8 UNP 102 M 
+ATOM 811  C CA  . MET A 1 102 ? 3.772   -0.818  9.622   1.00 97.69 ? 102 MET A CA  1 A8JAP8 UNP 102 M 
+ATOM 812  C C   . MET A 1 102 ? 3.570   0.482   8.852   1.00 97.69 ? 102 MET A C   1 A8JAP8 UNP 102 M 
+ATOM 813  C CB  . MET A 1 102 ? 3.682   -2.007  8.664   1.00 97.69 ? 102 MET A CB  1 A8JAP8 UNP 102 M 
+ATOM 814  O O   . MET A 1 102 ? 2.457   0.785   8.431   1.00 97.69 ? 102 MET A O   1 A8JAP8 UNP 102 M 
+ATOM 815  C CG  . MET A 1 102 ? 4.131   -3.319  9.307   1.00 97.69 ? 102 MET A CG  1 A8JAP8 UNP 102 M 
+ATOM 816  S SD  . MET A 1 102 ? 3.731   -4.755  8.284   1.00 97.69 ? 102 MET A SD  1 A8JAP8 UNP 102 M 
+ATOM 817  C CE  . MET A 1 102 ? 2.004   -4.969  8.813   1.00 97.69 ? 102 MET A CE  1 A8JAP8 UNP 102 M 
+ATOM 818  N N   . PHE A 1 103 ? 4.663   1.204   8.605   1.00 98.31 ? 103 PHE A N   1 A8JAP8 UNP 103 F 
+ATOM 819  C CA  . PHE A 1 103 ? 4.643   2.482   7.897   1.00 98.31 ? 103 PHE A CA  1 A8JAP8 UNP 103 F 
+ATOM 820  C C   . PHE A 1 103 ? 5.272   2.385   6.510   1.00 98.31 ? 103 PHE A C   1 A8JAP8 UNP 103 F 
+ATOM 821  C CB  . PHE A 1 103 ? 5.323   3.564   8.736   1.00 98.31 ? 103 PHE A CB  1 A8JAP8 UNP 103 F 
+ATOM 822  O O   . PHE A 1 103 ? 6.316   1.743   6.311   1.00 98.31 ? 103 PHE A O   1 A8JAP8 UNP 103 F 
+ATOM 823  C CG  . PHE A 1 103 ? 4.640   3.806   10.064  1.00 98.31 ? 103 PHE A CG  1 A8JAP8 UNP 103 F 
+ATOM 824  C CD1 . PHE A 1 103 ? 3.517   4.653   10.133  1.00 98.31 ? 103 PHE A CD1 1 A8JAP8 UNP 103 F 
+ATOM 825  C CD2 . PHE A 1 103 ? 5.097   3.152   11.223  1.00 98.31 ? 103 PHE A CD2 1 A8JAP8 UNP 103 F 
+ATOM 826  C CE1 . PHE A 1 103 ? 2.864   4.852   11.361  1.00 98.31 ? 103 PHE A CE1 1 A8JAP8 UNP 103 F 
+ATOM 827  C CE2 . PHE A 1 103 ? 4.442   3.351   12.450  1.00 98.31 ? 103 PHE A CE2 1 A8JAP8 UNP 103 F 
+ATOM 828  C CZ  . PHE A 1 103 ? 3.326   4.203   12.518  1.00 98.31 ? 103 PHE A CZ  1 A8JAP8 UNP 103 F 
+ATOM 829  N N   . PHE A 1 104 ? 4.645   3.081   5.570   1.00 98.69 ? 104 PHE A N   1 A8JAP8 UNP 104 F 
+ATOM 830  C CA  . PHE A 1 104 ? 5.008   3.111   4.163   1.00 98.69 ? 104 PHE A CA  1 A8JAP8 UNP 104 F 
+ATOM 831  C C   . PHE A 1 104 ? 5.006   4.546   3.647   1.00 98.69 ? 104 PHE A C   1 A8JAP8 UNP 104 F 
+ATOM 832  C CB  . PHE A 1 104 ? 4.027   2.255   3.359   1.00 98.69 ? 104 PHE A CB  1 A8JAP8 UNP 104 F 
+ATOM 833  O O   . PHE A 1 104 ? 4.267   5.384   4.152   1.00 98.69 ? 104 PHE A O   1 A8JAP8 UNP 104 F 
+ATOM 834  C CG  . PHE A 1 104 ? 3.889   0.837   3.868   1.00 98.69 ? 104 PHE A CG  1 A8JAP8 UNP 104 F 
+ATOM 835  C CD1 . PHE A 1 104 ? 4.743   -0.180  3.403   1.00 98.69 ? 104 PHE A CD1 1 A8JAP8 UNP 104 F 
+ATOM 836  C CD2 . PHE A 1 104 ? 2.924   0.550   4.851   1.00 98.69 ? 104 PHE A CD2 1 A8JAP8 UNP 104 F 
+ATOM 837  C CE1 . PHE A 1 104 ? 4.623   -1.483  3.923   1.00 98.69 ? 104 PHE A CE1 1 A8JAP8 UNP 104 F 
+ATOM 838  C CE2 . PHE A 1 104 ? 2.826   -0.744  5.382   1.00 98.69 ? 104 PHE A CE2 1 A8JAP8 UNP 104 F 
+ATOM 839  C CZ  . PHE A 1 104 ? 3.668   -1.764  4.915   1.00 98.69 ? 104 PHE A CZ  1 A8JAP8 UNP 104 F 
+ATOM 840  N N   . ILE A 1 105 ? 5.824   4.816   2.633   1.00 98.75 ? 105 ILE A N   1 A8JAP8 UNP 105 I 
+ATOM 841  C CA  . ILE A 1 105 ? 5.835   6.083   1.895   1.00 98.75 ? 105 ILE A CA  1 A8JAP8 UNP 105 I 
+ATOM 842  C C   . ILE A 1 105 ? 5.722   5.760   0.406   1.00 98.75 ? 105 ILE A C   1 A8JAP8 UNP 105 I 
+ATOM 843  C CB  . ILE A 1 105 ? 7.103   6.909   2.211   1.00 98.75 ? 105 ILE A CB  1 A8JAP8 UNP 105 I 
+ATOM 844  O O   . ILE A 1 105 ? 6.512   4.957   -0.107  1.00 98.75 ? 105 ILE A O   1 A8JAP8 UNP 105 I 
+ATOM 845  C CG1 . ILE A 1 105 ? 7.231   7.250   3.713   1.00 98.75 ? 105 ILE A CG1 1 A8JAP8 UNP 105 I 
+ATOM 846  C CG2 . ILE A 1 105 ? 7.133   8.197   1.373   1.00 98.75 ? 105 ILE A CG2 1 A8JAP8 UNP 105 I 
+ATOM 847  C CD1 . ILE A 1 105 ? 8.645   7.697   4.103   1.00 98.75 ? 105 ILE A CD1 1 A8JAP8 UNP 105 I 
+ATOM 848  N N   . ALA A 1 106 ? 4.748   6.373   -0.265  1.00 98.75 ? 106 ALA A N   1 A8JAP8 UNP 106 A 
+ATOM 849  C CA  . ALA A 1 106 ? 4.611   6.334   -1.719  1.00 98.75 ? 106 ALA A CA  1 A8JAP8 UNP 106 A 
+ATOM 850  C C   . ALA A 1 106 ? 5.380   7.486   -2.384  1.00 98.75 ? 106 ALA A C   1 A8JAP8 UNP 106 A 
+ATOM 851  C CB  . ALA A 1 106 ? 3.124   6.348   -2.078  1.00 98.75 ? 106 ALA A CB  1 A8JAP8 UNP 106 A 
+ATOM 852  O O   . ALA A 1 106 ? 5.711   8.478   -1.731  1.00 98.75 ? 106 ALA A O   1 A8JAP8 UNP 106 A 
+ATOM 853  N N   . ASP A 1 107 ? 5.664   7.378   -3.685  1.00 98.25 ? 107 ASP A N   1 A8JAP8 UNP 107 D 
+ATOM 854  C CA  . ASP A 1 107 ? 6.394   8.442   -4.385  1.00 98.25 ? 107 ASP A CA  1 A8JAP8 UNP 107 D 
+ATOM 855  C C   . ASP A 1 107 ? 5.493   9.661   -4.634  1.00 98.25 ? 107 ASP A C   1 A8JAP8 UNP 107 D 
+ATOM 856  C CB  . ASP A 1 107 ? 7.015   7.915   -5.688  1.00 98.25 ? 107 ASP A CB  1 A8JAP8 UNP 107 D 
+ATOM 857  O O   . ASP A 1 107 ? 5.971   10.795  -4.653  1.00 98.25 ? 107 ASP A O   1 A8JAP8 UNP 107 D 
+ATOM 858  C CG  . ASP A 1 107 ? 8.104   6.851   -5.485  1.00 98.25 ? 107 ASP A CG  1 A8JAP8 UNP 107 D 
+ATOM 859  O OD1 . ASP A 1 107 ? 8.766   6.786   -4.420  1.00 98.25 ? 107 ASP A OD1 1 A8JAP8 UNP 107 D 
+ATOM 860  O OD2 . ASP A 1 107 ? 8.397   6.086   -6.430  1.00 98.25 ? 107 ASP A OD2 1 A8JAP8 UNP 107 D 
+ATOM 861  N N   . THR A 1 108 ? 4.178   9.446   -4.751  1.00 98.56 ? 108 THR A N   1 A8JAP8 UNP 108 T 
+ATOM 862  C CA  . THR A 1 108 ? 3.181   10.511  -4.925  1.00 98.56 ? 108 THR A CA  1 A8JAP8 UNP 108 T 
+ATOM 863  C C   . THR A 1 108 ? 1.975   10.346  -4.001  1.00 98.56 ? 108 THR A C   1 A8JAP8 UNP 108 T 
+ATOM 864  C CB  . THR A 1 108 ? 2.701   10.600  -6.381  1.00 98.56 ? 108 THR A CB  1 A8JAP8 UNP 108 T 
+ATOM 865  O O   . THR A 1 108 ? 1.653   9.240   -3.561  1.00 98.56 ? 108 THR A O   1 A8JAP8 UNP 108 T 
+ATOM 866  C CG2 . THR A 1 108 ? 3.839   10.728  -7.394  1.00 98.56 ? 108 THR A CG2 1 A8JAP8 UNP 108 T 
+ATOM 867  O OG1 . THR A 1 108 ? 1.963   9.456   -6.730  1.00 98.56 ? 108 THR A OG1 1 A8JAP8 UNP 108 T 
+ATOM 868  N N   . ASP A 1 109 ? 1.264   11.447  -3.753  1.00 98.50 ? 109 ASP A N   1 A8JAP8 UNP 109 D 
+ATOM 869  C CA  . ASP A 1 109 ? 0.015   11.442  -2.983  1.00 98.50 ? 109 ASP A CA  1 A8JAP8 UNP 109 D 
+ATOM 870  C C   . ASP A 1 109 ? -1.057  10.562  -3.646  1.00 98.50 ? 109 ASP A C   1 A8JAP8 UNP 109 D 
+ATOM 871  C CB  . ASP A 1 109 ? -0.475  12.885  -2.839  1.00 98.50 ? 109 ASP A CB  1 A8JAP8 UNP 109 D 
+ATOM 872  O O   . ASP A 1 109 ? -1.683  9.729   -2.996  1.00 98.50 ? 109 ASP A O   1 A8JAP8 UNP 109 D 
+ATOM 873  C CG  . ASP A 1 109 ? -1.722  12.936  -1.961  1.00 98.50 ? 109 ASP A CG  1 A8JAP8 UNP 109 D 
+ATOM 874  O OD1 . ASP A 1 109 ? -1.582  12.611  -0.760  1.00 98.50 ? 109 ASP A OD1 1 A8JAP8 UNP 109 D 
+ATOM 875  O OD2 . ASP A 1 109 ? -2.790  13.258  -2.517  1.00 98.50 ? 109 ASP A OD2 1 A8JAP8 UNP 109 D 
+ATOM 876  N N   . LYS A 1 110 ? -1.174  10.635  -4.979  1.00 98.44 ? 110 LYS A N   1 A8JAP8 UNP 110 K 
+ATOM 877  C CA  . LYS A 1 110 ? -2.073  9.766   -5.746  1.00 98.44 ? 110 LYS A CA  1 A8JAP8 UNP 110 K 
+ATOM 878  C C   . LYS A 1 110 ? -1.765  8.284   -5.519  1.00 98.44 ? 110 LYS A C   1 A8JAP8 UNP 110 K 
+ATOM 879  C CB  . LYS A 1 110 ? -2.000  10.133  -7.235  1.00 98.44 ? 110 LYS A CB  1 A8JAP8 UNP 110 K 
+ATOM 880  O O   . LYS A 1 110 ? -2.678  7.490   -5.319  1.00 98.44 ? 110 LYS A O   1 A8JAP8 UNP 110 K 
+ATOM 881  C CG  . LYS A 1 110 ? -3.000  9.290   -8.035  1.00 98.44 ? 110 LYS A CG  1 A8JAP8 UNP 110 K 
+ATOM 882  C CD  . LYS A 1 110 ? -2.932  9.564   -9.539  1.00 98.44 ? 110 LYS A CD  1 A8JAP8 UNP 110 K 
+ATOM 883  C CE  . LYS A 1 110 ? -3.953  8.686   -10.275 1.00 98.44 ? 110 LYS A CE  1 A8JAP8 UNP 110 K 
+ATOM 884  N NZ  . LYS A 1 110 ? -3.686  7.234   -10.094 1.00 98.44 ? 110 LYS A NZ  1 A8JAP8 UNP 110 K 
+ATOM 885  N N   . GLU A 1 111 ? -0.494  7.888   -5.559  1.00 98.56 ? 111 GLU A N   1 A8JAP8 UNP 111 E 
+ATOM 886  C CA  . GLU A 1 111 ? -0.116  6.494   -5.314  1.00 98.56 ? 111 GLU A CA  1 A8JAP8 UNP 111 E 
+ATOM 887  C C   . GLU A 1 111 ? -0.428  6.050   -3.886  1.00 98.56 ? 111 GLU A C   1 A8JAP8 UNP 111 E 
+ATOM 888  C CB  . GLU A 1 111 ? 1.373   6.285   -5.561  1.00 98.56 ? 111 GLU A CB  1 A8JAP8 UNP 111 E 
+ATOM 889  O O   . GLU A 1 111 ? -0.880  4.916   -3.710  1.00 98.56 ? 111 GLU A O   1 A8JAP8 UNP 111 E 
+ATOM 890  C CG  . GLU A 1 111 ? 1.724   6.197   -7.048  1.00 98.56 ? 111 GLU A CG  1 A8JAP8 UNP 111 E 
+ATOM 891  C CD  . GLU A 1 111 ? 3.239   6.065   -7.240  1.00 98.56 ? 111 GLU A CD  1 A8JAP8 UNP 111 E 
+ATOM 892  O OE1 . GLU A 1 111 ? 3.631   5.566   -8.315  1.00 98.56 ? 111 GLU A OE1 1 A8JAP8 UNP 111 E 
+ATOM 893  O OE2 . GLU A 1 111 ? 3.976   6.462   -6.306  1.00 98.56 ? 111 GLU A OE2 1 A8JAP8 UNP 111 E 
+ATOM 894  N N   . LYS A 1 112 ? -0.208  6.926   -2.895  1.00 98.62 ? 112 LYS A N   1 A8JAP8 UNP 112 K 
+ATOM 895  C CA  . LYS A 1 112 ? -0.597  6.699   -1.497  1.00 98.62 ? 112 LYS A CA  1 A8JAP8 UNP 112 K 
+ATOM 896  C C   . LYS A 1 112 ? -2.101  6.439   -1.406  1.00 98.62 ? 112 LYS A C   1 A8JAP8 UNP 112 K 
+ATOM 897  C CB  . LYS A 1 112 ? -0.167  7.906   -0.639  1.00 98.62 ? 112 LYS A CB  1 A8JAP8 UNP 112 K 
+ATOM 898  O O   . LYS A 1 112 ? -2.492  5.379   -0.920  1.00 98.62 ? 112 LYS A O   1 A8JAP8 UNP 112 K 
+ATOM 899  C CG  . LYS A 1 112 ? -0.571  7.803   0.845   1.00 98.62 ? 112 LYS A CG  1 A8JAP8 UNP 112 K 
+ATOM 900  C CD  . LYS A 1 112 ? -0.844  9.169   1.489   1.00 98.62 ? 112 LYS A CD  1 A8JAP8 UNP 112 K 
+ATOM 901  C CE  . LYS A 1 112 ? -2.100  9.810   0.900   1.00 98.62 ? 112 LYS A CE  1 A8JAP8 UNP 112 K 
+ATOM 902  N NZ  . LYS A 1 112 ? -2.359  11.170  1.407   1.00 98.62 ? 112 LYS A NZ  1 A8JAP8 UNP 112 K 
+ATOM 903  N N   . GLU A 1 113 ? -2.928  7.342   -1.928  1.00 98.56 ? 113 GLU A N   1 A8JAP8 UNP 113 E 
+ATOM 904  C CA  . GLU A 1 113 ? -4.391  7.199   -1.925  1.00 98.56 ? 113 GLU A CA  1 A8JAP8 UNP 113 E 
+ATOM 905  C C   . GLU A 1 113 ? -4.840  5.924   -2.640  1.00 98.56 ? 113 GLU A C   1 A8JAP8 UNP 113 E 
+ATOM 906  C CB  . GLU A 1 113 ? -5.039  8.418   -2.606  1.00 98.56 ? 113 GLU A CB  1 A8JAP8 UNP 113 E 
+ATOM 907  O O   . GLU A 1 113 ? -5.667  5.159   -2.144  1.00 98.56 ? 113 GLU A O   1 A8JAP8 UNP 113 E 
+ATOM 908  C CG  . GLU A 1 113 ? -4.937  9.708   -1.776  1.00 98.56 ? 113 GLU A CG  1 A8JAP8 UNP 113 E 
+ATOM 909  C CD  . GLU A 1 113 ? -5.523  9.550   -0.367  1.00 98.56 ? 113 GLU A CD  1 A8JAP8 UNP 113 E 
+ATOM 910  O OE1 . GLU A 1 113 ? -4.937  10.124  0.581   1.00 98.56 ? 113 GLU A OE1 1 A8JAP8 UNP 113 E 
+ATOM 911  O OE2 . GLU A 1 113 ? -6.503  8.781   -0.229  1.00 98.56 ? 113 GLU A OE2 1 A8JAP8 UNP 113 E 
+ATOM 912  N N   . ASP A 1 114 ? -4.254  5.630   -3.795  1.00 98.44 ? 114 ASP A N   1 A8JAP8 UNP 114 D 
+ATOM 913  C CA  . ASP A 1 114 ? -4.571  4.427   -4.545  1.00 98.44 ? 114 ASP A CA  1 A8JAP8 UNP 114 D 
+ATOM 914  C C   . ASP A 1 114 ? -4.189  3.136   -3.770  1.00 98.44 ? 114 ASP A C   1 A8JAP8 UNP 114 D 
+ATOM 915  C CB  . ASP A 1 114 ? -3.832  4.480   -5.879  1.00 98.44 ? 114 ASP A CB  1 A8JAP8 UNP 114 D 
+ATOM 916  O O   . ASP A 1 114 ? -4.900  2.130   -3.864  1.00 98.44 ? 114 ASP A O   1 A8JAP8 UNP 114 D 
+ATOM 917  C CG  . ASP A 1 114 ? -4.315  5.391   -6.999  1.00 98.44 ? 114 ASP A CG  1 A8JAP8 UNP 114 D 
+ATOM 918  O OD1 . ASP A 1 114 ? -5.502  5.761   -7.017  1.00 98.44 ? 114 ASP A OD1 1 A8JAP8 UNP 114 D 
+ATOM 919  O OD2 . ASP A 1 114 ? -3.529  5.549   -7.970  1.00 98.44 ? 114 ASP A OD2 1 A8JAP8 UNP 114 D 
+ATOM 920  N N   . TRP A 1 115 ? -3.092  3.137   -2.994  1.00 98.38 ? 115 TRP A N   1 A8JAP8 UNP 115 W 
+ATOM 921  C CA  . TRP A 1 115 ? -2.716  2.028   -2.100  1.00 98.38 ? 115 TRP A CA  1 A8JAP8 UNP 115 W 
+ATOM 922  C C   . TRP A 1 115 ? -3.672  1.893   -0.915  1.00 98.38 ? 115 TRP A C   1 A8JAP8 UNP 115 W 
+ATOM 923  C CB  . TRP A 1 115 ? -1.267  2.175   -1.604  1.00 98.38 ? 115 TRP A CB  1 A8JAP8 UNP 115 W 
+ATOM 924  O O   . TRP A 1 115 ? -4.143  0.782   -0.656  1.00 98.38 ? 115 TRP A O   1 A8JAP8 UNP 115 W 
+ATOM 925  C CG  . TRP A 1 115 ? -0.225  1.576   -2.498  1.00 98.38 ? 115 TRP A CG  1 A8JAP8 UNP 115 W 
+ATOM 926  C CD1 . TRP A 1 115 ? 0.688   2.256   -3.226  1.00 98.38 ? 115 TRP A CD1 1 A8JAP8 UNP 115 W 
+ATOM 927  C CD2 . TRP A 1 115 ? 0.061   0.163   -2.726  1.00 98.38 ? 115 TRP A CD2 1 A8JAP8 UNP 115 W 
+ATOM 928  C CE2 . TRP A 1 115 ? 1.154   0.064   -3.638  1.00 98.38 ? 115 TRP A CE2 1 A8JAP8 UNP 115 W 
+ATOM 929  C CE3 . TRP A 1 115 ? -0.502  -1.043  -2.259  1.00 98.38 ? 115 TRP A CE3 1 A8JAP8 UNP 115 W 
+ATOM 930  N NE1 . TRP A 1 115 ? 1.499   1.371   -3.908  1.00 98.38 ? 115 TRP A NE1 1 A8JAP8 UNP 115 W 
+ATOM 931  C CH2 . TRP A 1 115 ? 1.059   -2.355  -3.605  1.00 98.38 ? 115 TRP A CH2 1 A8JAP8 UNP 115 W 
+ATOM 932  C CZ2 . TRP A 1 115 ? 1.657   -1.170  -4.068  1.00 98.38 ? 115 TRP A CZ2 1 A8JAP8 UNP 115 W 
+ATOM 933  C CZ3 . TRP A 1 115 ? -0.013  -2.289  -2.697  1.00 98.38 ? 115 TRP A CZ3 1 A8JAP8 UNP 115 W 
+ATOM 934  N N   . ILE A 1 116 ? -4.001  3.005   -0.248  1.00 98.38 ? 116 ILE A N   1 A8JAP8 UNP 116 I 
+ATOM 935  C CA  . ILE A 1 116 ? -4.971  3.041   0.854   1.00 98.38 ? 116 ILE A CA  1 A8JAP8 UNP 116 I 
+ATOM 936  C C   . ILE A 1 116 ? -6.308  2.456   0.394   1.00 98.38 ? 116 ILE A C   1 A8JAP8 UNP 116 I 
+ATOM 937  C CB  . ILE A 1 116 ? -5.116  4.470   1.430   1.00 98.38 ? 116 ILE A CB  1 A8JAP8 UNP 116 I 
+ATOM 938  O O   . ILE A 1 116 ? -6.847  1.541   1.017   1.00 98.38 ? 116 ILE A O   1 A8JAP8 UNP 116 I 
+ATOM 939  C CG1 . ILE A 1 116 ? -3.820  4.872   2.177   1.00 98.38 ? 116 ILE A CG1 1 A8JAP8 UNP 116 I 
+ATOM 940  C CG2 . ILE A 1 116 ? -6.327  4.567   2.381   1.00 98.38 ? 116 ILE A CG2 1 A8JAP8 UNP 116 I 
+ATOM 941  C CD1 . ILE A 1 116 ? -3.810  6.330   2.658   1.00 98.38 ? 116 ILE A CD1 1 A8JAP8 UNP 116 I 
+ATOM 942  N N   . ASN A 1 117 ? -6.800  2.916   -0.754  1.00 97.94 ? 117 ASN A N   1 A8JAP8 UNP 117 N 
+ATOM 943  C CA  . ASN A 1 117 ? -8.066  2.480   -1.325  1.00 97.94 ? 117 ASN A CA  1 A8JAP8 UNP 117 N 
+ATOM 944  C C   . ASN A 1 117 ? -8.056  1.005   -1.742  1.00 97.94 ? 117 ASN A C   1 A8JAP8 UNP 117 N 
+ATOM 945  C CB  . ASN A 1 117 ? -8.373  3.398   -2.518  1.00 97.94 ? 117 ASN A CB  1 A8JAP8 UNP 117 N 
+ATOM 946  O O   . ASN A 1 117 ? -9.028  0.285   -1.505  1.00 97.94 ? 117 ASN A O   1 A8JAP8 UNP 117 N 
+ATOM 947  C CG  . ASN A 1 117 ? -8.875  4.757   -2.072  1.00 97.94 ? 117 ASN A CG  1 A8JAP8 UNP 117 N 
+ATOM 948  N ND2 . ASN A 1 117 ? -8.435  5.824   -2.687  1.00 97.94 ? 117 ASN A ND2 1 A8JAP8 UNP 117 N 
+ATOM 949  O OD1 . ASN A 1 117 ? -9.722  4.847   -1.207  1.00 97.94 ? 117 ASN A OD1 1 A8JAP8 UNP 117 N 
+ATOM 950  N N   . ALA A 1 118 ? -6.979  0.533   -2.376  1.00 97.12 ? 118 ALA A N   1 A8JAP8 UNP 118 A 
+ATOM 951  C CA  . ALA A 1 118 ? -6.879  -0.856  -2.813  1.00 97.12 ? 118 ALA A CA  1 A8JAP8 UNP 118 A 
+ATOM 952  C C   . ALA A 1 118 ? -6.865  -1.828  -1.625  1.00 97.12 ? 118 ALA A C   1 A8JAP8 UNP 118 A 
+ATOM 953  C CB  . ALA A 1 118 ? -5.639  -0.997  -3.697  1.00 97.12 ? 118 ALA A CB  1 A8JAP8 UNP 118 A 
+ATOM 954  O O   . ALA A 1 118 ? -7.635  -2.789  -1.612  1.00 97.12 ? 118 ALA A O   1 A8JAP8 UNP 118 A 
+ATOM 955  N N   . ILE A 1 119 ? -6.050  -1.543  -0.608  1.00 96.81 ? 119 ILE A N   1 A8JAP8 UNP 119 I 
+ATOM 956  C CA  . ILE A 1 119 ? -5.954  -2.379  0.591   1.00 96.81 ? 119 ILE A CA  1 A8JAP8 UNP 119 I 
+ATOM 957  C C   . ILE A 1 119 ? -7.235  -2.266  1.424   1.00 96.81 ? 119 ILE A C   1 A8JAP8 UNP 119 I 
+ATOM 958  C CB  . ILE A 1 119 ? -4.697  -2.004  1.396   1.00 96.81 ? 119 ILE A CB  1 A8JAP8 UNP 119 I 
+ATOM 959  O O   . ILE A 1 119 ? -7.753  -3.285  1.867   1.00 96.81 ? 119 ILE A O   1 A8JAP8 UNP 119 I 
+ATOM 960  C CG1 . ILE A 1 119 ? -3.412  -2.281  0.582   1.00 96.81 ? 119 ILE A CG1 1 A8JAP8 UNP 119 I 
+ATOM 961  C CG2 . ILE A 1 119 ? -4.675  -2.746  2.750   1.00 96.81 ? 119 ILE A CG2 1 A8JAP8 UNP 119 I 
+ATOM 962  C CD1 . ILE A 1 119 ? -2.161  -1.622  1.174   1.00 96.81 ? 119 ILE A CD1 1 A8JAP8 UNP 119 I 
+ATOM 963  N N   . GLY A 1 120 ? -7.807  -1.067  1.578   1.00 96.31 ? 120 GLY A N   1 A8JAP8 UNP 120 G 
+ATOM 964  C CA  . GLY A 1 120 ? -9.076  -0.867  2.284   1.00 96.31 ? 120 GLY A CA  1 A8JAP8 UNP 120 G 
+ATOM 965  C C   . GLY A 1 120 ? -10.220 -1.688  1.679   1.00 96.31 ? 120 GLY A C   1 A8JAP8 UNP 120 G 
+ATOM 966  O O   . GLY A 1 120 ? -10.944 -2.374  2.402   1.00 96.31 ? 120 GLY A O   1 A8JAP8 UNP 120 G 
+ATOM 967  N N   . ARG A 1 121 ? -10.335 -1.719  0.342   1.00 94.62 ? 121 ARG A N   1 A8JAP8 UNP 121 R 
+ATOM 968  C CA  . ARG A 1 121 ? -11.294 -2.601  -0.351  1.00 94.62 ? 121 ARG A CA  1 A8JAP8 UNP 121 R 
+ATOM 969  C C   . ARG A 1 121 ? -11.008 -4.079  -0.102  1.00 94.62 ? 121 ARG A C   1 A8JAP8 UNP 121 R 
+ATOM 970  C CB  . ARG A 1 121 ? -11.293 -2.331  -1.861  1.00 94.62 ? 121 ARG A CB  1 A8JAP8 UNP 121 R 
+ATOM 971  O O   . ARG A 1 121 ? -11.949 -4.845  0.102   1.00 94.62 ? 121 ARG A O   1 A8JAP8 UNP 121 R 
+ATOM 972  C CG  . ARG A 1 121 ? -12.024 -1.033  -2.228  1.00 94.62 ? 121 ARG A CG  1 A8JAP8 UNP 121 R 
+ATOM 973  C CD  . ARG A 1 121 ? -12.200 -0.915  -3.748  1.00 94.62 ? 121 ARG A CD  1 A8JAP8 UNP 121 R 
+ATOM 974  N NE  . ARG A 1 121 ? -10.910 -0.873  -4.468  1.00 94.62 ? 121 ARG A NE  1 A8JAP8 UNP 121 R 
+ATOM 975  N NH1 . ARG A 1 121 ? -10.648 1.407   -4.512  1.00 94.62 ? 121 ARG A NH1 1 A8JAP8 UNP 121 R 
+ATOM 976  N NH2 . ARG A 1 121 ? -9.130  0.109   -5.500  1.00 94.62 ? 121 ARG A NH2 1 A8JAP8 UNP 121 R 
+ATOM 977  C CZ  . ARG A 1 121 ? -10.236 0.210   -4.816  1.00 94.62 ? 121 ARG A CZ  1 A8JAP8 UNP 121 R 
+ATOM 978  N N   . ALA A 1 122 ? -9.738  -4.480  -0.113  1.00 93.69 ? 122 ALA A N   1 A8JAP8 UNP 122 A 
+ATOM 979  C CA  . ALA A 1 122 ? -9.352  -5.860  0.154   1.00 93.69 ? 122 ALA A CA  1 A8JAP8 UNP 122 A 
+ATOM 980  C C   . ALA A 1 122 ? -9.720  -6.283  1.591   1.00 93.69 ? 122 ALA A C   1 A8JAP8 UNP 122 A 
+ATOM 981  C CB  . ALA A 1 122 ? -7.865  -6.037  -0.177  1.00 93.69 ? 122 ALA A CB  1 A8JAP8 UNP 122 A 
+ATOM 982  O O   . ALA A 1 122 ? -10.302 -7.350  1.759   1.00 93.69 ? 122 ALA A O   1 A8JAP8 UNP 122 A 
+ATOM 983  N N   . ILE A 1 123 ? -9.495  -5.434  2.603   1.00 92.56 ? 123 ILE A N   1 A8JAP8 UNP 123 I 
+ATOM 984  C CA  . ILE A 1 123 ? -9.885  -5.701  4.004   1.00 92.56 ? 123 ILE A CA  1 A8JAP8 UNP 123 I 
+ATOM 985  C C   . ILE A 1 123 ? -11.387 -5.986  4.103   1.00 92.56 ? 123 ILE A C   1 A8JAP8 UNP 123 I 
+ATOM 986  C CB  . ILE A 1 123 ? -9.458  -4.535  4.933   1.00 92.56 ? 123 ILE A CB  1 A8JAP8 UNP 123 I 
+ATOM 987  O O   . ILE A 1 123 ? -11.789 -6.998  4.671   1.00 92.56 ? 123 ILE A O   1 A8JAP8 UNP 123 I 
+ATOM 988  C CG1 . ILE A 1 123 ? -7.919  -4.450  5.027   1.00 92.56 ? 123 ILE A CG1 1 A8JAP8 UNP 123 I 
+ATOM 989  C CG2 . ILE A 1 123 ? -10.043 -4.705  6.349   1.00 92.56 ? 123 ILE A CG2 1 A8JAP8 UNP 123 I 
+ATOM 990  C CD1 . ILE A 1 123 ? -7.378  -3.198  5.731   1.00 92.56 ? 123 ILE A CD1 1 A8JAP8 UNP 123 I 
+ATOM 991  N N   . VAL A 1 124 ? -12.225 -5.139  3.498   1.00 91.19 ? 124 VAL A N   1 A8JAP8 UNP 124 V 
+ATOM 992  C CA  . VAL A 1 124 ? -13.689 -5.312  3.523   1.00 91.19 ? 124 VAL A CA  1 A8JAP8 UNP 124 V 
+ATOM 993  C C   . VAL A 1 124 ? -14.136 -6.562  2.762   1.00 91.19 ? 124 VAL A C   1 A8JAP8 UNP 124 V 
+ATOM 994  C CB  . VAL A 1 124 ? -14.389 -4.063  2.956   1.00 91.19 ? 124 VAL A CB  1 A8JAP8 UNP 124 V 
+ATOM 995  O O   . VAL A 1 124 ? -15.042 -7.267  3.203   1.00 91.19 ? 124 VAL A O   1 A8JAP8 UNP 124 V 
+ATOM 996  C CG1 . VAL A 1 124 ? -15.914 -4.233  2.869   1.00 91.19 ? 124 VAL A CG1 1 A8JAP8 UNP 124 V 
+ATOM 997  C CG2 . VAL A 1 124 ? -14.116 -2.840  3.839   1.00 91.19 ? 124 VAL A CG2 1 A8JAP8 UNP 124 V 
+ATOM 998  N N   . LYS A 1 125 ? -13.528 -6.842  1.605   1.00 89.31 ? 125 LYS A N   1 A8JAP8 UNP 125 K 
+ATOM 999  C CA  . LYS A 1 125 ? -13.858 -8.021  0.794   1.00 89.31 ? 125 LYS A CA  1 A8JAP8 UNP 125 K 
+ATOM 1000 C C   . LYS A 1 125 ? -13.530 -9.315  1.539   1.00 89.31 ? 125 LYS A C   1 A8JAP8 UNP 125 K 
+ATOM 1001 C CB  . LYS A 1 125 ? -13.102 -7.926  -0.539  1.00 89.31 ? 125 LYS A CB  1 A8JAP8 UNP 125 K 
+ATOM 1002 O O   . LYS A 1 125 ? -14.335 -10.241 1.545   1.00 89.31 ? 125 LYS A O   1 A8JAP8 UNP 125 K 
+ATOM 1003 C CG  . LYS A 1 125 ? -13.391 -9.115  -1.468  1.00 89.31 ? 125 LYS A CG  1 A8JAP8 UNP 125 K 
+ATOM 1004 C CD  . LYS A 1 125 ? -12.580 -8.993  -2.761  1.00 89.31 ? 125 LYS A CD  1 A8JAP8 UNP 125 K 
+ATOM 1005 C CE  . LYS A 1 125 ? -12.794 -10.238 -3.627  1.00 89.31 ? 125 LYS A CE  1 A8JAP8 UNP 125 K 
+ATOM 1006 N NZ  . LYS A 1 125 ? -11.890 -10.237 -4.804  1.00 89.31 ? 125 LYS A NZ  1 A8JAP8 UNP 125 K 
+ATOM 1007 N N   . HIS A 1 126 ? -12.355 -9.371  2.153   1.00 82.81 ? 126 HIS A N   1 A8JAP8 UNP 126 H 
+ATOM 1008 C CA  . HIS A 1 126 ? -11.846 -10.580 2.783   1.00 82.81 ? 126 HIS A CA  1 A8JAP8 UNP 126 H 
+ATOM 1009 C C   . HIS A 1 126 ? -12.433 -10.823 4.184   1.00 82.81 ? 126 HIS A C   1 A8JAP8 UNP 126 H 
+ATOM 1010 C CB  . HIS A 1 126 ? -10.316 -10.536 2.732   1.00 82.81 ? 126 HIS A CB  1 A8JAP8 UNP 126 H 
+ATOM 1011 O O   . HIS A 1 126 ? -12.664 -11.976 4.536   1.00 82.81 ? 126 HIS A O   1 A8JAP8 UNP 126 H 
+ATOM 1012 C CG  . HIS A 1 126 ? -9.769  -10.916 1.380   1.00 82.81 ? 126 HIS A CG  1 A8JAP8 UNP 126 H 
+ATOM 1013 C CD2 . HIS A 1 126 ? -9.398  -10.092 0.351   1.00 82.81 ? 126 HIS A CD2 1 A8JAP8 UNP 126 H 
+ATOM 1014 N ND1 . HIS A 1 126 ? -9.590  -12.207 0.943   1.00 82.81 ? 126 HIS A ND1 1 A8JAP8 UNP 126 H 
+ATOM 1015 C CE1 . HIS A 1 126 ? -9.130  -12.164 -0.316  1.00 82.81 ? 126 HIS A CE1 1 A8JAP8 UNP 126 H 
+ATOM 1016 N NE2 . HIS A 1 126 ? -9.013  -10.892 -0.731  1.00 82.81 ? 126 HIS A NE2 1 A8JAP8 UNP 126 H 
+ATOM 1017 N N   . SER A 1 127 ? -12.817 -9.777  4.928   1.00 79.31 ? 127 SER A N   1 A8JAP8 UNP 127 S 
+ATOM 1018 C CA  . SER A 1 127 ? -13.518 -9.941  6.212   1.00 79.31 ? 127 SER A CA  1 A8JAP8 UNP 127 S 
+ATOM 1019 C C   . SER A 1 127 ? -14.895 -10.604 6.073   1.00 79.31 ? 127 SER A C   1 A8JAP8 UNP 127 S 
+ATOM 1020 C CB  . SER A 1 127 ? -13.655 -8.592  6.922   1.00 79.31 ? 127 SER A CB  1 A8JAP8 UNP 127 S 
+ATOM 1021 O O   . SER A 1 127 ? -15.286 -11.393 6.929   1.00 79.31 ? 127 SER A O   1 A8JAP8 UNP 127 S 
+ATOM 1022 O OG  . SER A 1 127 ? -14.491 -7.702  6.202   1.00 79.31 ? 127 SER A OG  1 A8JAP8 UNP 127 S 
+ATOM 1023 N N   . ARG A 1 128 ? -15.620 -10.345 4.975   1.00 62.44 ? 128 ARG A N   1 A8JAP8 UNP 128 R 
+ATOM 1024 C CA  . ARG A 1 128 ? -16.933 -10.964 4.704   1.00 62.44 ? 128 ARG A CA  1 A8JAP8 UNP 128 R 
+ATOM 1025 C C   . ARG A 1 128 ? -16.840 -12.452 4.374   1.00 62.44 ? 128 ARG A C   1 A8JAP8 UNP 128 R 
+ATOM 1026 C CB  . ARG A 1 128 ? -17.646 -10.221 3.570   1.00 62.44 ? 128 ARG A CB  1 A8JAP8 UNP 128 R 
+ATOM 1027 O O   . ARG A 1 128 ? -17.721 -13.205 4.769   1.00 62.44 ? 128 ARG A O   1 A8JAP8 UNP 128 R 
+ATOM 1028 C CG  . ARG A 1 128 ? -18.072 -8.813  3.997   1.00 62.44 ? 128 ARG A CG  1 A8JAP8 UNP 128 R 
+ATOM 1029 C CD  . ARG A 1 128 ? -18.762 -8.115  2.825   1.00 62.44 ? 128 ARG A CD  1 A8JAP8 UNP 128 R 
+ATOM 1030 N NE  . ARG A 1 128 ? -19.086 -6.716  3.152   1.00 62.44 ? 128 ARG A NE  1 A8JAP8 UNP 128 R 
+ATOM 1031 N NH1 . ARG A 1 128 ? -20.123 -6.200  1.176   1.00 62.44 ? 128 ARG A NH1 1 A8JAP8 UNP 128 R 
+ATOM 1032 N NH2 . ARG A 1 128 ? -19.912 -4.632  2.754   1.00 62.44 ? 128 ARG A NH2 1 A8JAP8 UNP 128 R 
+ATOM 1033 C CZ  . ARG A 1 128 ? -19.703 -5.858  2.362   1.00 62.44 ? 128 ARG A CZ  1 A8JAP8 UNP 128 R 
+ATOM 1034 N N   . SER A 1 129 ? -15.765 -12.878 3.711   1.00 60.62 ? 129 SER A N   1 A8JAP8 UNP 129 S 
+ATOM 1035 C CA  . SER A 1 129 ? -15.550 -14.289 3.362   1.00 60.62 ? 129 SER A CA  1 A8JAP8 UNP 129 S 
+ATOM 1036 C C   . SER A 1 129 ? -15.407 -15.191 4.594   1.00 60.62 ? 129 SER A C   1 A8JAP8 UNP 129 S 
+ATOM 1037 C CB  . SER A 1 129 ? -14.296 -14.413 2.496   1.00 60.62 ? 129 SER A CB  1 A8JAP8 UNP 129 S 
+ATOM 1038 O O   . SER A 1 129 ? -15.725 -16.374 4.508   1.00 60.62 ? 129 SER A O   1 A8JAP8 UNP 129 S 
+ATOM 1039 O OG  . SER A 1 129 ? -14.143 -15.727 2.002   1.00 60.62 ? 129 SER A OG  1 A8JAP8 UNP 129 S 
+ATOM 1040 N N   . LEU A 1 130 ? -14.954 -14.652 5.734   1.00 56.84 ? 130 LEU A N   1 A8JAP8 UNP 130 L 
+ATOM 1041 C CA  . LEU A 1 130 ? -14.862 -15.399 6.994   1.00 56.84 ? 130 LEU A CA  1 A8JAP8 UNP 130 L 
+ATOM 1042 C C   . LEU A 1 130 ? -16.249 -15.697 7.587   1.00 56.84 ? 130 LEU A C   1 A8JAP8 UNP 130 L 
+ATOM 1043 C CB  . LEU A 1 130 ? -13.981 -14.616 7.987   1.00 56.84 ? 130 LEU A CB  1 A8JAP8 UNP 130 L 
+ATOM 1044 O O   . LEU A 1 130 ? -16.472 -16.786 8.102   1.00 56.84 ? 130 LEU A O   1 A8JAP8 UNP 130 L 
+ATOM 1045 C CG  . LEU A 1 130 ? -12.500 -14.496 7.574   1.00 56.84 ? 130 LEU A CG  1 A8JAP8 UNP 130 L 
+ATOM 1046 C CD1 . LEU A 1 130 ? -11.764 -13.550 8.524   1.00 56.84 ? 130 LEU A CD1 1 A8JAP8 UNP 130 L 
+ATOM 1047 C CD2 . LEU A 1 130 ? -11.783 -15.848 7.601   1.00 56.84 ? 130 LEU A CD2 1 A8JAP8 UNP 130 L 
+ATOM 1048 N N   . LEU A 1 131 ? -17.207 -14.776 7.436   1.00 57.72 ? 131 LEU A N   1 A8JAP8 UNP 131 L 
+ATOM 1049 C CA  . LEU A 1 131 ? -18.573 -14.955 7.948   1.00 57.72 ? 131 LEU A CA  1 A8JAP8 UNP 131 L 
+ATOM 1050 C C   . LEU A 1 131 ? -19.368 -16.016 7.172   1.00 57.72 ? 131 LEU A C   1 A8JAP8 UNP 131 L 
+ATOM 1051 C CB  . LEU A 1 131 ? -19.320 -13.609 7.908   1.00 57.72 ? 131 LEU A CB  1 A8JAP8 UNP 131 L 
+ATOM 1052 O O   . LEU A 1 131 ? -20.292 -16.618 7.715   1.00 57.72 ? 131 LEU A O   1 A8JAP8 UNP 131 L 
+ATOM 1053 C CG  . LEU A 1 131 ? -18.694 -12.485 8.751   1.00 57.72 ? 131 LEU A CG  1 A8JAP8 UNP 131 L 
+ATOM 1054 C CD1 . LEU A 1 131 ? -19.489 -11.192 8.544   1.00 57.72 ? 131 LEU A CD1 1 A8JAP8 UNP 131 L 
+ATOM 1055 C CD2 . LEU A 1 131 ? -18.692 -12.811 10.245  1.00 57.72 ? 131 LEU A CD2 1 A8JAP8 UNP 131 L 
+ATOM 1056 N N   . GLU A 1 132 ? -19.035 -16.241 5.900   1.00 52.53 ? 132 GLU A N   1 A8JAP8 UNP 132 E 
+ATOM 1057 C CA  . GLU A 1 132 ? -19.678 -17.276 5.083   1.00 52.53 ? 132 GLU A CA  1 A8JAP8 UNP 132 E 
+ATOM 1058 C C   . GLU A 1 132 ? -19.131 -18.676 5.393   1.00 52.53 ? 132 GLU A C   1 A8JAP8 UNP 132 E 
+ATOM 1059 C CB  . GLU A 1 132 ? -19.542 -16.929 3.593   1.00 52.53 ? 132 GLU A CB  1 A8JAP8 UNP 132 E 
+ATOM 1060 O O   . GLU A 1 132 ? -19.905 -19.632 5.405   1.00 52.53 ? 132 GLU A O   1 A8JAP8 UNP 132 E 
+ATOM 1061 C CG  . GLU A 1 132 ? -20.428 -15.725 3.223   1.00 52.53 ? 132 GLU A CG  1 A8JAP8 UNP 132 E 
+ATOM 1062 C CD  . GLU A 1 132 ? -20.316 -15.293 1.751   1.00 52.53 ? 132 GLU A CD  1 A8JAP8 UNP 132 E 
+ATOM 1063 O OE1 . GLU A 1 132 ? -21.151 -14.450 1.344   1.00 52.53 ? 132 GLU A OE1 1 A8JAP8 UNP 132 E 
+ATOM 1064 O OE2 . GLU A 1 132 ? -19.387 -15.752 1.049   1.00 52.53 ? 132 GLU A OE2 1 A8JAP8 UNP 132 E 
+ATOM 1065 N N   . HIS A 1 133 ? -17.836 -18.794 5.713   1.00 52.28 ? 133 HIS A N   1 A8JAP8 UNP 133 H 
+ATOM 1066 C CA  . HIS A 1 133 ? -17.231 -20.066 6.116   1.00 52.28 ? 133 HIS A CA  1 A8JAP8 UNP 133 H 
+ATOM 1067 C C   . HIS A 1 133 ? -17.788 -20.557 7.462   1.00 52.28 ? 133 HIS A C   1 A8JAP8 UNP 133 H 
+ATOM 1068 C CB  . HIS A 1 133 ? -15.703 -19.921 6.136   1.00 52.28 ? 133 HIS A CB  1 A8JAP8 UNP 133 H 
+ATOM 1069 O O   . HIS A 1 133 ? -18.168 -21.718 7.571   1.00 52.28 ? 133 HIS A O   1 A8JAP8 UNP 133 H 
+ATOM 1070 C CG  . HIS A 1 133 ? -14.987 -21.238 6.316   1.00 52.28 ? 133 HIS A CG  1 A8JAP8 UNP 133 H 
+ATOM 1071 C CD2 . HIS A 1 133 ? -14.362 -21.970 5.343   1.00 52.28 ? 133 HIS A CD2 1 A8JAP8 UNP 133 H 
+ATOM 1072 N ND1 . HIS A 1 133 ? -14.884 -21.955 7.486   1.00 52.28 ? 133 HIS A ND1 1 A8JAP8 UNP 133 H 
+ATOM 1073 C CE1 . HIS A 1 133 ? -14.228 -23.095 7.218   1.00 52.28 ? 133 HIS A CE1 1 A8JAP8 UNP 133 H 
+ATOM 1074 N NE2 . HIS A 1 133 ? -13.858 -23.137 5.925   1.00 52.28 ? 133 HIS A NE2 1 A8JAP8 UNP 133 H 
+ATOM 1075 N N   . ASP A 1 134 ? -17.948 -19.670 8.451   1.00 52.81 ? 134 ASP A N   1 A8JAP8 UNP 134 D 
+ATOM 1076 C CA  . ASP A 1 134 ? -18.501 -20.042 9.765   1.00 52.81 ? 134 ASP A CA  1 A8JAP8 UNP 134 D 
+ATOM 1077 C C   . ASP A 1 134 ? -19.974 -20.477 9.696   1.00 52.81 ? 134 ASP A C   1 A8JAP8 UNP 134 D 
+ATOM 1078 C CB  . ASP A 1 134 ? -18.362 -18.860 10.740  1.00 52.81 ? 134 ASP A CB  1 A8JAP8 UNP 134 D 
+ATOM 1079 O O   . ASP A 1 134 ? -20.451 -21.222 10.547  1.00 52.81 ? 134 ASP A O   1 A8JAP8 UNP 134 D 
+ATOM 1080 C CG  . ASP A 1 134 ? -16.934 -18.612 11.243  1.00 52.81 ? 134 ASP A CG  1 A8JAP8 UNP 134 D 
+ATOM 1081 O OD1 . ASP A 1 134 ? -16.039 -19.441 10.967  1.00 52.81 ? 134 ASP A OD1 1 A8JAP8 UNP 134 D 
+ATOM 1082 O OD2 . ASP A 1 134 ? -16.758 -17.579 11.931  1.00 52.81 ? 134 ASP A OD2 1 A8JAP8 UNP 134 D 
+ATOM 1083 N N   . ARG A 1 135 ? -20.728 -20.030 8.684   1.00 51.56 ? 135 ARG A N   1 A8JAP8 UNP 135 R 
+ATOM 1084 C CA  . ARG A 1 135 ? -22.156 -20.353 8.543   1.00 51.56 ? 135 ARG A CA  1 A8JAP8 UNP 135 R 
+ATOM 1085 C C   . ARG A 1 135 ? -22.402 -21.746 7.955   1.00 51.56 ? 135 ARG A C   1 A8JAP8 UNP 135 R 
+ATOM 1086 C CB  . ARG A 1 135 ? -22.821 -19.231 7.739   1.00 51.56 ? 135 ARG A CB  1 A8JAP8 UNP 135 R 
+ATOM 1087 O O   . ARG A 1 135 ? -23.464 -22.317 8.204   1.00 51.56 ? 135 ARG A O   1 A8JAP8 UNP 135 R 
+ATOM 1088 C CG  . ARG A 1 135 ? -24.350 -19.313 7.788   1.00 51.56 ? 135 ARG A CG  1 A8JAP8 UNP 135 R 
+ATOM 1089 C CD  . ARG A 1 135 ? -24.957 -18.073 7.132   1.00 51.56 ? 135 ARG A CD  1 A8JAP8 UNP 135 R 
+ATOM 1090 N NE  . ARG A 1 135 ? -26.415 -18.223 6.979   1.00 51.56 ? 135 ARG A NE  1 A8JAP8 UNP 135 R 
+ATOM 1091 N NH1 . ARG A 1 135 ? -26.929 -16.003 6.736   1.00 51.56 ? 135 ARG A NH1 1 A8JAP8 UNP 135 R 
+ATOM 1092 N NH2 . ARG A 1 135 ? -28.553 -17.536 6.621   1.00 51.56 ? 135 ARG A NH2 1 A8JAP8 UNP 135 R 
+ATOM 1093 C CZ  . ARG A 1 135 ? -27.290 -17.256 6.781   1.00 51.56 ? 135 ARG A CZ  1 A8JAP8 UNP 135 R 
+ATOM 1094 N N   . ALA A 1 136 ? -21.454 -22.287 7.191   1.00 54.31 ? 136 ALA A N   1 A8JAP8 UNP 136 A 
+ATOM 1095 C CA  . ALA A 1 136 ? -21.592 -23.597 6.555   1.00 54.31 ? 136 ALA A CA  1 A8JAP8 UNP 136 A 
+ATOM 1096 C C   . ALA A 1 136 ? -21.574 -24.749 7.578   1.00 54.31 ? 136 ALA A C   1 A8JAP8 UNP 136 A 
+ATOM 1097 C CB  . ALA A 1 136 ? -20.489 -23.737 5.502   1.00 54.31 ? 136 ALA A CB  1 A8JAP8 UNP 136 A 
+ATOM 1098 O O   . ALA A 1 136 ? -22.300 -25.730 7.404   1.00 54.31 ? 136 ALA A O   1 A8JAP8 UNP 136 A 
+ATOM 1099 N N   . ASP A 1 137 ? -20.850 -24.586 8.686   1.00 53.22 ? 137 ASP A N   1 A8JAP8 UNP 137 D 
+ATOM 1100 C CA  . ASP A 1 137 ? -20.678 -25.632 9.701   1.00 53.22 ? 137 ASP A CA  1 A8JAP8 UNP 137 D 
+ATOM 1101 C C   . ASP A 1 137 ? -21.927 -25.858 10.576  1.00 53.22 ? 137 ASP A C   1 A8JAP8 UNP 137 D 
+ATOM 1102 C CB  . ASP A 1 137 ? -19.433 -25.305 10.545  1.00 53.22 ? 137 ASP A CB  1 A8JAP8 UNP 137 D 
+ATOM 1103 O O   . ASP A 1 137 ? -22.092 -26.927 11.161  1.00 53.22 ? 137 ASP A O   1 A8JAP8 UNP 137 D 
+ATOM 1104 C CG  . ASP A 1 137 ? -18.116 -25.423 9.760   1.00 53.22 ? 137 ASP A CG  1 A8JAP8 UNP 137 D 
+ATOM 1105 O OD1 . ASP A 1 137 ? -18.095 -26.149 8.739   1.00 53.22 ? 137 ASP A OD1 1 A8JAP8 UNP 137 D 
+ATOM 1106 O OD2 . ASP A 1 137 ? -17.121 -24.808 10.205  1.00 53.22 ? 137 ASP A OD2 1 A8JAP8 UNP 137 D 
+ATOM 1107 N N   . TYR A 1 138 ? -22.864 -24.904 10.622  1.00 56.81 ? 138 TYR A N   1 A8JAP8 UNP 138 Y 
+ATOM 1108 C CA  . TYR A 1 138 ? -24.088 -25.026 11.430  1.00 56.81 ? 138 TYR A CA  1 A8JAP8 UNP 138 Y 
+ATOM 1109 C C   . TYR A 1 138 ? -25.258 -25.720 10.720  1.00 56.81 ? 138 TYR A C   1 A8JAP8 UNP 138 Y 
+ATOM 1110 C CB  . TYR A 1 138 ? -24.512 -23.649 11.953  1.00 56.81 ? 138 TYR A CB  1 A8JAP8 UNP 138 Y 
+ATOM 1111 O O   . TYR A 1 138 ? -26.289 -25.952 11.344  1.00 56.81 ? 138 TYR A O   1 A8JAP8 UNP 138 Y 
+ATOM 1112 C CG  . TYR A 1 138 ? -23.546 -23.065 12.959  1.00 56.81 ? 138 TYR A CG  1 A8JAP8 UNP 138 Y 
+ATOM 1113 C CD1 . TYR A 1 138 ? -23.528 -23.540 14.285  1.00 56.81 ? 138 TYR A CD1 1 A8JAP8 UNP 138 Y 
+ATOM 1114 C CD2 . TYR A 1 138 ? -22.643 -22.067 12.559  1.00 56.81 ? 138 TYR A CD2 1 A8JAP8 UNP 138 Y 
+ATOM 1115 C CE1 . TYR A 1 138 ? -22.604 -23.012 15.208  1.00 56.81 ? 138 TYR A CE1 1 A8JAP8 UNP 138 Y 
+ATOM 1116 C CE2 . TYR A 1 138 ? -21.706 -21.549 13.471  1.00 56.81 ? 138 TYR A CE2 1 A8JAP8 UNP 138 Y 
+ATOM 1117 O OH  . TYR A 1 138 ? -20.775 -21.531 15.679  1.00 56.81 ? 138 TYR A OH  1 A8JAP8 UNP 138 Y 
+ATOM 1118 C CZ  . TYR A 1 138 ? -21.685 -22.023 14.799  1.00 56.81 ? 138 TYR A CZ  1 A8JAP8 UNP 138 Y 
+ATOM 1119 N N   . THR A 1 139 ? -25.145 -26.038 9.427   1.00 56.50 ? 139 THR A N   1 A8JAP8 UNP 139 T 
+ATOM 1120 C CA  . THR A 1 139 ? -26.279 -26.576 8.641   1.00 56.50 ? 139 THR A CA  1 A8JAP8 UNP 139 T 
+ATOM 1121 C C   . THR A 1 139 ? -26.271 -28.094 8.453   1.00 56.50 ? 139 THR A C   1 A8JAP8 UNP 139 T 
+ATOM 1122 C CB  . THR A 1 139 ? -26.487 -25.826 7.317   1.00 56.50 ? 139 THR A CB  1 A8JAP8 UNP 139 T 
+ATOM 1123 O O   . THR A 1 139 ? -27.114 -28.611 7.725   1.00 56.50 ? 139 THR A O   1 A8JAP8 UNP 139 T 
+ATOM 1124 C CG2 . THR A 1 139 ? -26.835 -24.356 7.553   1.00 56.50 ? 139 THR A CG2 1 A8JAP8 UNP 139 T 
+ATOM 1125 O OG1 . THR A 1 139 ? -25.353 -25.864 6.478   1.00 56.50 ? 139 THR A OG1 1 A8JAP8 UNP 139 T 
+ATOM 1126 N N   . ASN A 1 140 ? -25.371 -28.819 9.124   1.00 49.59 ? 140 ASN A N   1 A8JAP8 UNP 140 N 
+ATOM 1127 C CA  . ASN A 1 140 ? -25.243 -30.272 8.981   1.00 49.59 ? 140 ASN A CA  1 A8JAP8 UNP 140 N 
+ATOM 1128 C C   . ASN A 1 140 ? -25.405 -31.046 10.303  1.00 49.59 ? 140 ASN A C   1 A8JAP8 UNP 140 N 
+ATOM 1129 C CB  . ASN A 1 140 ? -23.941 -30.583 8.224   1.00 49.59 ? 140 ASN A CB  1 A8JAP8 UNP 140 N 
+ATOM 1130 O O   . ASN A 1 140 ? -24.609 -31.940 10.595  1.00 49.59 ? 140 ASN A O   1 A8JAP8 UNP 140 N 
+ATOM 1131 C CG  . ASN A 1 140 ? -23.982 -31.962 7.592   1.00 49.59 ? 140 ASN A CG  1 A8JAP8 UNP 140 N 
+ATOM 1132 N ND2 . ASN A 1 140 ? -22.926 -32.730 7.710   1.00 49.59 ? 140 ASN A ND2 1 A8JAP8 UNP 140 N 
+ATOM 1133 O OD1 . ASN A 1 140 ? -24.940 -32.362 6.951   1.00 49.59 ? 140 ASN A OD1 1 A8JAP8 UNP 140 N 
+ATOM 1134 N N   . ASN A 1 141 ? -26.423 -30.703 11.100  1.00 38.31 ? 141 ASN A N   1 A8JAP8 UNP 141 N 
+ATOM 1135 C CA  . ASN A 1 141 ? -26.853 -31.513 12.244  1.00 38.31 ? 141 ASN A CA  1 A8JAP8 UNP 141 N 
+ATOM 1136 C C   . ASN A 1 141 ? -28.376 -31.597 12.352  1.00 38.31 ? 141 ASN A C   1 A8JAP8 UNP 141 N 
+ATOM 1137 C CB  . ASN A 1 141 ? -26.179 -30.999 13.528  1.00 38.31 ? 141 ASN A CB  1 A8JAP8 UNP 141 N 
+ATOM 1138 O O   . ASN A 1 141 ? -29.004 -30.532 12.544  1.00 38.31 ? 141 ASN A O   1 A8JAP8 UNP 141 N 
+ATOM 1139 C CG  . ASN A 1 141 ? -26.468 -31.909 14.705  1.00 38.31 ? 141 ASN A CG  1 A8JAP8 UNP 141 N 
+ATOM 1140 N ND2 . ASN A 1 141 ? -27.504 -31.619 15.451  1.00 38.31 ? 141 ASN A ND2 1 A8JAP8 UNP 141 N 
+ATOM 1141 O OD1 . ASN A 1 141 ? -25.786 -32.886 14.965  1.00 38.31 ? 141 ASN A OD1 1 A8JAP8 UNP 141 N 
+ATOM 1142 O OXT . ASN A 1 141 ? -28.867 -32.740 12.291  1.00 38.31 ? 141 ASN A OXT 1 A8JAP8 UNP 141 N 
+#

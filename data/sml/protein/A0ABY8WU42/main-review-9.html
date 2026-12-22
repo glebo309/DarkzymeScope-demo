@@ -1,0 +1,95 @@
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <script src="../../../../assets/3Dmol-min.js"></script>
+        <style>
+            html, body {
+                margin: 0;
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+                background: #000;
+            }
+            #viewer { width: 100%; height: 100%; position: relative; }
+        </style>
+    </head>
+    <body>
+        <div id="viewer"></div>
+        <script>(async () => {
+            let viewer = $3Dmol.createViewer("viewer", {
+                backgroundColor: "0x1a1a1a"
+            });
+            let data = await (await fetch("../../models/ESM-A0ABY8WU42-predicted.pdb")).text();
+            viewer.addModel(data, "pdb");
+            viewer.setStyle({}, {cartoon: {color: "0xff8c00"}});
+
+            viewer.addStyle({chain: "A", resi: 92}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 92}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.addStyle({chain: "A", resi: 93}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 93}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.addStyle({chain: "A", resi: 166}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 166}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.addStyle({chain: "A", resi: 165}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 165}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.addStyle({chain: "A", resi: 280}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 280}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.addStyle({chain: "A", resi: 248}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 248}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.addStyle({chain: "A", resi: 255}, {
+                stick: {radius: 0.22, color: "0xff4d4f"},
+            });
+            viewer.addStyle({chain: "A", resi: 255}, {
+                cartoon: {color: "0xff4d4f", opacity: 1.0, thickness: 0.45},
+            });
+
+            viewer.zoomTo();
+            viewer.zoom(1.0, 0);
+            viewer.render();
+            let initialView = viewer.getView();
+            let downPoint = null;
+            const viewerEl = document.getElementById("viewer");
+            viewerEl.addEventListener("pointerdown", function(evt) {
+                downPoint = {x: evt.clientX, y: evt.clientY};
+            });
+            viewerEl.addEventListener("pointerup", function(evt) {
+                if (!downPoint) return;
+                const moved = Math.hypot(evt.clientX - downPoint.x, evt.clientY - downPoint.y);
+                downPoint = null;
+                if (moved < 4) {
+                    viewer.setView(initialView);
+                    viewer.render();
+                }
+            });
+        })().catch(error => {document.getElementById('viewer').textContent = 'Structure could not be loaded.'; console.error(error)});</script>
+    </body>
+    </html>
